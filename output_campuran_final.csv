@@ -1,0 +1,2015 @@
+kode,fraktal,topik,pertanyaan,pilihan_a,pilihan_b,pilihan_c,pilihan_d,pilihan_e,kunci_jawaban,pembahasan,pattern_atas,pattern_kanan,pattern_bawah,pattern_kiri,difficulty,shape_type
+TIU-M01,1,Figural - Grid 3x3 Overlay (2 kosong) - Variasi,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 800 800"" width=""100%"" height=""100%"">
+<rect x=""0"" y=""0"" width=""800"" height=""800"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""0"" y1=""266.6"" x2=""800"" y2=""266.6"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<line x1=""266.6"" y1=""0"" x2=""266.6"" y2=""800"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<line x1=""0"" y1=""533.2"" x2=""800"" y2=""533.2"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<line x1=""533.2"" y1=""0"" x2=""533.2"" y2=""800"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<g transform=""translate(133.3, 133.3)"">
+<circle cx=""0"" cy=""0"" r=""86.64500000000001"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(400.0, 133.3)"">
+<line x1=""0"" y1=""-86.64500000000001"" x2=""0"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(666.7, 133.3)"">
+<circle cx=""0"" cy=""0"" r=""86.64500000000001"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-86.64500000000001"" x2=""0"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(133.3, 400.0)""><text x=""0"" y=""28"" font-size=""96"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?1</text></g>
+<g transform=""translate(400.0, 400.0)"">
+<line x1=""-86.64500000000001"" y1=""0"" x2=""86.64500000000001"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(666.7, 400.0)"">
+<polygon points=""5.3054760956061216e-15,-86.64500000000001 82.40429185439359,-26.77477747761732 50.92865318488134,70.09727747761733 -50.928653184881334,70.09727747761733 -82.40429185439359,-26.77477747761731"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-86.64500000000001"" y1=""0"" x2=""86.64500000000001"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(133.3, 666.7)"">
+<polygon points=""0,-77.9805 86.64500000000001,77.9805 -86.64500000000001,77.9805"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(400.0, 666.7)"">
+<line x1=""-86.64500000000001"" y1=""-86.64500000000001"" x2=""86.64500000000001"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""86.64500000000001"" y1=""-86.64500000000001"" x2=""-86.64500000000001"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(666.7, 666.7)""><text x=""0"" y=""28"" font-size=""96"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?2</text></g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<ellipse cx=""0"" cy=""0"" rx=""60.0"" ry=""42.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<polygon points=""0,-60.0 60.0,0 0,60.0 -60.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-60.0"" x2=""0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-60.0"" x2=""0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<line x1=""-30.0"" y1=""-60.0"" x2=""-30.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-60.0"" x2=""0.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""30.0"" y1=""-60.0"" x2=""30.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""-60.0"" y=""-60.0"" width=""120.0"" height=""120.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<polygon points=""3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<circle cx=""0"" cy=""0"" r=""60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-60.0"" x2=""0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<polygon points=""0,-54.0 60.0,54.0 -60.0,54.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-60.0"" y1=""-60.0"" x2=""60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""-60.0"" x2=""-60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<polygon points=""3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<polygon points=""0,-54.0 60.0,54.0 -60.0,54.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-60.0"" y1=""-60.0"" x2=""60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""-60.0"" x2=""-60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>",e,"Pola: setiap baris, kiri + tengah digabung (overlay) = kanan. Baris 1: circle+line_v=circle+line_v, Baris 2: ?1+line_h=pentagon+line_h jadi ?1=pentagon, Baris 3: triangle+x_cross=?2 jadi ?2=triangle+x_cross",0,0,0,0,sedang,overlay-grid-3x3
+TIU-M02,2,Figural - Grid 3x3 Overlay (2 kosong) - Variasi,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 800 800"" width=""100%"" height=""100%"">
+<rect x=""0"" y=""0"" width=""800"" height=""800"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""0"" y1=""266.6"" x2=""800"" y2=""266.6"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<line x1=""266.6"" y1=""0"" x2=""266.6"" y2=""800"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<line x1=""0"" y1=""533.2"" x2=""800"" y2=""533.2"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<line x1=""533.2"" y1=""0"" x2=""533.2"" y2=""800"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<g transform=""translate(133.3, 133.3)"">
+<circle cx=""0"" cy=""0"" r=""86.64500000000001"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(400.0, 133.3)"">
+<rect x=""-86.64500000000001"" y=""-86.64500000000001"" width=""173.29000000000002"" height=""173.29000000000002"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(666.7, 133.3)"">
+<circle cx=""0"" cy=""0"" r=""86.64500000000001"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""-86.64500000000001"" y=""-86.64500000000001"" width=""173.29000000000002"" height=""173.29000000000002"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(133.3, 400.0)""><text x=""0"" y=""28"" font-size=""96"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?1</text></g>
+<g transform=""translate(400.0, 400.0)"">
+<line x1=""-86.64500000000001"" y1=""0"" x2=""86.64500000000001"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(666.7, 400.0)"">
+<line x1=""-86.64500000000001"" y1=""-86.64500000000001"" x2=""86.64500000000001"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""86.64500000000001"" y1=""-86.64500000000001"" x2=""-86.64500000000001"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-86.64500000000001"" y1=""0"" x2=""86.64500000000001"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(133.3, 666.7)"">
+<line x1=""-86.64500000000001"" y1=""0"" x2=""86.64500000000001"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-86.64500000000001"" x2=""0"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(400.0, 666.7)"">
+<ellipse cx=""0"" cy=""0"" rx=""86.64500000000001"" ry=""60.651500000000006"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(666.7, 666.7)""><text x=""0"" y=""28"" font-size=""96"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?2</text></g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<line x1=""-60.0"" y1=""-60.0"" x2=""60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""-60.0"" x2=""-60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-60.0"" x2=""0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""0"" cy=""0"" rx=""60.0"" ry=""42.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<polygon points=""0,-54.0 60.0,54.0 -60.0,54.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-60.0"" x2=""0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""0"" cy=""0"" rx=""60.0"" ry=""42.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<line x1=""-60.0"" y1=""-60.0"" x2=""60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""-60.0"" x2=""-60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<rect x=""-60.0"" y=""-60.0"" width=""120.0"" height=""120.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-54.0 60.0,54.0 -60.0,54.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<rect x=""-60.0"" y=""-60.0"" width=""120.0"" height=""120.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<line x1=""-60.0"" y1=""-60.0"" x2=""60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""-60.0"" x2=""-60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-60.0"" x2=""0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<line x1=""-30.0"" y1=""-60.0"" x2=""-30.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-60.0"" x2=""0.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""30.0"" y1=""-60.0"" x2=""30.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-54.0 60.0,54.0 -60.0,54.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>",a,"Pola: setiap baris, kiri + tengah digabung (overlay) = kanan. Baris 1: circle+square=circle+square, Baris 2: ?1+line_h=x_cross+line_h jadi ?1=x_cross, Baris 3: cross+ellipse=?2 jadi ?2=cross+ellipse",0,0,0,0,sedang,overlay-grid-3x3
+TIU-M03,3,Figural - Grid 3x3 Overlay (2 kosong) - Variasi,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 800 800"" width=""100%"" height=""100%"">
+<rect x=""0"" y=""0"" width=""800"" height=""800"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""0"" y1=""266.6"" x2=""800"" y2=""266.6"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<line x1=""266.6"" y1=""0"" x2=""266.6"" y2=""800"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<line x1=""0"" y1=""533.2"" x2=""800"" y2=""533.2"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<line x1=""533.2"" y1=""0"" x2=""533.2"" y2=""800"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<g transform=""translate(133.3, 133.3)"">
+<circle cx=""0"" cy=""0"" r=""86.64500000000001"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(400.0, 133.3)"">
+<polygon points=""5.3054760956061216e-15,-86.64500000000001 82.40429185439359,-26.77477747761732 50.92865318488134,70.09727747761733 -50.928653184881334,70.09727747761733 -82.40429185439359,-26.77477747761731"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(666.7, 133.3)"">
+<circle cx=""0"" cy=""0"" r=""86.64500000000001"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""5.3054760956061216e-15,-86.64500000000001 82.40429185439359,-26.77477747761732 50.92865318488134,70.09727747761733 -50.928653184881334,70.09727747761733 -82.40429185439359,-26.77477747761731"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(133.3, 400.0)"">
+<polygon points=""0,-77.9805 86.64500000000001,77.9805 -86.64500000000001,77.9805"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(400.0, 400.0)"">
+<line x1=""-86.64500000000001"" y1=""0"" x2=""86.64500000000001"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-86.64500000000001"" x2=""0"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(666.7, 400.0)""><text x=""0"" y=""28"" font-size=""96"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?1</text></g>
+<g transform=""translate(133.3, 666.7)"">
+<ellipse cx=""0"" cy=""0"" rx=""86.64500000000001"" ry=""60.651500000000006"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(400.0, 666.7)"">
+<line x1=""-86.64500000000001"" y1=""0"" x2=""86.64500000000001"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(666.7, 666.7)""><text x=""0"" y=""28"" font-size=""96"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?2</text></g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<line x1=""-60.0"" y1=""-60.0"" x2=""60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""-60.0"" x2=""-60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<ellipse cx=""0"" cy=""0"" rx=""60.0"" ry=""42.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<rect x=""-60.0"" y=""-60.0"" width=""120.0"" height=""120.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-60.0"" x2=""0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<polygon points=""0,-54.0 60.0,54.0 -60.0,54.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-60.0"" x2=""0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<ellipse cx=""0"" cy=""0"" rx=""60.0"" ry=""42.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<polygon points=""0,-54.0 60.0,54.0 -60.0,54.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-60.0"" x2=""0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<line x1=""0"" y1=""-60.0"" x2=""0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-60.0"" y1=""-60.0"" x2=""60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""-60.0"" x2=""-60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<rect x=""-60.0"" y=""-60.0"" width=""120.0"" height=""120.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<polygon points=""0,-60.0 60.0,0 0,60.0 -60.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""0"" cy=""0"" rx=""60.0"" ry=""42.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>",c,"Pola: setiap baris, kiri + tengah digabung (overlay) = kanan. Baris 1: circle+pentagon=circle+pentagon, Baris 2: triangle+cross=?1 jadi ?1=triangle+cross, Baris 3: ellipse+line_h=?2 jadi ?2=ellipse+line_h",0,0,0,0,sedang,overlay-grid-3x3
+TIU-M04,4,Figural - Grid 3x3 Overlay (2 kosong) - Variasi,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 800 800"" width=""100%"" height=""100%"">
+<rect x=""0"" y=""0"" width=""800"" height=""800"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""0"" y1=""266.6"" x2=""800"" y2=""266.6"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<line x1=""266.6"" y1=""0"" x2=""266.6"" y2=""800"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<line x1=""0"" y1=""533.2"" x2=""800"" y2=""533.2"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<line x1=""533.2"" y1=""0"" x2=""533.2"" y2=""800"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<g transform=""translate(133.3, 133.3)"">
+<polygon points=""5.3054760956061216e-15,-86.64500000000001 82.40429185439359,-26.77477747761732 50.92865318488134,70.09727747761733 -50.928653184881334,70.09727747761733 -82.40429185439359,-26.77477747761731"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(400.0, 133.3)"">
+<rect x=""-86.64500000000001"" y=""-86.64500000000001"" width=""173.29000000000002"" height=""173.29000000000002"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(666.7, 133.3)"">
+<polygon points=""5.3054760956061216e-15,-86.64500000000001 82.40429185439359,-26.77477747761732 50.92865318488134,70.09727747761733 -50.928653184881334,70.09727747761733 -82.40429185439359,-26.77477747761731"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""-86.64500000000001"" y=""-86.64500000000001"" width=""173.29000000000002"" height=""173.29000000000002"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(133.3, 400.0)"">
+<line x1=""-86.64500000000001"" y1=""0"" x2=""86.64500000000001"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-86.64500000000001"" x2=""0"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(400.0, 400.0)"">
+<polygon points=""0,-86.64500000000001 86.64500000000001,0 0,86.64500000000001 -86.64500000000001,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(666.7, 400.0)""><text x=""0"" y=""28"" font-size=""96"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?1</text></g>
+<g transform=""translate(133.3, 666.7)""><text x=""0"" y=""28"" font-size=""96"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?2</text></g>
+<g transform=""translate(400.0, 666.7)"">
+<line x1=""-86.64500000000001"" y1=""-86.64500000000001"" x2=""86.64500000000001"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""86.64500000000001"" y1=""-86.64500000000001"" x2=""-86.64500000000001"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(666.7, 666.7)"">
+<line x1=""-86.64500000000001"" y1=""0"" x2=""86.64500000000001"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-86.64500000000001"" y1=""-86.64500000000001"" x2=""86.64500000000001"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""86.64500000000001"" y1=""-86.64500000000001"" x2=""-86.64500000000001"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-60.0"" x2=""0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-60.0 60.0,0 0,60.0 -60.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<rect x=""-60.0"" y=""-60.0"" width=""120.0"" height=""120.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<line x1=""-30.0"" y1=""-60.0"" x2=""-30.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-60.0"" x2=""0.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""30.0"" y1=""-60.0"" x2=""30.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<polygon points=""0,-60.0 60.0,0 0,60.0 -60.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-60.0"" x2=""0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-60.0 60.0,0 0,60.0 -60.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<line x1=""-60.0"" y1=""-60.0"" x2=""60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""-60.0"" x2=""-60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""-60.0"" y=""-60.0"" width=""120.0"" height=""120.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<circle cx=""0"" cy=""0"" r=""60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<rect x=""-60.0"" y=""-60.0"" width=""120.0"" height=""120.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-60.0"" x2=""0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>",a,"Pola: setiap baris, kiri + tengah digabung (overlay) = kanan. Baris 1: pentagon+square=pentagon+square, Baris 2: cross+diamond=?1 jadi ?1=cross+diamond, Baris 3: ?2+x_cross=line_h+x_cross jadi ?2=line_h",0,0,0,0,sedang,overlay-grid-3x3
+TIU-M05,5,Figural - Grid 3x3 Overlay (2 kosong) - Variasi,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 800 800"" width=""100%"" height=""100%"">
+<rect x=""0"" y=""0"" width=""800"" height=""800"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""0"" y1=""266.6"" x2=""800"" y2=""266.6"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<line x1=""266.6"" y1=""0"" x2=""266.6"" y2=""800"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<line x1=""0"" y1=""533.2"" x2=""800"" y2=""533.2"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<line x1=""533.2"" y1=""0"" x2=""533.2"" y2=""800"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<g transform=""translate(133.3, 133.3)"">
+<line x1=""0"" y1=""-86.64500000000001"" x2=""0"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(400.0, 133.3)"">
+<polygon points=""5.3054760956061216e-15,-86.64500000000001 82.40429185439359,-26.77477747761732 50.92865318488134,70.09727747761733 -50.928653184881334,70.09727747761733 -82.40429185439359,-26.77477747761731"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(666.7, 133.3)"">
+<line x1=""0"" y1=""-86.64500000000001"" x2=""0"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""5.3054760956061216e-15,-86.64500000000001 82.40429185439359,-26.77477747761732 50.92865318488134,70.09727747761733 -50.928653184881334,70.09727747761733 -82.40429185439359,-26.77477747761731"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(133.3, 400.0)"">
+<rect x=""-86.64500000000001"" y=""-86.64500000000001"" width=""173.29000000000002"" height=""173.29000000000002"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(400.0, 400.0)"">
+<line x1=""-86.64500000000001"" y1=""0"" x2=""86.64500000000001"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(666.7, 400.0)""><text x=""0"" y=""28"" font-size=""96"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?1</text></g>
+<g transform=""translate(133.3, 666.7)"">
+<line x1=""-86.64500000000001"" y1=""0"" x2=""86.64500000000001"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-86.64500000000001"" x2=""0"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(400.0, 666.7)"">
+<circle cx=""0"" cy=""0"" r=""86.64500000000001"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(666.7, 666.7)""><text x=""0"" y=""28"" font-size=""96"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?2</text></g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<line x1=""0"" y1=""-60.0"" x2=""0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<polygon points=""0,-54.0 60.0,54.0 -60.0,54.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-60.0"" y1=""-60.0"" x2=""60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""-60.0"" x2=""-60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<rect x=""-60.0"" y=""-60.0"" width=""120.0"" height=""120.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-60.0"" x2=""0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<rect x=""-60.0"" y=""-60.0"" width=""120.0"" height=""120.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<line x1=""-60.0"" y1=""-60.0"" x2=""60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""-60.0"" x2=""-60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""0"" cy=""0"" rx=""60.0"" ry=""42.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-60.0"" x2=""0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<ellipse cx=""0"" cy=""0"" rx=""60.0"" ry=""42.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-54.0 60.0,54.0 -60.0,54.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-60.0"" x2=""0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-60.0"" x2=""0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>",b,"Pola: setiap baris, kiri + tengah digabung (overlay) = kanan. Baris 1: line_v+pentagon=line_v+pentagon, Baris 2: square+line_h=?1 jadi ?1=square+line_h, Baris 3: cross+circle=?2 jadi ?2=cross+circle",0,0,0,0,sedang,overlay-grid-3x3
+TIU-M06,6,Figural - Grid 3x3 Overlay (2 kosong) - Variasi,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 800 800"" width=""100%"" height=""100%"">
+<rect x=""0"" y=""0"" width=""800"" height=""800"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""0"" y1=""266.6"" x2=""800"" y2=""266.6"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<line x1=""266.6"" y1=""0"" x2=""266.6"" y2=""800"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<line x1=""0"" y1=""533.2"" x2=""800"" y2=""533.2"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<line x1=""533.2"" y1=""0"" x2=""533.2"" y2=""800"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<g transform=""translate(133.3, 133.3)"">
+<line x1=""-86.64500000000001"" y1=""-86.64500000000001"" x2=""86.64500000000001"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""86.64500000000001"" y1=""-86.64500000000001"" x2=""-86.64500000000001"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(400.0, 133.3)"">
+<rect x=""-86.64500000000001"" y=""-86.64500000000001"" width=""173.29000000000002"" height=""173.29000000000002"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(666.7, 133.3)"">
+<line x1=""-86.64500000000001"" y1=""-86.64500000000001"" x2=""86.64500000000001"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""86.64500000000001"" y1=""-86.64500000000001"" x2=""-86.64500000000001"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""-86.64500000000001"" y=""-86.64500000000001"" width=""173.29000000000002"" height=""173.29000000000002"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(133.3, 400.0)""><text x=""0"" y=""28"" font-size=""96"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?1</text></g>
+<g transform=""translate(400.0, 400.0)"">
+<line x1=""-86.64500000000001"" y1=""0"" x2=""86.64500000000001"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(666.7, 400.0)"">
+<polygon points=""0,-86.64500000000001 86.64500000000001,0 0,86.64500000000001 -86.64500000000001,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-86.64500000000001"" y1=""0"" x2=""86.64500000000001"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(133.3, 666.7)"">
+<line x1=""-43.322500000000005"" y1=""-86.64500000000001"" x2=""-43.322500000000005"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-86.64500000000001"" x2=""0.0"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""43.322500000000005"" y1=""-86.64500000000001"" x2=""43.322500000000005"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(400.0, 666.7)"">
+<polygon points=""0,-77.9805 86.64500000000001,77.9805 -86.64500000000001,77.9805"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(666.7, 666.7)""><text x=""0"" y=""28"" font-size=""96"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?2</text></g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<polygon points=""0,-60.0 60.0,0 0,60.0 -60.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<ellipse cx=""0"" cy=""0"" rx=""60.0"" ry=""42.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-60.0"" y1=""-60.0"" x2=""60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""-60.0"" x2=""-60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<line x1=""-60.0"" y1=""-60.0"" x2=""60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""-60.0"" x2=""-60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<ellipse cx=""0"" cy=""0"" rx=""60.0"" ry=""42.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-60.0 60.0,0 0,60.0 -60.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<polygon points=""3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<line x1=""-30.0"" y1=""-60.0"" x2=""-30.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-60.0"" x2=""0.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""30.0"" y1=""-60.0"" x2=""30.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-54.0 60.0,54.0 -60.0,54.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<polygon points=""0,-60.0 60.0,0 0,60.0 -60.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<line x1=""-30.0"" y1=""-60.0"" x2=""-30.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-60.0"" x2=""0.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""30.0"" y1=""-60.0"" x2=""30.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-54.0 60.0,54.0 -60.0,54.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<polygon points=""3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""-60.0"" y=""-60.0"" width=""120.0"" height=""120.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>",d,"Pola: setiap baris, kiri + tengah digabung (overlay) = kanan. Baris 1: x_cross+square=x_cross+square, Baris 2: ?1+line_h=diamond+line_h jadi ?1=diamond, Baris 3: lines_v+triangle=?2 jadi ?2=lines_v+triangle",0,0,0,0,sedang,overlay-grid-3x3
+TIU-M07,7,Figural - Grid 3x3 Overlay (2 kosong) - Variasi,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 800 800"" width=""100%"" height=""100%"">
+<rect x=""0"" y=""0"" width=""800"" height=""800"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""0"" y1=""266.6"" x2=""800"" y2=""266.6"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<line x1=""266.6"" y1=""0"" x2=""266.6"" y2=""800"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<line x1=""0"" y1=""533.2"" x2=""800"" y2=""533.2"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<line x1=""533.2"" y1=""0"" x2=""533.2"" y2=""800"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<g transform=""translate(133.3, 133.3)"">
+<ellipse cx=""0"" cy=""0"" rx=""86.64500000000001"" ry=""60.651500000000006"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(400.0, 133.3)"">
+<line x1=""0"" y1=""-86.64500000000001"" x2=""0"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(666.7, 133.3)"">
+<ellipse cx=""0"" cy=""0"" rx=""86.64500000000001"" ry=""60.651500000000006"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-86.64500000000001"" x2=""0"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(133.3, 400.0)""><text x=""0"" y=""28"" font-size=""96"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?1</text></g>
+<g transform=""translate(400.0, 400.0)"">
+<polygon points=""0,-77.9805 86.64500000000001,77.9805 -86.64500000000001,77.9805"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(666.7, 400.0)"">
+<polygon points=""0,-86.64500000000001 86.64500000000001,0 0,86.64500000000001 -86.64500000000001,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-77.9805 86.64500000000001,77.9805 -86.64500000000001,77.9805"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(133.3, 666.7)"">
+<line x1=""-86.64500000000001"" y1=""0"" x2=""86.64500000000001"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(400.0, 666.7)"">
+<polygon points=""5.3054760956061216e-15,-86.64500000000001 82.40429185439359,-26.77477747761732 50.92865318488134,70.09727747761733 -50.928653184881334,70.09727747761733 -82.40429185439359,-26.77477747761731"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(666.7, 666.7)""><text x=""0"" y=""28"" font-size=""96"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?2</text></g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<polygon points=""0,-60.0 60.0,0 0,60.0 -60.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<rect x=""-60.0"" y=""-60.0"" width=""120.0"" height=""120.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-60.0 60.0,0 0,60.0 -60.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<circle cx=""0"" cy=""0"" r=""60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<polygon points=""0,-60.0 60.0,0 0,60.0 -60.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""-60.0"" y=""-60.0"" width=""120.0"" height=""120.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<polygon points=""0,-60.0 60.0,0 0,60.0 -60.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<rect x=""-60.0"" y=""-60.0"" width=""120.0"" height=""120.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<polygon points=""0,-54.0 60.0,54.0 -60.0,54.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<polygon points=""0,-54.0 60.0,54.0 -60.0,54.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>",c,"Pola: setiap baris, kiri + tengah digabung (overlay) = kanan. Baris 1: ellipse+line_v=ellipse+line_v, Baris 2: ?1+triangle=diamond+triangle jadi ?1=diamond, Baris 3: line_h+pentagon=?2 jadi ?2=line_h+pentagon",0,0,0,0,sedang,overlay-grid-3x3
+TIU-M08,8,Figural - Grid 3x3 Overlay (2 kosong) - Variasi,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 800 800"" width=""100%"" height=""100%"">
+<rect x=""0"" y=""0"" width=""800"" height=""800"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""0"" y1=""266.6"" x2=""800"" y2=""266.6"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<line x1=""266.6"" y1=""0"" x2=""266.6"" y2=""800"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<line x1=""0"" y1=""533.2"" x2=""800"" y2=""533.2"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<line x1=""533.2"" y1=""0"" x2=""533.2"" y2=""800"" stroke=""#999"" stroke-width=""1"" stroke-dasharray=""4,3""/>
+<g transform=""translate(133.3, 133.3)"">
+<line x1=""-43.322500000000005"" y1=""-86.64500000000001"" x2=""-43.322500000000005"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-86.64500000000001"" x2=""0.0"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""43.322500000000005"" y1=""-86.64500000000001"" x2=""43.322500000000005"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(400.0, 133.3)"">
+<rect x=""-86.64500000000001"" y=""-86.64500000000001"" width=""173.29000000000002"" height=""173.29000000000002"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(666.7, 133.3)"">
+<line x1=""-43.322500000000005"" y1=""-86.64500000000001"" x2=""-43.322500000000005"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-86.64500000000001"" x2=""0.0"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""43.322500000000005"" y1=""-86.64500000000001"" x2=""43.322500000000005"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""-86.64500000000001"" y=""-86.64500000000001"" width=""173.29000000000002"" height=""173.29000000000002"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(133.3, 400.0)"">
+<ellipse cx=""0"" cy=""0"" rx=""86.64500000000001"" ry=""60.651500000000006"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(400.0, 400.0)"">
+<line x1=""0"" y1=""-86.64500000000001"" x2=""0"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(666.7, 400.0)""><text x=""0"" y=""28"" font-size=""96"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?1</text></g>
+<g transform=""translate(133.3, 666.7)""><text x=""0"" y=""28"" font-size=""96"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?2</text></g>
+<g transform=""translate(400.0, 666.7)"">
+<polygon points=""0,-86.64500000000001 86.64500000000001,0 0,86.64500000000001 -86.64500000000001,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(666.7, 666.7)"">
+<line x1=""-86.64500000000001"" y1=""-86.64500000000001"" x2=""86.64500000000001"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""86.64500000000001"" y1=""-86.64500000000001"" x2=""-86.64500000000001"" y2=""86.64500000000001"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-86.64500000000001 86.64500000000001,0 0,86.64500000000001 -86.64500000000001,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<polygon points=""3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<line x1=""-60.0"" y1=""-60.0"" x2=""60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""-60.0"" x2=""-60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<ellipse cx=""0"" cy=""0"" rx=""60.0"" ry=""42.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-60.0"" x2=""0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<line x1=""-60.0"" y1=""-60.0"" x2=""60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""-60.0"" x2=""-60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<polygon points=""0,-54.0 60.0,54.0 -60.0,54.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<line x1=""-30.0"" y1=""-60.0"" x2=""-30.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-60.0"" x2=""0.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""30.0"" y1=""-60.0"" x2=""30.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-60.0"" x2=""0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<ellipse cx=""0"" cy=""0"" rx=""60.0"" ry=""42.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-60.0"" x2=""0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<rect x=""-60.0"" y=""-60.0"" width=""120.0"" height=""120.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-60.0"" y1=""0"" x2=""60.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""1"" y=""1"" width=""398"" height=""398"" fill=""none"" stroke=""#333"" stroke-width=""2""/>
+<line x1=""200.0"" y1=""10"" x2=""200.0"" y2=""380"" stroke=""#ccc"" stroke-width=""1"" stroke-dasharray=""3,2""/>
+<text x=""100.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">1</text>
+<text x=""300.0"" y=""392"" font-size=""11"" text-anchor=""middle"" fill=""#888"">2</text>
+<g transform=""translate(100.0, 180.0)"">
+<rect x=""-60.0"" y=""-60.0"" width=""120.0"" height=""120.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<g transform=""translate(300.0, 180.0)"">
+<circle cx=""0"" cy=""0"" r=""60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-60.0"" y1=""-60.0"" x2=""60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""-60.0"" x2=""-60.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>",b,"Pola: setiap baris, kiri + tengah digabung (overlay) = kanan. Baris 1: lines_v+square=lines_v+square, Baris 2: ellipse+line_v=?1 jadi ?1=ellipse+line_v, Baris 3: ?2+diamond=x_cross+diamond jadi ?2=x_cross",0,0,0,0,sedang,overlay-grid-3x3
+TIU-M09,9,Figural - Cari Pola Berbeda (Odd One Out),"Diantara lima pilihan gambar yang disajikan, carilah satu gambar yang TIDAK memiliki kesamaan pola dengan empat gambar lain!","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<polygon points=""4.2862637970157365e-15,-70.0 66.57395614066074,-21.631189606246316 41.14496766047312,56.63118960624632 -41.144967660473114,56.63118960624632 -66.57395614066075,-21.63118960624631"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-35.0"" y1=""-70.0"" x2=""-35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-70.0"" x2=""0.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""35.0"" y1=""-70.0"" x2=""35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<polygon points=""4.2862637970157365e-15,-70.0 66.57395614066074,-21.631189606246316 41.14496766047312,56.63118960624632 -41.144967660473114,56.63118960624632 -66.57395614066075,-21.63118960624631"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<polygon points=""4.2862637970157365e-15,-70.0 66.57395614066074,-21.631189606246316 41.14496766047312,56.63118960624632 -41.144967660473114,56.63118960624632 -66.57395614066075,-21.63118960624631"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<polygon points=""4.2862637970157365e-15,-70.0 66.57395614066074,-21.631189606246316 41.14496766047312,56.63118960624632 -41.144967660473114,56.63118960624632 -66.57395614066075,-21.63118960624631"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""0"" cy=""0"" rx=""70.0"" ry=""49.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>",b,4 gambar adalah overlay dari pentagon dengan shape lain. Gambar B (diamond+lines_v) tidak mengandung pentagon.,0,0,0,0,sedang,odd-one-out
+TIU-M10,10,Figural - Cari Pola Berbeda (Odd One Out),"Diantara lima pilihan gambar yang disajikan, carilah satu gambar yang TIDAK memiliki kesamaan pola dengan empat gambar lain!","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""0"" cy=""0"" rx=""70.0"" ry=""49.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<polygon points=""4.2862637970157365e-15,-70.0 66.57395614066074,-21.631189606246316 41.14496766047312,56.63118960624632 -41.144967660473114,56.63118960624632 -66.57395614066075,-21.63118960624631"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""-70.0"" x2=""70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""70.0"" y1=""-70.0"" x2=""-70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""4.2862637970157365e-15,-70.0 66.57395614066074,-21.631189606246316 41.14496766047312,56.63118960624632 -41.144967660473114,56.63118960624632 -66.57395614066075,-21.63118960624631"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>",c,4 gambar adalah overlay dari diamond dengan shape lain. Gambar C (pentagon+triangle) tidak mengandung diamond.,0,0,0,0,sedang,odd-one-out
+TIU-M11,11,Figural - Cari Pola Berbeda (Odd One Out),"Diantara lima pilihan gambar yang disajikan, carilah satu gambar yang TIDAK memiliki kesamaan pola dengan empat gambar lain!","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<ellipse cx=""0"" cy=""0"" rx=""70.0"" ry=""49.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""4.2862637970157365e-15,-70.0 66.57395614066074,-21.631189606246316 41.14496766047312,56.63118960624632 -41.144967660473114,56.63118960624632 -66.57395614066075,-21.63118960624631"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-35.0"" y1=""-70.0"" x2=""-35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-70.0"" x2=""0.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""35.0"" y1=""-70.0"" x2=""35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""-70.0"" x2=""70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""70.0"" y1=""-70.0"" x2=""-70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<ellipse cx=""0"" cy=""0"" rx=""70.0"" ry=""49.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<ellipse cx=""0"" cy=""0"" rx=""70.0"" ry=""49.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<ellipse cx=""0"" cy=""0"" rx=""70.0"" ry=""49.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>",b,4 gambar adalah overlay dari ellipse dengan shape lain. Gambar B (lines_v+x_cross) tidak mengandung ellipse.,0,0,0,0,sedang,odd-one-out
+TIU-M12,12,Figural - Cari Pola Berbeda (Odd One Out),"Diantara lima pilihan gambar yang disajikan, carilah satu gambar yang TIDAK memiliki kesamaan pola dengan empat gambar lain!","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-35.0"" y1=""-70.0"" x2=""-35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-70.0"" x2=""0.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""35.0"" y1=""-70.0"" x2=""35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<polygon points=""4.2862637970157365e-15,-70.0 66.57395614066074,-21.631189606246316 41.14496766047312,56.63118960624632 -41.144967660473114,56.63118960624632 -66.57395614066075,-21.63118960624631"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>",d,4 gambar adalah overlay dari triangle dengan shape lain. Gambar D (pentagon+circle) tidak mengandung triangle.,0,0,0,0,sedang,odd-one-out
+TIU-M13,13,Figural - Cari Pola Berbeda (Odd One Out),"Diantara lima pilihan gambar yang disajikan, carilah satu gambar yang TIDAK memiliki kesamaan pola dengan empat gambar lain!","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""0"" cy=""0"" rx=""70.0"" ry=""49.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-35.0"" y1=""-70.0"" x2=""-35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-70.0"" x2=""0.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""35.0"" y1=""-70.0"" x2=""35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>",c,4 gambar adalah overlay dari line_h dengan shape lain. Gambar C (circle+square) tidak mengandung line_h.,0,0,0,0,sedang,odd-one-out
+TIU-M14,14,Figural - Cari Pola Berbeda (Odd One Out),"Diantara lima pilihan gambar yang disajikan, carilah satu gambar yang TIDAK memiliki kesamaan pola dengan empat gambar lain!","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-35.0"" y1=""-70.0"" x2=""-35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-70.0"" x2=""0.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""35.0"" y1=""-70.0"" x2=""35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""-70.0"" x2=""70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""70.0"" y1=""-70.0"" x2=""-70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""-70.0"" x2=""70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""70.0"" y1=""-70.0"" x2=""-70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""4.2862637970157365e-15,-70.0 66.57395614066074,-21.631189606246316 41.14496766047312,56.63118960624632 -41.144967660473114,56.63118960624632 -66.57395614066075,-21.63118960624631"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>",c,4 gambar adalah overlay dari circle dengan shape lain. Gambar C (x_cross+cross) tidak mengandung circle.,0,0,0,0,sedang,odd-one-out
+TIU-M15,15,Figural - Cari Pola Berbeda (Odd One Out),"Diantara lima pilihan gambar yang disajikan, carilah satu gambar yang TIDAK memiliki kesamaan pola dengan empat gambar lain!","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""-70.0"" x2=""70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""70.0"" y1=""-70.0"" x2=""-70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""0"" cy=""0"" rx=""70.0"" ry=""49.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>",c,4 gambar adalah overlay dari circle dengan shape lain. Gambar C (triangle+line_v) tidak mengandung circle.,0,0,0,0,sedang,odd-one-out
+TIU-M16,16,Figural - Cari Pola Berbeda (Odd One Out),"Diantara lima pilihan gambar yang disajikan, carilah satu gambar yang TIDAK memiliki kesamaan pola dengan empat gambar lain!","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""0"" cy=""0"" rx=""70.0"" ry=""49.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>",a,4 gambar adalah overlay dari square dengan shape lain. Gambar A (line_v+line_h) tidak mengandung square.,0,0,0,0,sedang,odd-one-out
+TIU-M17,17,Figural - Analogi (A:B = C:?),"Perhatikan analogi figural berikut. A:B = C:? Tentukan pilihan yang tepat.
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 1340 400"" width=""100%"" height=""100%"">
+<g transform=""translate(0,0)""><rect x=""7"" y=""7"" width=""371"" height=""371"" fill=""none"" stroke=""#888"" stroke-width=""2""/><g transform=""translate(192.5, 177.5)""><rect x=""-55.5"" y=""-55.5"" width=""111"" height=""111"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/></g><text x=""192.5"" y=""381"" font-size=""14"" text-anchor=""middle"" fill=""#888"">A</text></g>
+<g transform=""translate(470,0)""><rect x=""7"" y=""7"" width=""371"" height=""371"" fill=""none"" stroke=""#888"" stroke-width=""2""/><g transform=""translate(192.5, 177.5)""><rect x=""-55.5"" y=""-55.5"" width=""111"" height=""111"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-49.95 55.5,49.95 -55.5,49.95"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/></g><text x=""192.5"" y=""381"" font-size=""14"" text-anchor=""middle"" fill=""#888"">B</text></g>
+<g transform=""translate(940,0)""><rect x=""7"" y=""7"" width=""371"" height=""371"" fill=""none"" stroke=""#888"" stroke-width=""2""/><g transform=""translate(192.5, 177.5)""><line x1=""-55.5"" y1=""0"" x2=""55.5"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/></g><text x=""192.5"" y=""381"" font-size=""14"" text-anchor=""middle"" fill=""#888"">C</text></g>
+<text x=""427.5"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">:</text>
+<text x=""897.5"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">=</text>
+<text x=""1315.0"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>",d,Pola: A ke B ditambah shape triangle. Maka C = line_h ditambah triangle = line_h+triangle. Jawaban: D.,0,0,0,0,sedang,analogi
+TIU-M18,18,Figural - Analogi (A:B = C:?),"Perhatikan analogi figural berikut. A:B = C:? Tentukan pilihan yang tepat.
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 1340 400"" width=""100%"" height=""100%"">
+<g transform=""translate(0,0)""><rect x=""7"" y=""7"" width=""371"" height=""371"" fill=""none"" stroke=""#888"" stroke-width=""2""/><g transform=""translate(192.5, 177.5)""><polygon points=""3.398394867633905e-15,-55.5 52.78363665438102,-17.150443187809582 32.62208150223226,44.900443187809586 -32.622081502232255,44.900443187809586 -52.78363665438103,-17.150443187809575"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/></g><text x=""192.5"" y=""381"" font-size=""14"" text-anchor=""middle"" fill=""#888"">A</text></g>
+<g transform=""translate(470,0)""><rect x=""7"" y=""7"" width=""371"" height=""371"" fill=""none"" stroke=""#888"" stroke-width=""2""/><g transform=""translate(192.5, 177.5)""><polygon points=""3.398394867633905e-15,-55.5 52.78363665438102,-17.150443187809582 32.62208150223226,44.900443187809586 -32.622081502232255,44.900443187809586 -52.78363665438103,-17.150443187809575"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-55.5"" y1=""0"" x2=""55.5"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-55.5"" x2=""0"" y2=""55.5"" stroke=""#000000"" stroke-width=""2.2""/></g><text x=""192.5"" y=""381"" font-size=""14"" text-anchor=""middle"" fill=""#888"">B</text></g>
+<g transform=""translate(940,0)""><rect x=""7"" y=""7"" width=""371"" height=""371"" fill=""none"" stroke=""#888"" stroke-width=""2""/><g transform=""translate(192.5, 177.5)""><line x1=""-55.5"" y1=""0"" x2=""55.5"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/></g><text x=""192.5"" y=""381"" font-size=""14"" text-anchor=""middle"" fill=""#888"">C</text></g>
+<text x=""427.5"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">:</text>
+<text x=""897.5"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">=</text>
+<text x=""1315.0"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>",e,Pola: A ke B ditambah shape cross. Maka C = line_h ditambah cross = line_h+cross. Jawaban: E.,0,0,0,0,sedang,analogi
+TIU-M19,19,Figural - Analogi (A:B = C:?),"Perhatikan analogi figural berikut. A:B = C:? Tentukan pilihan yang tepat.
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 1340 400"" width=""100%"" height=""100%"">
+<g transform=""translate(0,0)""><rect x=""7"" y=""7"" width=""371"" height=""371"" fill=""none"" stroke=""#888"" stroke-width=""2""/><g transform=""translate(192.5, 177.5)""><ellipse cx=""0"" cy=""0"" rx=""55.5"" ry=""38.849999999999994"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/></g><text x=""192.5"" y=""381"" font-size=""14"" text-anchor=""middle"" fill=""#888"">A</text></g>
+<g transform=""translate(470,0)""><rect x=""7"" y=""7"" width=""371"" height=""371"" fill=""none"" stroke=""#888"" stroke-width=""2""/><g transform=""translate(192.5, 177.5)""><ellipse cx=""0"" cy=""0"" rx=""55.5"" ry=""38.849999999999994"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-55.5"" x2=""0"" y2=""55.5"" stroke=""#000000"" stroke-width=""2.2""/></g><text x=""192.5"" y=""381"" font-size=""14"" text-anchor=""middle"" fill=""#888"">B</text></g>
+<g transform=""translate(940,0)""><rect x=""7"" y=""7"" width=""371"" height=""371"" fill=""none"" stroke=""#888"" stroke-width=""2""/><g transform=""translate(192.5, 177.5)""><line x1=""-27.75"" y1=""-55.5"" x2=""-27.75"" y2=""55.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-55.5"" x2=""0.0"" y2=""55.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""27.75"" y1=""-55.5"" x2=""27.75"" y2=""55.5"" stroke=""#000000"" stroke-width=""2.2""/></g><text x=""192.5"" y=""381"" font-size=""14"" text-anchor=""middle"" fill=""#888"">C</text></g>
+<text x=""427.5"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">:</text>
+<text x=""897.5"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">=</text>
+<text x=""1315.0"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-35.0"" y1=""-70.0"" x2=""-35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-70.0"" x2=""0.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""35.0"" y1=""-70.0"" x2=""35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-35.0"" y1=""-70.0"" x2=""-35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-70.0"" x2=""0.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""35.0"" y1=""-70.0"" x2=""35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-35.0"" y1=""-70.0"" x2=""-35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-70.0"" x2=""0.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""35.0"" y1=""-70.0"" x2=""35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-35.0"" y1=""-70.0"" x2=""-35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-70.0"" x2=""0.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""35.0"" y1=""-70.0"" x2=""35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-35.0"" y1=""-70.0"" x2=""-35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-70.0"" x2=""0.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""35.0"" y1=""-70.0"" x2=""35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>",c,Pola: A ke B ditambah shape line_v. Maka C = lines_v ditambah line_v = lines_v+line_v. Jawaban: C.,0,0,0,0,sedang,analogi
+TIU-M20,20,Figural - Analogi (A:B = C:?),"Perhatikan analogi figural berikut. A:B = C:? Tentukan pilihan yang tepat.
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 1340 400"" width=""100%"" height=""100%"">
+<g transform=""translate(0,0)""><rect x=""7"" y=""7"" width=""371"" height=""371"" fill=""none"" stroke=""#888"" stroke-width=""2""/><g transform=""translate(192.5, 177.5)""><ellipse cx=""0"" cy=""0"" rx=""55.5"" ry=""38.849999999999994"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/></g><text x=""192.5"" y=""381"" font-size=""14"" text-anchor=""middle"" fill=""#888"">A</text></g>
+<g transform=""translate(470,0)""><rect x=""7"" y=""7"" width=""371"" height=""371"" fill=""none"" stroke=""#888"" stroke-width=""2""/><g transform=""translate(192.5, 177.5)""><ellipse cx=""0"" cy=""0"" rx=""55.5"" ry=""38.849999999999994"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-55.5"" y1=""0"" x2=""55.5"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/></g><text x=""192.5"" y=""381"" font-size=""14"" text-anchor=""middle"" fill=""#888"">B</text></g>
+<g transform=""translate(940,0)""><rect x=""7"" y=""7"" width=""371"" height=""371"" fill=""none"" stroke=""#888"" stroke-width=""2""/><g transform=""translate(192.5, 177.5)""><polygon points=""0,-49.95 55.5,49.95 -55.5,49.95"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/></g><text x=""192.5"" y=""381"" font-size=""14"" text-anchor=""middle"" fill=""#888"">C</text></g>
+<text x=""427.5"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">:</text>
+<text x=""897.5"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">=</text>
+<text x=""1315.0"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>",d,Pola: A ke B ditambah shape line_h. Maka C = triangle ditambah line_h = triangle+line_h. Jawaban: D.,0,0,0,0,sedang,analogi
+TIU-M21,21,Figural - Analogi (A:B = C:?),"Perhatikan analogi figural berikut. A:B = C:? Tentukan pilihan yang tepat.
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 1340 400"" width=""100%"" height=""100%"">
+<g transform=""translate(0,0)""><rect x=""7"" y=""7"" width=""371"" height=""371"" fill=""none"" stroke=""#888"" stroke-width=""2""/><g transform=""translate(192.5, 177.5)""><polygon points=""0,-55.5 55.5,0 0,55.5 -55.5,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/></g><text x=""192.5"" y=""381"" font-size=""14"" text-anchor=""middle"" fill=""#888"">A</text></g>
+<g transform=""translate(470,0)""><rect x=""7"" y=""7"" width=""371"" height=""371"" fill=""none"" stroke=""#888"" stroke-width=""2""/><g transform=""translate(192.5, 177.5)""><polygon points=""0,-55.5 55.5,0 0,55.5 -55.5,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-27.75"" y1=""-55.5"" x2=""-27.75"" y2=""55.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-55.5"" x2=""0.0"" y2=""55.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""27.75"" y1=""-55.5"" x2=""27.75"" y2=""55.5"" stroke=""#000000"" stroke-width=""2.2""/></g><text x=""192.5"" y=""381"" font-size=""14"" text-anchor=""middle"" fill=""#888"">B</text></g>
+<g transform=""translate(940,0)""><rect x=""7"" y=""7"" width=""371"" height=""371"" fill=""none"" stroke=""#888"" stroke-width=""2""/><g transform=""translate(192.5, 177.5)""><line x1=""-55.5"" y1=""-55.5"" x2=""55.5"" y2=""55.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""55.5"" y1=""-55.5"" x2=""-55.5"" y2=""55.5"" stroke=""#000000"" stroke-width=""2.2""/></g><text x=""192.5"" y=""381"" font-size=""14"" text-anchor=""middle"" fill=""#888"">C</text></g>
+<text x=""427.5"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">:</text>
+<text x=""897.5"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">=</text>
+<text x=""1315.0"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-35.0"" y1=""-70.0"" x2=""-35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-70.0"" x2=""0.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""35.0"" y1=""-70.0"" x2=""35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""-70.0"" x2=""70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""70.0"" y1=""-70.0"" x2=""-70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""-70.0"" x2=""70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""70.0"" y1=""-70.0"" x2=""-70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-35.0"" y1=""-70.0"" x2=""-35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-70.0"" x2=""0.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""35.0"" y1=""-70.0"" x2=""35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""-70.0"" x2=""70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""70.0"" y1=""-70.0"" x2=""-70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""0"" cy=""0"" rx=""70.0"" ry=""49.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""-70.0"" x2=""70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""70.0"" y1=""-70.0"" x2=""-70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""-70.0"" x2=""70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""70.0"" y1=""-70.0"" x2=""-70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>",c,Pola: A ke B ditambah shape lines_v. Maka C = x_cross ditambah lines_v = x_cross+lines_v. Jawaban: C.,0,0,0,0,sedang,analogi
+TIU-M22,22,Figural - Analogi (A:B = C:?),"Perhatikan analogi figural berikut. A:B = C:? Tentukan pilihan yang tepat.
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 1340 400"" width=""100%"" height=""100%"">
+<g transform=""translate(0,0)""><rect x=""7"" y=""7"" width=""371"" height=""371"" fill=""none"" stroke=""#888"" stroke-width=""2""/><g transform=""translate(192.5, 177.5)""><line x1=""-55.5"" y1=""0"" x2=""55.5"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-55.5"" x2=""0"" y2=""55.5"" stroke=""#000000"" stroke-width=""2.2""/></g><text x=""192.5"" y=""381"" font-size=""14"" text-anchor=""middle"" fill=""#888"">A</text></g>
+<g transform=""translate(470,0)""><rect x=""7"" y=""7"" width=""371"" height=""371"" fill=""none"" stroke=""#888"" stroke-width=""2""/><g transform=""translate(192.5, 177.5)""><line x1=""-55.5"" y1=""0"" x2=""55.5"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-55.5"" x2=""0"" y2=""55.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-49.95 55.5,49.95 -55.5,49.95"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/></g><text x=""192.5"" y=""381"" font-size=""14"" text-anchor=""middle"" fill=""#888"">B</text></g>
+<g transform=""translate(940,0)""><rect x=""7"" y=""7"" width=""371"" height=""371"" fill=""none"" stroke=""#888"" stroke-width=""2""/><g transform=""translate(192.5, 177.5)""><circle cx=""0"" cy=""0"" r=""55.5"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/></g><text x=""192.5"" y=""381"" font-size=""14"" text-anchor=""middle"" fill=""#888"">C</text></g>
+<text x=""427.5"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">:</text>
+<text x=""897.5"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">=</text>
+<text x=""1315.0"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-35.0"" y1=""-70.0"" x2=""-35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-70.0"" x2=""0.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""35.0"" y1=""-70.0"" x2=""35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>",d,Pola: A ke B ditambah shape triangle. Maka C = circle ditambah triangle = circle+triangle. Jawaban: D.,0,0,0,0,sedang,analogi
+TIU-M23,23,Figural - Analogi (A:B = C:?),"Perhatikan analogi figural berikut. A:B = C:? Tentukan pilihan yang tepat.
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 1340 400"" width=""100%"" height=""100%"">
+<g transform=""translate(0,0)""><rect x=""7"" y=""7"" width=""371"" height=""371"" fill=""none"" stroke=""#888"" stroke-width=""2""/><g transform=""translate(192.5, 177.5)""><circle cx=""0"" cy=""0"" r=""55.5"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/></g><text x=""192.5"" y=""381"" font-size=""14"" text-anchor=""middle"" fill=""#888"">A</text></g>
+<g transform=""translate(470,0)""><rect x=""7"" y=""7"" width=""371"" height=""371"" fill=""none"" stroke=""#888"" stroke-width=""2""/><g transform=""translate(192.5, 177.5)""><circle cx=""0"" cy=""0"" r=""55.5"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-55.5"" y1=""-55.5"" x2=""55.5"" y2=""55.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""55.5"" y1=""-55.5"" x2=""-55.5"" y2=""55.5"" stroke=""#000000"" stroke-width=""2.2""/></g><text x=""192.5"" y=""381"" font-size=""14"" text-anchor=""middle"" fill=""#888"">B</text></g>
+<g transform=""translate(940,0)""><rect x=""7"" y=""7"" width=""371"" height=""371"" fill=""none"" stroke=""#888"" stroke-width=""2""/><g transform=""translate(192.5, 177.5)""><rect x=""-55.5"" y=""-55.5"" width=""111"" height=""111"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/></g><text x=""192.5"" y=""381"" font-size=""14"" text-anchor=""middle"" fill=""#888"">C</text></g>
+<text x=""427.5"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">:</text>
+<text x=""897.5"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">=</text>
+<text x=""1315.0"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""-70.0"" x2=""70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""70.0"" y1=""-70.0"" x2=""-70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""386"" height=""386"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""-70.0"" x2=""70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""70.0"" y1=""-70.0"" x2=""-70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200.0"" y=""392"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>",b,Pola: A ke B ditambah shape x_cross. Maka C = square ditambah x_cross = square+x_cross. Jawaban: B.,0,0,0,0,sedang,analogi
+TIU-M24,24,Figural - Pola 5 Langkah,"Perhatikan pola lima kotak figural berikut. Tentukan kotak yang tepat untuk mengisi posisi kotak ke-4 yang kosong (bertanda ?).
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200, 185)"">
+<line x1=""-47.5"" y1=""0"" x2=""47.5"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">K1</text>
+</svg>
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200, 185)"">
+<line x1=""-47.5"" y1=""0"" x2=""47.5"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-47.5"" x2=""0"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">K2</text>
+</svg>
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200, 185)"">
+<line x1=""-47.5"" y1=""0"" x2=""47.5"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-47.5"" x2=""0"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""47.5"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">K3</text>
+</svg>
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%""><rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#888"" stroke-width=""3"" stroke-dasharray=""8,8""/><text x=""200"" y=""210"" font-size=""72"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg>
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200, 185)"">
+<line x1=""-47.5"" y1=""0"" x2=""47.5"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-47.5"" x2=""0"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""47.5"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-47.5 47.5,0 0,47.5 -47.5,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-47.5"" y1=""-47.5"" x2=""47.5"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""47.5"" y1=""-47.5"" x2=""-47.5"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">K5</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""-70.0"" x2=""70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""70.0"" y1=""-70.0"" x2=""-70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""-70.0"" x2=""70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""70.0"" y1=""-70.0"" x2=""-70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>",d,"Pola: tiap langkah ditambah 1 shape. K1=line_h, K2=line_h+line_v, K3=line_h+line_v+circle, K5=line_h+line_v+circle+diamond+x_cross. Maka K4=line_h+line_v+circle+diamond. Jawaban: D.",0,0,0,0,sedang,pola-5-langkah
+TIU-M25,25,Figural - Pola 5 Langkah,"Perhatikan pola lima kotak figural berikut. Tentukan kotak yang tepat untuk mengisi posisi kotak ke-4 yang kosong (bertanda ?).
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200, 185)"">
+<rect x=""-47.5"" y=""-47.5"" width=""95"" height=""95"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">K1</text>
+</svg>
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200, 185)"">
+<rect x=""-47.5"" y=""-47.5"" width=""95"" height=""95"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-47.5"" y1=""0"" x2=""47.5"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-47.5"" x2=""0"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">K2</text>
+</svg>
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200, 185)"">
+<rect x=""-47.5"" y=""-47.5"" width=""95"" height=""95"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-47.5"" y1=""0"" x2=""47.5"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-47.5"" x2=""0"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-47.5 47.5,0 0,47.5 -47.5,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">K3</text>
+</svg>
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%""><rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#888"" stroke-width=""3"" stroke-dasharray=""8,8""/><text x=""200"" y=""210"" font-size=""72"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg>
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200, 185)"">
+<rect x=""-47.5"" y=""-47.5"" width=""95"" height=""95"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-47.5"" y1=""0"" x2=""47.5"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-47.5"" x2=""0"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-47.5 47.5,0 0,47.5 -47.5,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-47.5"" y1=""0"" x2=""47.5"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-47.5"" x2=""0"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">K5</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""0"" cy=""0"" rx=""70.0"" ry=""49.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>",d,"Pola: tiap langkah ditambah 1 shape. K1=square, K2=square+cross, K3=square+cross+diamond, K5=square+cross+diamond+line_h+line_v. Maka K4=square+cross+diamond+line_h. Jawaban: D.",0,0,0,0,sedang,pola-5-langkah
+TIU-M26,26,Figural - Pola 5 Langkah,"Perhatikan pola lima kotak figural berikut. Tentukan kotak yang tepat untuk mengisi posisi kotak ke-4 yang kosong (bertanda ?).
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200, 185)"">
+<rect x=""-47.5"" y=""-47.5"" width=""95"" height=""95"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">K1</text>
+</svg>
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200, 185)"">
+<rect x=""-47.5"" y=""-47.5"" width=""95"" height=""95"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""47.5"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">K2</text>
+</svg>
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200, 185)"">
+<rect x=""-47.5"" y=""-47.5"" width=""95"" height=""95"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""47.5"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-47.5"" y1=""-47.5"" x2=""47.5"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""47.5"" y1=""-47.5"" x2=""-47.5"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">K3</text>
+</svg>
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%""><rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#888"" stroke-width=""3"" stroke-dasharray=""8,8""/><text x=""200"" y=""210"" font-size=""72"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg>
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200, 185)"">
+<rect x=""-47.5"" y=""-47.5"" width=""95"" height=""95"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""47.5"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-47.5"" y1=""-47.5"" x2=""47.5"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""47.5"" y1=""-47.5"" x2=""-47.5"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-47.5"" y1=""0"" x2=""47.5"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-47.5"" x2=""0"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-47.5"" x2=""0"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">K5</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""-70.0"" x2=""70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""70.0"" y1=""-70.0"" x2=""-70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""-70.0"" x2=""70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""70.0"" y1=""-70.0"" x2=""-70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""-70.0"" x2=""70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""70.0"" y1=""-70.0"" x2=""-70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""-70.0"" x2=""70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""70.0"" y1=""-70.0"" x2=""-70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""-70.0"" x2=""70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""70.0"" y1=""-70.0"" x2=""-70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>",d,"Pola: tiap langkah ditambah 1 shape. K1=square, K2=square+circle, K3=square+circle+x_cross, K5=square+circle+x_cross+cross+line_v. Maka K4=square+circle+x_cross+cross. Jawaban: D.",0,0,0,0,sedang,pola-5-langkah
+TIU-M27,27,Figural - Pola 5 Langkah,"Perhatikan pola lima kotak figural berikut. Tentukan kotak yang tepat untuk mengisi posisi kotak ke-4 yang kosong (bertanda ?).
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200, 185)"">
+<line x1=""-23.75"" y1=""-47.5"" x2=""-23.75"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-47.5"" x2=""0.0"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""23.75"" y1=""-47.5"" x2=""23.75"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">K1</text>
+</svg>
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200, 185)"">
+<line x1=""-23.75"" y1=""-47.5"" x2=""-23.75"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-47.5"" x2=""0.0"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""23.75"" y1=""-47.5"" x2=""23.75"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-47.5"" y1=""0"" x2=""47.5"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">K2</text>
+</svg>
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200, 185)"">
+<line x1=""-23.75"" y1=""-47.5"" x2=""-23.75"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-47.5"" x2=""0.0"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""23.75"" y1=""-47.5"" x2=""23.75"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-47.5"" y1=""0"" x2=""47.5"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-47.5 47.5,0 0,47.5 -47.5,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">K3</text>
+</svg>
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%""><rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#888"" stroke-width=""3"" stroke-dasharray=""8,8""/><text x=""200"" y=""210"" font-size=""72"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg>
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200, 185)"">
+<line x1=""-23.75"" y1=""-47.5"" x2=""-23.75"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-47.5"" x2=""0.0"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""23.75"" y1=""-47.5"" x2=""23.75"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-47.5"" y1=""0"" x2=""47.5"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-47.5 47.5,0 0,47.5 -47.5,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-47.5"" x2=""0"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-47.5"" y1=""0"" x2=""47.5"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-47.5"" x2=""0"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">K5</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-35.0"" y1=""-70.0"" x2=""-35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-70.0"" x2=""0.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""35.0"" y1=""-70.0"" x2=""35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-35.0"" y1=""-70.0"" x2=""-35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-70.0"" x2=""0.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""35.0"" y1=""-70.0"" x2=""35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-35.0"" y1=""-70.0"" x2=""-35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-70.0"" x2=""0.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""35.0"" y1=""-70.0"" x2=""35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-35.0"" y1=""-70.0"" x2=""-35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-70.0"" x2=""0.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""35.0"" y1=""-70.0"" x2=""35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-35.0"" y1=""-70.0"" x2=""-35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-70.0"" x2=""0.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""35.0"" y1=""-70.0"" x2=""35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>",d,"Pola: tiap langkah ditambah 1 shape. K1=lines_v, K2=lines_v+line_h, K3=lines_v+line_h+diamond, K5=lines_v+line_h+diamond+line_v+cross. Maka K4=lines_v+line_h+diamond+line_v. Jawaban: D.",0,0,0,0,sedang,pola-5-langkah
+TIU-M28,28,Figural - Pola 5 Langkah,"Perhatikan pola lima kotak figural berikut. Tentukan kotak yang tepat untuk mengisi posisi kotak ke-4 yang kosong (bertanda ?).
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200, 185)"">
+<polygon points=""0,-47.5 47.5,0 0,47.5 -47.5,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">K1</text>
+</svg>
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200, 185)"">
+<polygon points=""0,-47.5 47.5,0 0,47.5 -47.5,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-47.5"" y1=""0"" x2=""47.5"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">K2</text>
+</svg>
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200, 185)"">
+<polygon points=""0,-47.5 47.5,0 0,47.5 -47.5,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-47.5"" y1=""0"" x2=""47.5"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-42.75 47.5,42.75 -47.5,42.75"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">K3</text>
+</svg>
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%""><rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#888"" stroke-width=""3"" stroke-dasharray=""8,8""/><text x=""200"" y=""210"" font-size=""72"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg>
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200, 185)"">
+<polygon points=""0,-47.5 47.5,0 0,47.5 -47.5,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-47.5"" y1=""0"" x2=""47.5"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-42.75 47.5,42.75 -47.5,42.75"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""2.9085361479749637e-15,-47.5 45.17518452401979,-14.67830723281 27.919799483892476,38.428307232810006 -27.91979948389247,38.428307232810006 -45.1751845240198,-14.678307232809995"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""-47.5"" y=""-47.5"" width=""95"" height=""95"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">K5</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""4.2862637970157365e-15,-70.0 66.57395614066074,-21.631189606246316 41.14496766047312,56.63118960624632 -41.144967660473114,56.63118960624632 -66.57395614066075,-21.63118960624631"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""0"" cy=""0"" rx=""70.0"" ry=""49.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""4.2862637970157365e-15,-70.0 66.57395614066074,-21.631189606246316 41.14496766047312,56.63118960624632 -41.144967660473114,56.63118960624632 -66.57395614066075,-21.63118960624631"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>",b,"Pola: tiap langkah ditambah 1 shape. K1=diamond, K2=diamond+line_h, K3=diamond+line_h+triangle, K5=diamond+line_h+triangle+pentagon+square. Maka K4=diamond+line_h+triangle+pentagon. Jawaban: B.",0,0,0,0,sedang,pola-5-langkah
+TIU-M29,29,Figural - Pola 5 Langkah,"Perhatikan pola lima kotak figural berikut. Tentukan kotak yang tepat untuk mengisi posisi kotak ke-4 yang kosong (bertanda ?).
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200, 185)"">
+<rect x=""-47.5"" y=""-47.5"" width=""95"" height=""95"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">K1</text>
+</svg>
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200, 185)"">
+<rect x=""-47.5"" y=""-47.5"" width=""95"" height=""95"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-47.5 47.5,0 0,47.5 -47.5,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">K2</text>
+</svg>
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200, 185)"">
+<rect x=""-47.5"" y=""-47.5"" width=""95"" height=""95"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-47.5 47.5,0 0,47.5 -47.5,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-47.5"" y1=""0"" x2=""47.5"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-47.5"" x2=""0"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">K3</text>
+</svg>
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%""><rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#888"" stroke-width=""3"" stroke-dasharray=""8,8""/><text x=""200"" y=""210"" font-size=""72"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg>
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200, 185)"">
+<rect x=""-47.5"" y=""-47.5"" width=""95"" height=""95"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-47.5 47.5,0 0,47.5 -47.5,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-47.5"" y1=""0"" x2=""47.5"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-47.5"" x2=""0"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""47.5"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""2.9085361479749637e-15,-47.5 45.17518452401979,-14.67830723281 27.919799483892476,38.428307232810006 -27.91979948389247,38.428307232810006 -45.1751845240198,-14.678307232809995"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">K5</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""4.2862637970157365e-15,-70.0 66.57395614066074,-21.631189606246316 41.14496766047312,56.63118960624632 -41.144967660473114,56.63118960624632 -66.57395614066075,-21.63118960624631"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""0"" cy=""0"" r=""70.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-35.0"" y1=""-70.0"" x2=""-35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-70.0"" x2=""0.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""35.0"" y1=""-70.0"" x2=""35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""4.2862637970157365e-15,-70.0 66.57395614066074,-21.631189606246316 41.14496766047312,56.63118960624632 -41.144967660473114,56.63118960624632 -66.57395614066075,-21.63118960624631"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<rect x=""-70.0"" y=""-70.0"" width=""140.0"" height=""140.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-70.0 70.0,0 0,70.0 -70.0,0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0"" y1=""-70.0"" x2=""0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>",b,"Pola: tiap langkah ditambah 1 shape. K1=square, K2=square+diamond, K3=square+diamond+cross, K5=square+diamond+cross+circle+pentagon. Maka K4=square+diamond+cross+circle. Jawaban: B.",0,0,0,0,sedang,pola-5-langkah
+TIU-M30,30,Figural - Pola 5 Langkah,"Perhatikan pola lima kotak figural berikut. Tentukan kotak yang tepat untuk mengisi posisi kotak ke-4 yang kosong (bertanda ?).
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200, 185)"">
+<line x1=""-47.5"" y1=""-47.5"" x2=""47.5"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""47.5"" y1=""-47.5"" x2=""-47.5"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">K1</text>
+</svg>
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200, 185)"">
+<line x1=""-47.5"" y1=""-47.5"" x2=""47.5"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""47.5"" y1=""-47.5"" x2=""-47.5"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""2.9085361479749637e-15,-47.5 45.17518452401979,-14.67830723281 27.919799483892476,38.428307232810006 -27.91979948389247,38.428307232810006 -45.1751845240198,-14.678307232809995"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">K2</text>
+</svg>
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200, 185)"">
+<line x1=""-47.5"" y1=""-47.5"" x2=""47.5"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""47.5"" y1=""-47.5"" x2=""-47.5"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""2.9085361479749637e-15,-47.5 45.17518452401979,-14.67830723281 27.919799483892476,38.428307232810006 -27.91979948389247,38.428307232810006 -45.1751845240198,-14.678307232809995"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-42.75 47.5,42.75 -47.5,42.75"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">K3</text>
+</svg>
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%""><rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#888"" stroke-width=""3"" stroke-dasharray=""8,8""/><text x=""200"" y=""210"" font-size=""72"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg>
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200, 185)"">
+<line x1=""-47.5"" y1=""-47.5"" x2=""47.5"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""47.5"" y1=""-47.5"" x2=""-47.5"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""2.9085361479749637e-15,-47.5 45.17518452401979,-14.67830723281 27.919799483892476,38.428307232810006 -27.91979948389247,38.428307232810006 -45.1751845240198,-14.678307232809995"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-42.75 47.5,42.75 -47.5,42.75"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-23.75"" y1=""-47.5"" x2=""-23.75"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-47.5"" x2=""0.0"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""23.75"" y1=""-47.5"" x2=""23.75"" y2=""47.5"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""0"" cy=""0"" rx=""47.5"" ry=""33.25"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+<text x=""200"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">K5</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""-70.0"" x2=""70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""70.0"" y1=""-70.0"" x2=""-70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""4.2862637970157365e-15,-70.0 66.57395614066074,-21.631189606246316 41.14496766047312,56.63118960624632 -41.144967660473114,56.63118960624632 -66.57395614066075,-21.63118960624631"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-35.0"" y1=""-70.0"" x2=""-35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-70.0"" x2=""0.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""35.0"" y1=""-70.0"" x2=""35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""-70.0"" x2=""70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""70.0"" y1=""-70.0"" x2=""-70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""4.2862637970157365e-15,-70.0 66.57395614066074,-21.631189606246316 41.14496766047312,56.63118960624632 -41.144967660473114,56.63118960624632 -66.57395614066075,-21.63118960624631"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""-70.0"" x2=""70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""70.0"" y1=""-70.0"" x2=""-70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""4.2862637970157365e-15,-70.0 66.57395614066074,-21.631189606246316 41.14496766047312,56.63118960624632 -41.144967660473114,56.63118960624632 -66.57395614066075,-21.63118960624631"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-35.0"" y1=""-70.0"" x2=""-35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""0.0"" y1=""-70.0"" x2=""0.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""35.0"" y1=""-70.0"" x2=""35.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""0"" cy=""0"" rx=""70.0"" ry=""49.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""-70.0"" x2=""70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""70.0"" y1=""-70.0"" x2=""-70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""4.2862637970157365e-15,-70.0 66.57395614066074,-21.631189606246316 41.14496766047312,56.63118960624632 -41.144967660473114,56.63118960624632 -66.57395614066075,-21.63118960624631"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""0"" cy=""0"" rx=""70.0"" ry=""49.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""20"" y=""20"" width=""360"" height=""360"" fill=""none"" stroke=""#222222"" stroke-width=""3""/>
+<g transform=""translate(200.0, 185.0)"">
+<line x1=""-70.0"" y1=""-70.0"" x2=""70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""70.0"" y1=""-70.0"" x2=""-70.0"" y2=""70.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""4.2862637970157365e-15,-70.0 66.57395614066074,-21.631189606246316 41.14496766047312,56.63118960624632 -41.144967660473114,56.63118960624632 -66.57395614066075,-21.63118960624631"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""0,-63.0 70.0,63.0 -70.0,63.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""-70.0"" y1=""0"" x2=""70.0"" y2=""0"" stroke=""#000000"" stroke-width=""2.2""/>
+</g>
+</svg>",a,"Pola: tiap langkah ditambah 1 shape. K1=x_cross, K2=x_cross+pentagon, K3=x_cross+pentagon+triangle, K5=x_cross+pentagon+triangle+lines_v+ellipse. Maka K4=x_cross+pentagon+triangle+lines_v. Jawaban: A.",0,0,0,0,sedang,pola-5-langkah

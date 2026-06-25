@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3 Soal Figural Overlay (Tema O / Lingkaran)</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f2f5;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            margin: 0;
+        }
+        .soal {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            padding: 25px 20px 20px;
+            margin-bottom: 35px;
+            width: 100%;
+            max-width: 720px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .nomor-soal {
+            font-weight: bold;
+            font-size: 18px;
+            color: #1a3c5e;
+            margin-bottom: 18px;
+            letter-spacing: 1px;
+        }
+        .matriks {
+            display: grid;
+            grid-template-columns: repeat(3, 120px);
+            grid-template-rows: repeat(3, 120px);
+            gap: 10px;
+            margin-bottom: 28px;
+        }
+        .matriks .cell {
+            border: 1.5px solid #888;
+            border-radius: 4px;
+            background: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .matriks .cell svg {
+            display: block;
+            width: 120px;
+            height: 120px;
+        }
+        .opsi {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 4px;
+        }
+        .opsi-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-weight: bold;
+            font-size: 14px;
+            color: #222;
+        }
+        .opsi-item .box {
+            border: 1.5px solid #888;
+            border-radius: 4px;
+            background: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 80px;
+            height: 80px;
+        }
+        .opsi-item .box svg {
+            display: block;
+            width: 80px;
+            height: 80px;
+        }
+        .label-opsi {
+            margin-top: 5px;
+        }
+        .kunci-jawaban {
+            margin-top: 14px;
+            font-size: 14px;
+            color: #0b5e2e;
+            background: #eaf5ee;
+            padding: 4px 16px;
+            border-radius: 20px;
+            font-weight: 600;
+        }
+        .garis-pemisah {
+            width: 80%;
+            border-top: 2px dashed #d0d7de;
+            margin: 8px 0;
+        }
+        @media (max-width: 580px) {
+            .matriks {
+                grid-template-columns: repeat(3, 90px);
+                grid-template-rows: repeat(3, 90px);
+                gap: 7px;
+            }
+            .matriks .cell svg {
+                width: 90px;
+                height: 90px;
+            }
+            .opsi-item .box {
+                width: 60px;
+                height: 60px;
+            }
+            .opsi-item .box svg {
+                width: 60px;
+                height: 60px;
+            }
+            .opsi {
+                gap: 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ============================================================ -->
+    <!-- SOAL 1 (Tema O / Lingkaran)                                    -->
+    <!-- ============================================================ -->
+    <div class="soal">
+        <div class="nomor-soal">Soal 1 (Overlay Lingkaran &amp; Belah Ketupat)</div>
+        <div class="matriks">
+            <!-- Baris 1 -->
+            <div class="cell">
+                <svg viewBox="0 0 120 120">
+                    <circle cx="60" cy="60" r="32" fill="none" stroke="#000" stroke-width="2.2"/>
+                </svg>
+            </div>
+            <div class="cell">
+                <svg viewBox="0 0 120 120">
+                    <rect x="32" y="32" width="56" height="56" fill="none" stroke="#000" stroke-width="2.2"/>
+                </svg>
+            </div>
+            <div class="cell">
+                <svg viewBox="0 0 120 120">
+                    <circle cx="60" cy="60" r="32" fill="none" stroke="#000" stroke-width="2.2"/>
+                    <rect x="32" y="32" width="56" height="56" fill="none" stroke="#000" stroke-width="2.2"/>
+                </svg>
+            </div>
+            <!-- Baris 2 -->
+            <div class="cell">
+                <svg viewBox="0 0 120 120">
+                    <ellipse cx="60" cy="60" rx="42" ry="26" fill="none" stroke="#000" stroke-width="2.2"/>
+                </svg>
+            </div>
+            <div class="cell">
+                <svg viewBox="0 0 120 120">
+                    <polygon points="60,24 96,100 24,100" fill="none" stroke="#000" stroke-width="2.2"/>
+                </svg>
+            </div>
+            <div class="cell">
+                <svg viewBox="0 0 120 120">
+                    <ellipse cx="60" cy="60" rx="42" ry="26" fill="none" stroke="#000" stroke-width="2.2"/>
+                    <polygon points="60,24 96,100 24,100" fill="none" stroke="#000" stroke-width="2.2"/>
+                </svg>
+            </div>
+            <!-- Baris 3 -->
+            <div class="cell">
+                <svg viewBox="0 0 120 120">
+                    <circle cx="60" cy="60" r="32" fill="none" stroke="#000" stroke-width="2.2"/>
+                </svg>
+            </div>
+            <div class="cell">
+                <svg viewBox="0 0 120 120">
+                    <polygon points="60,20 100,60 60,100 20,60" fill="none" stroke="#000" stroke-width="2.2"/>
+                </svg>
+            </div>
+            <div class="cell">
+                <svg viewBox="0 0 120 120">
+                    <text x="60" y="74" font-size="44" text-anchor="middle" fill="#aaa" font-weight="bold">?</text>
+                </svg>
+            </div>
+        </div>
+
+        <div class="opsi">
+            <div class="opsi-item">
+                <div class="box"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="21" fill="none" stroke="#000" stroke-width="2.2"/><polygon points="40,13 67,40 40,67 13,40" fill="none" stroke="#000" stroke-width="2.2"/></svg></div>
+                <span class="label-opsi">A</span>
+            </div>
+            <div class="opsi-item">
+                <div class="box"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="21" fill="none" stroke="#000" stroke-width="2.2"/></svg></div>
+                <span class="label-opsi">B</span>
+            </div>
+            <div class="opsi-item">
+                <div class="box"><svg viewBox="0 0 80 80"><polygon points="40,13 67,40 40,67 13,40" fill="none" stroke="#000" stroke-width="2.2"/></svg></div>
+                <span class="label-opsi">C</span>
+            </div>
+            <div class="opsi-item">
+                <div class="box"><svg viewBox="0 0 80 80"><ellipse cx="40" cy="40" rx="28" ry="17" fill="none" stroke="#000" stroke-width="2.2"/><polygon points="40,13 67,40 40,67 13,40" fill="none" stroke="#000" stroke-width="2.2"/></svg></div>
+                <span class="label-opsi">D</span>
+            </div>
+            <div class="opsi-item">
+                <div class="box"><svg viewBox="0 0 80 80"><rect x="21" y="21" width="38" height="38" fill="none" stroke="#000" stroke-width="2.2"/><polygon points="40,13 67,40 40,67 13,40" fill="none" stroke="#000" stroke-width="2.2"/></svg></div>
+                <span class="label-opsi">E</span>
+            </div>
+        </div>
+        <div class="kunci-jawaban">Kunci Jawaban: A (Lingkaran + Belah Ketupat)</div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- SOAL 2 (Tema O / Oval + Garis Silang)                         -->
+    <!-- ============================================================ -->
+    <div class="soal">
+        <div class="nomor-soal">Soal 2 (Overlay Oval &amp; Garis Silang)</div>
+        <div class="matriks">
+            <!-- Baris 1 -->
+            <div class="cell">
+                <svg viewBox="0 0 120 120">
+                    <ellipse cx="60" cy="60" rx="38" ry="26" fill="none" stroke="#000" stroke-width="2.2"/>
+                </svg>
+            </div>
+            <div class="cell">
+                <svg viewBox="0 0 120 120">
+                    <line x1="20" y1="60" x2="100" y2="60" stroke="#000" stroke-width="2.2"/>
+                </svg>
+            </div>
+            <div class="cell">
+                <svg viewBox="0 0 120 120">
+                    <ellipse cx="60" cy="60" rx="38" ry="26" fill="none" stroke="#000" stroke-width="2.2"/>
+                    <line x1="20" y1="60" x2="100" y2="60" stroke="#000" stroke-width="2.2"/>
+                </svg>
+            </div>
+            <!-- Baris 2 -->
+            <div class="cell">
+                <svg viewBox="0 0 120 120">
+                    <circle cx="60" cy="60" r="32" fill="none" stroke="#000" stroke-width="2.2"/>
+                </svg>
+            </div>
+            <div class="cell">
+                <svg viewBox="0 0 120 120">
+                    <line x1="60" y1="20" x2="60" y2="100" stroke="#000" stroke-width="2.2"/>
+                </svg>
+            </div>
+            <div class="cell">
+                <svg viewBox="0 0 120 120">
+                    <circle cx="60" cy="60" r="32" fill="none" stroke="#000" stroke-width="2.2"/>
+                    <line x1="60" y1="20" x2="60" y2="100" stroke="#000" stroke-width="2.2"/>
+                </svg>
+            </div>
+            <!-- Baris 3 -->
+            <div class="cell">
+                <svg viewBox="0 0 120 120">
+                    <ellipse cx="60" cy="60" rx="38" ry="26" fill="none" stroke="#000" stroke-width="2.2"/>
+                </svg>
+            </div>
+            <div class="cell">
+                <svg viewBox="0 0 120 120">
+                    <line x1="20" y1="20" x2="100" y2="100" stroke="#000" stroke-width="2.2"/>
+                    <line x1="100" y1="20" x2="20" y2="100" stroke="#000" stroke-width="2.2"/>
+                </svg>
+            </div>
+            <div class="cell">
+                <svg viewBox="0 0 120 120">
+                    <text x="60" y="74" font-size="44" text-anchor="middle" fill="#aaa" font-weight="bold">?</text>
+                </svg>
+            </div>
+        </div>
+
+        <div class="opsi">
+            <div class="opsi-item">
+                <div class="box"><svg viewBox="0 0 80 80"><ellipse cx="40" cy="40" rx="25" ry="17" fill="none" stroke="#000" stroke-width="2.2"/><line x1="13" y1="13" x2="67" y2="67" stroke="#000" stroke-width="2.2"/><line x1="67" y1="13" x2="13" y2="67" stroke="#000" stroke-width="2.2"/></svg></div>
+                <span class="label-opsi">A</span>
+            </div>
+            <div class="opsi-item">
+                <div class="box"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="21" fill="none" stroke="#000" stroke-width="2.2"/><line x1="13" y1="13" x2="67" y2="67" stroke="#000" stroke-width="2.2"/><line x1="67" y1="13" x2="13" y2="67" stroke="#000" stroke-width="2.2"/></svg></div>
+                <span class="label-opsi">B</span>
+            </div>
+            <div class="opsi-item">
+                <div class="box"><svg viewBox="0 0 80 80"><ellipse cx="40" cy="40" rx="25" ry="17" fill="none" stroke="#000" stroke-width="2.2"/></svg></div>
+                <span class="label-opsi">C</span>
+            </div>
+            <div class="opsi-item">
+                <div class="box"><svg viewBox="0 0 80 80"><line x1="13" y1="13" x2="67" y2="67" stroke="#000" stroke-width="2.2"/><line x1="67" y1="13" x2="13" y2="67" stroke="#000" stroke-width="2.2"/></svg></div>
+                <span class="label-opsi">D</span>
+            </div>
+            <div class="opsi-item">
+                <div class="box"><svg viewBox="0 0 80 80"><ellipse cx="40" cy="40" rx="25" ry="17" fill="none" stroke="#000" stroke-width="2.2"/><rect x="21" y="21" width="38" height="38" fill="none" stroke="#000" stroke-width="2.2"/></svg></div>
+                <span class="label-opsi">E</span>
+            </div>
+        </div>
+        <div class="kunci-jawaban">Kunci Jawaban: A (Oval + Garis Silang)</div>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- SOAL 3 (Tema O / Lingkaran Konsentris & Segi Lima)            -->
+    <!-- ============================================================ -->
+    <div class="soal">
+        <div class="nomor-soal">Soal 3 (Overlay Lingkaran Konsentris &amp; Segi Lima)</div>
+        <div class="matriks">
+            <!-- Baris 1 -->
+            <div class="cell">
+                <svg viewBox="0 0 120 120">
+                    <circle cx="60" cy="60" r="32" fill="none" stroke="#000" stroke-width="2.2"/>
+                    <circle cx="60" cy="60" r="22" fill="none" stroke="#000" stroke-width="2.2"/>
+                    <circle cx="60" cy="60" r="12" fill="none" stroke="#000" stroke-width="2.2"/>
+                </svg>
+            </div>
+            <div class="cell">
+                <svg viewBox="0 0 120 120">
+                    <rect x="32" y="32" width="56" height="56" fill="none" stroke="#000" stroke-width="2.2"/>
+                </svg>
+            </div>
+            <div class="cell">
+                <svg viewBox="0 0 120 120">
+                    <circle cx="60" cy="60" r="32" fill="none" stroke="#000" stroke-width="2.2"/>
+                    <circle cx="60" cy="60" r="22" fill="none" stroke="#000" stroke-width="2.2"/>
+                    <circle cx="60" cy="60" r="12" fill="none" stroke="#000" stroke-width="2.2"/>
+                    <rect x="32" y="32" width="56" height="56" fill="none" stroke="#000" stroke-width="2.2"/>
+                </svg>
+            </div>
+            <!-- Baris 2 -->
+            <div class="cell">
+                <svg viewBox="0 0 120 120">
+                    <ellipse cx="60" cy="60" rx="42" ry="26" fill="none" stroke="#000" stroke-width="2.2"/>
+                </svg>
+            </div>
+            <div class="cell">
+                <svg viewBox="0 0 120 120">
+                    <polygon points="60,100 24,20 96,20" fill="none" stroke="#000" stroke-width="2.2"/>
+                </svg>
+            </div>
+            <div class="cell">
+                <svg viewBox="0 0 120 120">
+                    <ellipse cx="60" cy="60" rx="42" ry="26" fill="none" stroke="#000" stroke-width="2.2"/>
+                    <polygon points="60,100 24,20 96,20" fill="none" stroke="#000" stroke-width="2.2"/>
+                </svg>
+            </div>
+            <!-- Baris 3 -->
+            <div class="cell">
+                <svg viewBox="0 0 120 120">
+                    <circle cx="60" cy="60" r="32" fill="none" stroke="#000" stroke-width="2.2"/>
+                    <circle cx="60" cy="60" r="22" fill="none" stroke="#000" stroke-width="2.2"/>
+                    <circle cx="60" cy="60" r="12" fill="none" stroke="#000" stroke-width="2.2"/>
+                </svg>
+            </div>
+            <div class="cell">
+                <svg viewBox="0 0 120 120">
+                    <polygon points="60,20 96,45 80,80 40,80 24,45" fill="none" stroke="#000" stroke-width="2.2"/>
+                </svg>
+            </div>
+            <div class="cell">
+                <svg viewBox="0 0 120 120">
+                    <text x="60" y="74" font-size="44" text-anchor="middle" fill="#aaa" font-weight="bold">?</text>
+                </svg>
+            </div>
+        </div>
+
+        <div class="opsi">
+            <div class="opsi-item">
+                <div class="box"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="21" fill="none" stroke="#000" stroke-width="2.2"/><circle cx="40" cy="40" r="14" fill="none" stroke="#000" stroke-width="2.2"/><circle cx="40" cy="40" r="7" fill="none" stroke="#000" stroke-width="2.2"/><polygon points="40,13 64,30 56,53 24,53 16,30" fill="none" stroke="#000" stroke-width="2.2"/></svg></div>
+                <span class="label-opsi">A</span>
+            </div>
+            <div class="opsi-item">
+                <div class="box"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="21" fill="none" stroke="#000" stroke-width="2.2"/><circle cx="40" cy="40" r="14" fill="none" stroke="#000" stroke-width="2.2"/><circle cx="40" cy="40" r="7" fill="none" stroke="#000" stroke-width="2.2"/></svg></div>
+                <span class="label-opsi">B</span>
+            </div>
+            <div class="opsi-item">
+                <div class="box"><svg viewBox="0 0 80 80"><polygon points="40,13 64,30 56,53 24,53 16,30" fill="none" stroke="#000" stroke-width="2.2"/></svg></div>
+                <span class="label-opsi">C</span>
+            </div>
+            <div class="opsi-item">
+                <div class="box"><svg viewBox="0 0 80 80"><ellipse cx="40" cy="40" rx="28" ry="17" fill="none" stroke="#000" stroke-width="2.2"/><polygon points="40,13 64,30 56,53 24,53 16,30" fill="none" stroke="#000" stroke-width="2.2"/></svg></div>
+                <span class="label-opsi">D</span>
+            </div>
+            <div class="opsi-item">
+                <div class="box"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="21" fill="none" stroke="#000" stroke-width="2.2"/><polygon points="40,13 64,30 56,53 24,53 16,30" fill="none" stroke="#000" stroke-width="2.2"/></svg></div>
+                <span class="label-opsi">E</span>
+            </div>
+        </div>
+        <div class="kunci-jawaban">Kunci Jawaban: A (Lingkaran Konsentris + Segi Lima)</div>
+    </div>
+
+</body>
+</html>

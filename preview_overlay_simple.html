@@ -1,0 +1,272 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><title>Preview Overlay Simple</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #f0f2f5; display: flex; flex-direction: column; align-items: center; padding: 20px; margin: 0; }
+.soal { background: white; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); padding: 25px 20px 20px; margin-bottom: 35px; width: 100%; max-width: 720px; display: flex; flex-direction: column; align-items: center; }
+.nomor-soal { font-weight: bold; font-size: 18px; color: #1a3c5e; margin-bottom: 18px; letter-spacing: 1px; }
+.matriks { display: grid; grid-template-columns: repeat(3, 120px); grid-template-rows: repeat(3, 120px); gap: 10px; margin-bottom: 28px; }
+.matriks .cell { border: 1.5px solid #888; border-radius: 4px; background: #ffffff; display: flex; align-items: center; justify-content: center; }
+.matriks .cell svg { display: block; width: 120px; height: 120px; }
+.opsi { display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; margin-top: 4px; }
+.opsi-item { display: flex; flex-direction: column; align-items: center; font-weight: bold; font-size: 14px; color: #222; }
+.opsi-item .box { border: 1.5px solid #888; border-radius: 4px; background: #ffffff; display: flex; align-items: center; justify-content: center; width: 80px; height: 80px; }
+.opsi-item .box svg { display: block; width: 80px; height: 80px; }
+.label-opsi { margin-top: 5px; }
+.kunci-jawaban { margin-top: 14px; font-size: 14px; color: #0b5e2e; background: #eaf5ee; padding: 4px 16px; border-radius: 20px; font-weight: 600; }
+</style>
+</head><body>
+<div class="soal">
+<div class="nomor-soal">TIU-701 (Overlay Shape)</div>
+Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi gambar yang ditandai tanda tanya (?), sesuai pola yang berlaku pada baris-baris lainnya!
+<div class="matriks">
+<div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<line x1="21.0" y1="60.0" x2="99.0" y2="60.0" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<line x1="40.5" y1="21.0" x2="40.5" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="79.5" y1="21.0" x2="79.5" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<line x1="21.0" y1="60.0" x2="99.0" y2="60.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="40.5" y1="21.0" x2="40.5" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="79.5" y1="21.0" x2="79.5" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+</svg></div>
+<div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<polygon points="60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<rect x="21.0" y="21.0" width="78.0" height="78.0" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg viewBox="0 0 120 120"><text x="60" y="74" font-size="44" text-anchor="middle" fill="#aaa" font-weight="bold">?</text></svg></div>
+<div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<polygon points="60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<polygon points="60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div>
+</div>
+<div class="opsi"> <div class="opsi-item"><div class="box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="100%" height="100%">
+<line x1="21.0" y1="60.0" x2="99.0" y2="60.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+</svg></div><span class="label-opsi">A</span></div> <div class="opsi-item"><div class="box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="100%" height="100%">
+<line x1="40.5" y1="21.0" x2="40.5" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="79.5" y1="21.0" x2="79.5" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="21.0" y1="60.0" x2="99.0" y2="60.0" stroke="#000000" stroke-width="2.2"/>
+</svg></div><span class="label-opsi">B</span></div> <div class="opsi-item"><div class="box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="100%" height="100%">
+<polygon points="60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705" fill="none" stroke="#000000" stroke-width="2.2"/>
+<rect x="21.0" y="21.0" width="78.0" height="78.0" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><span class="label-opsi">C</span></div> <div class="opsi-item"><div class="box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="100%" height="100%">
+<line x1="21.0" y1="60.0" x2="99.0" y2="60.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<ellipse cx="60.0" cy="60.0" rx="39.0" ry="27.299999999999997" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><span class="label-opsi">D</span></div> <div class="opsi-item"><div class="box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="100%" height="100%">
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<polygon points="60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><span class="label-opsi">E</span></div> </div>
+<div class="kunci-jawaban">Kunci Jawaban: C</div>
+</div>
+<div class="soal">
+<div class="nomor-soal">TIU-702 (Overlay Shape)</div>
+Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi gambar yang ditandai tanda tanya (?), sesuai pola yang berlaku pada baris-baris lainnya!
+<div class="matriks">
+<div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<line x1="21.0" y1="60.0" x2="99.0" y2="60.0" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<polygon points="60.0,24.9 99.0,95.1 21.0,95.1" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<line x1="21.0" y1="60.0" x2="99.0" y2="60.0" stroke="#000000" stroke-width="2.2"/>
+<polygon points="60.0,24.9 99.0,95.1 21.0,95.1" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div>
+<div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<circle cx="60.0" cy="60.0" r="39.0" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<polygon points="60.0,24.9 99.0,95.1 21.0,95.1" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg viewBox="0 0 120 120"><text x="60" y="74" font-size="44" text-anchor="middle" fill="#aaa" font-weight="bold">?</text></svg></div>
+<div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<circle cx="60.0" cy="60.0" r="39.0" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<circle cx="60.0" cy="60.0" r="39.0" fill="none" stroke="#000000" stroke-width="2.2"/>
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+</svg></div>
+</div>
+<div class="opsi"> <div class="opsi-item"><div class="box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="100%" height="100%">
+<polygon points="60.0,24.9 99.0,95.1 21.0,95.1" fill="none" stroke="#000000" stroke-width="2.2"/>
+<line x1="21.0" y1="60.0" x2="99.0" y2="60.0" stroke="#000000" stroke-width="2.2"/>
+</svg></div><span class="label-opsi">A</span></div> <div class="opsi-item"><div class="box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="100%" height="100%">
+<circle cx="60.0" cy="60.0" r="39.0" fill="none" stroke="#000000" stroke-width="2.2"/>
+<polygon points="60.0,24.9 99.0,95.1 21.0,95.1" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><span class="label-opsi">B</span></div> <div class="opsi-item"><div class="box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="100%" height="100%">
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<circle cx="60.0" cy="60.0" r="39.0" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><span class="label-opsi">C</span></div> <div class="opsi-item"><div class="box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="100%" height="100%">
+<line x1="40.5" y1="21.0" x2="40.5" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="79.5" y1="21.0" x2="79.5" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<polygon points="60.0,24.9 99.0,95.1 21.0,95.1" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><span class="label-opsi">D</span></div> <div class="opsi-item"><div class="box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="100%" height="100%">
+<line x1="21.0" y1="60.0" x2="99.0" y2="60.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<circle cx="60.0" cy="60.0" r="39.0" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><span class="label-opsi">E</span></div> </div>
+<div class="kunci-jawaban">Kunci Jawaban: B</div>
+</div>
+<div class="soal">
+<div class="nomor-soal">TIU-703 (Overlay Shape)</div>
+Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi gambar yang ditandai tanda tanya (?), sesuai pola yang berlaku pada baris-baris lainnya!
+<div class="matriks">
+<div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<ellipse cx="60.0" cy="60.0" rx="39.0" ry="27.299999999999997" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<polygon points="60.0,24.9 99.0,95.1 21.0,95.1" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<ellipse cx="60.0" cy="60.0" rx="39.0" ry="27.299999999999997" fill="none" stroke="#000000" stroke-width="2.2"/>
+<polygon points="60.0,24.9 99.0,95.1 21.0,95.1" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div>
+<div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<circle cx="60.0" cy="60.0" r="39.0" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<polygon points="60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg viewBox="0 0 120 120"><text x="60" y="74" font-size="44" text-anchor="middle" fill="#aaa" font-weight="bold">?</text></svg></div>
+<div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<rect x="21.0" y="21.0" width="78.0" height="78.0" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<rect x="21.0" y="21.0" width="78.0" height="78.0" fill="none" stroke="#000000" stroke-width="2.2"/>
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+</svg></div>
+</div>
+<div class="opsi"> <div class="opsi-item"><div class="box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="100%" height="100%">
+<circle cx="60.0" cy="60.0" r="39.0" fill="none" stroke="#000000" stroke-width="2.2"/>
+<polygon points="60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><span class="label-opsi">A</span></div> <div class="opsi-item"><div class="box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="100%" height="100%">
+<polygon points="60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0" fill="none" stroke="#000000" stroke-width="2.2"/>
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+</svg></div><span class="label-opsi">B</span></div> <div class="opsi-item"><div class="box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="100%" height="100%">
+<line x1="40.5" y1="21.0" x2="40.5" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="79.5" y1="21.0" x2="79.5" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+</svg></div><span class="label-opsi">C</span></div> <div class="opsi-item"><div class="box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="100%" height="100%">
+<polygon points="60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705" fill="none" stroke="#000000" stroke-width="2.2"/>
+<polygon points="60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><span class="label-opsi">D</span></div> <div class="opsi-item"><div class="box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="100%" height="100%">
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<rect x="21.0" y="21.0" width="78.0" height="78.0" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><span class="label-opsi">E</span></div> </div>
+<div class="kunci-jawaban">Kunci Jawaban: A</div>
+</div>
+<div class="soal">
+<div class="nomor-soal">TIU-704 (Overlay Shape)</div>
+Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi gambar yang ditandai tanda tanya (?), sesuai pola yang berlaku pada baris-baris lainnya!
+<div class="matriks">
+<div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<circle cx="60.0" cy="60.0" r="39.0" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<line x1="40.5" y1="21.0" x2="40.5" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="79.5" y1="21.0" x2="79.5" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg viewBox="0 0 120 120"><text x="60" y="74" font-size="44" text-anchor="middle" fill="#aaa" font-weight="bold">?</text></svg></div>
+<div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<line x1="40.5" y1="21.0" x2="40.5" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="79.5" y1="21.0" x2="79.5" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<polygon points="60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<line x1="40.5" y1="21.0" x2="40.5" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="79.5" y1="21.0" x2="79.5" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<polygon points="60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div>
+<div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<line x1="21.0" y1="60.0" x2="99.0" y2="60.0" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<line x1="40.5" y1="21.0" x2="40.5" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="79.5" y1="21.0" x2="79.5" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<line x1="21.0" y1="60.0" x2="99.0" y2="60.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="40.5" y1="21.0" x2="40.5" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="79.5" y1="21.0" x2="79.5" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+</svg></div>
+</div>
+<div class="opsi"> <div class="opsi-item"><div class="box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="100%" height="100%">
+<line x1="21.0" y1="60.0" x2="99.0" y2="60.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<polygon points="60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><span class="label-opsi">A</span></div> <div class="opsi-item"><div class="box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="100%" height="100%">
+<polygon points="60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0" fill="none" stroke="#000000" stroke-width="2.2"/>
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+</svg></div><span class="label-opsi">B</span></div> <div class="opsi-item"><div class="box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="100%" height="100%">
+<polygon points="60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705" fill="none" stroke="#000000" stroke-width="2.2"/>
+<line x1="21.0" y1="21.0" x2="99.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="99.0" y1="21.0" x2="21.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+</svg></div><span class="label-opsi">C</span></div> <div class="opsi-item"><div class="box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="100%" height="100%">
+<circle cx="60.0" cy="60.0" r="39.0" fill="none" stroke="#000000" stroke-width="2.2"/>
+<line x1="40.5" y1="21.0" x2="40.5" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="79.5" y1="21.0" x2="79.5" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+</svg></div><span class="label-opsi">D</span></div> <div class="opsi-item"><div class="box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="100%" height="100%">
+<ellipse cx="60.0" cy="60.0" rx="39.0" ry="27.299999999999997" fill="none" stroke="#000000" stroke-width="2.2"/>
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+</svg></div><span class="label-opsi">E</span></div> </div>
+<div class="kunci-jawaban">Kunci Jawaban: D</div>
+</div>
+<div class="soal">
+<div class="nomor-soal">TIU-705 (Overlay Shape)</div>
+Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi gambar yang ditandai tanda tanya (?), sesuai pola yang berlaku pada baris-baris lainnya!
+<div class="matriks">
+<div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<polygon points="60.0,24.9 99.0,95.1 21.0,95.1" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<line x1="21.0" y1="60.0" x2="99.0" y2="60.0" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg viewBox="0 0 120 120"><text x="60" y="74" font-size="44" text-anchor="middle" fill="#aaa" font-weight="bold">?</text></svg></div>
+<div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<rect x="21.0" y="21.0" width="78.0" height="78.0" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<circle cx="60.0" cy="60.0" r="39.0" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<rect x="21.0" y="21.0" width="78.0" height="78.0" fill="none" stroke="#000000" stroke-width="2.2"/>
+<circle cx="60.0" cy="60.0" r="39.0" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div>
+<div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<line x1="40.5" y1="21.0" x2="40.5" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="79.5" y1="21.0" x2="79.5" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<polygon points="60.0,24.9 99.0,95.1 21.0,95.1" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><div class="cell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+<line x1="40.5" y1="21.0" x2="40.5" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="79.5" y1="21.0" x2="79.5" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<polygon points="60.0,24.9 99.0,95.1 21.0,95.1" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div>
+</div>
+<div class="opsi"> <div class="opsi-item"><div class="box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="100%" height="100%">
+<polygon points="60.0,24.9 99.0,95.1 21.0,95.1" fill="none" stroke="#000000" stroke-width="2.2"/>
+<ellipse cx="60.0" cy="60.0" rx="39.0" ry="27.299999999999997" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><span class="label-opsi">A</span></div> <div class="opsi-item"><div class="box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="100%" height="100%">
+<line x1="21.0" y1="60.0" x2="99.0" y2="60.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<polygon points="60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0" fill="none" stroke="#000000" stroke-width="2.2"/>
+</svg></div><span class="label-opsi">B</span></div> <div class="opsi-item"><div class="box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="100%" height="100%">
+<polygon points="60.0,24.9 99.0,95.1 21.0,95.1" fill="none" stroke="#000000" stroke-width="2.2"/>
+<line x1="21.0" y1="60.0" x2="99.0" y2="60.0" stroke="#000000" stroke-width="2.2"/>
+</svg></div><span class="label-opsi">C</span></div> <div class="opsi-item"><div class="box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="100%" height="100%">
+<polygon points="60.0,24.9 99.0,95.1 21.0,95.1" fill="none" stroke="#000000" stroke-width="2.2"/>
+<line x1="21.0" y1="21.0" x2="99.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="99.0" y1="21.0" x2="21.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+</svg></div><span class="label-opsi">D</span></div> <div class="opsi-item"><div class="box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="100%" height="100%">
+<line x1="60.0" y1="21.0" x2="60.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="21.0" y1="21.0" x2="99.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+<line x1="99.0" y1="21.0" x2="21.0" y2="99.0" stroke="#000000" stroke-width="2.2"/>
+</svg></div><span class="label-opsi">E</span></div> </div>
+<div class="kunci-jawaban">Kunci Jawaban: C</div>
+</div>
+</body></html>

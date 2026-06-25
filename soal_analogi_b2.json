@@ -1,0 +1,1756 @@
+[
+  {
+    "kode": "TIU-221",
+    "fraktal": "221",
+    "narasi_soal": "Perhatikan analogi figural berikut. A : B = C : ?",
+    "frame_a": [
+      {
+        "shape": "square",
+        "x": 0.2,
+        "y": 0.5,
+        "size": 0.18,
+        "filled": true,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "square",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.18,
+        "filled": true,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "square",
+        "x": 0.8,
+        "y": 0.5,
+        "size": 0.18,
+        "filled": true,
+        "z": 2,
+        "rotation": 0
+      }
+    ],
+    "frame_c": [
+      {
+        "shape": "circle",
+        "x": 0.2,
+        "y": 0.5,
+        "size": 0.16,
+        "filled": true,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "circle",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.16,
+        "filled": false,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "circle",
+        "x": 0.8,
+        "y": 0.5,
+        "size": 0.16,
+        "filled": true,
+        "z": 2,
+        "rotation": 0
+      }
+    ],
+    "transform_name": "rotate_90",
+    "distractor_specs": [
+      {
+        "type": "wrong_rotation",
+        "degrees": 180
+      },
+      {
+        "type": "wrong_rotation",
+        "degrees": -90
+      },
+      {
+        "type": "mirror_instead"
+      },
+      {
+        "type": "toggle_fill",
+        "index": 1
+      }
+    ],
+    "pembahasan": "Aturan: rotasi 90 CW. Tiga kotak hitam berjejer horizontal menjadi vertikal setelah rotasi. C (circle: hitam, outline, hitam) -> rotasi 90 = D. Perhatikan perubahan posisi dari horizontal ke vertikal.",
+    "difficulty": "mudah",
+    "seed": 101
+  },
+  {
+    "kode": "TIU-222",
+    "fraktal": "222",
+    "narasi_soal": "Perhatikan analogi figural berikut. A : B = C : ?",
+    "frame_a": [
+      {
+        "shape": "arrow",
+        "x": 0.5,
+        "y": 0.3,
+        "size": 0.3,
+        "filled": true,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "circle",
+        "x": 0.5,
+        "y": 0.7,
+        "size": 0.15,
+        "filled": false,
+        "z": 1,
+        "rotation": 0
+      }
+    ],
+    "frame_c": [
+      {
+        "shape": "arrow",
+        "x": 0.5,
+        "y": 0.3,
+        "size": 0.35,
+        "filled": false,
+        "z": 0,
+        "rotation": 180
+      },
+      {
+        "shape": "diamond",
+        "x": 0.5,
+        "y": 0.7,
+        "size": 0.15,
+        "filled": true,
+        "z": 1,
+        "rotation": 0
+      }
+    ],
+    "transform_name": "mirror_vertical",
+    "distractor_specs": [
+      {
+        "type": "mirror_instead",
+        "dummy": true
+      },
+      {
+        "type": "wrong_rotation",
+        "degrees": 90
+      },
+      {
+        "type": "toggle_fill",
+        "index": 0
+      },
+      {
+        "type": "resize_layer",
+        "index": 1,
+        "factor": 2.0
+      }
+    ],
+    "pembahasan": "Aturan: mirror vertikal. Posisi Y terbalik (atas<->bawah). A (arrow hitam atas + circle outline bawah) -> mirror = B (arrow di bawah, circle di atas). C -> D dengan aturan sama.",
+    "difficulty": "mudah",
+    "seed": 230
+  },
+  {
+    "kode": "TIU-223",
+    "fraktal": "223",
+    "narasi_soal": "Perhatikan analogi figural berikut. A : B = C : ?",
+    "frame_a": [
+      {
+        "shape": "triangle",
+        "x": 0.5,
+        "y": 0.2,
+        "size": 0.25,
+        "filled": true,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "circle",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.2,
+        "filled": false,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "diamond",
+        "x": 0.5,
+        "y": 0.8,
+        "size": 0.22,
+        "filled": true,
+        "z": 2,
+        "rotation": 0
+      }
+    ],
+    "frame_c": [
+      {
+        "shape": "square",
+        "x": 0.5,
+        "y": 0.2,
+        "size": 0.22,
+        "filled": false,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "triangle",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.18,
+        "filled": true,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "circle",
+        "x": 0.5,
+        "y": 0.8,
+        "size": 0.2,
+        "filled": false,
+        "z": 2,
+        "rotation": 0
+      }
+    ],
+    "transform_name": "rotate_180",
+    "distractor_specs": [
+      {
+        "type": "wrong_rotation",
+        "degrees": 90
+      },
+      {
+        "type": "mirror_instead"
+      },
+      {
+        "type": "toggle_fill",
+        "index": 2
+      },
+      {
+        "type": "remove_layer",
+        "index": 1
+      }
+    ],
+    "pembahasan": "Aturan: rotasi 180. Tiga layer vertikal: posisi terbalik (atas->bawah, bawah->atas). C (square outline atas, triangle hitam tengah, circle outline bawah) -> 180 = D. Perhatikan urutan dan posisi.",
+    "difficulty": "sedang",
+    "seed": 345
+  },
+  {
+    "kode": "TIU-224",
+    "fraktal": "224",
+    "narasi_soal": "Perhatikan analogi figural berikut. A : B = C : ?",
+    "frame_a": [
+      {
+        "shape": "crescent",
+        "x": 0.3,
+        "y": 0.5,
+        "size": 0.35,
+        "filled": true,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "crescent",
+        "x": 0.7,
+        "y": 0.5,
+        "size": 0.35,
+        "filled": true,
+        "z": 1,
+        "rotation": 180
+      }
+    ],
+    "frame_c": [
+      {
+        "shape": "pentagon",
+        "x": 0.3,
+        "y": 0.5,
+        "size": 0.3,
+        "filled": false,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "pentagon",
+        "x": 0.7,
+        "y": 0.5,
+        "size": 0.3,
+        "filled": false,
+        "z": 1,
+        "rotation": 0
+      }
+    ],
+    "transform_name": "mirror_horizontal",
+    "distractor_specs": [
+      {
+        "type": "mirror_instead",
+        "dummy": true
+      },
+      {
+        "type": "wrong_rotation",
+        "degrees": 90
+      },
+      {
+        "type": "toggle_fill",
+        "index": 0
+      },
+      {
+        "type": "remove_layer",
+        "index": 1
+      }
+    ],
+    "pembahasan": "Aturan: mirror horizontal. Dua crescent saling berhadapan bertukar posisi. A (crescent kiri + crescent kanan) -> mirror = B (crescent kanan + crescent kiri). C -> D dengan aturan sama.",
+    "difficulty": "sedang",
+    "seed": 412
+  },
+  {
+    "kode": "TIU-225",
+    "fraktal": "225",
+    "narasi_soal": "Perhatikan analogi figural berikut. A : B = C : ?",
+    "frame_a": [
+      {
+        "shape": "triangle",
+        "x": 0.2,
+        "y": 0.2,
+        "size": 0.22,
+        "filled": true,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "arrow",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.2,
+        "filled": false,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "triangle",
+        "x": 0.8,
+        "y": 0.8,
+        "size": 0.22,
+        "filled": true,
+        "z": 2,
+        "rotation": 0
+      }
+    ],
+    "frame_c": [
+      {
+        "shape": "diamond",
+        "x": 0.2,
+        "y": 0.2,
+        "size": 0.2,
+        "filled": false,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "circle",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.18,
+        "filled": true,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "diamond",
+        "x": 0.8,
+        "y": 0.8,
+        "size": 0.2,
+        "filled": false,
+        "z": 2,
+        "rotation": 0
+      }
+    ],
+    "transform_name": "rotate_-90",
+    "distractor_specs": [
+      {
+        "type": "wrong_rotation",
+        "degrees": 90
+      },
+      {
+        "type": "wrong_rotation",
+        "degrees": 180
+      },
+      {
+        "type": "toggle_fill",
+        "index": 1
+      },
+      {
+        "type": "remove_layer",
+        "index": 0
+      }
+    ],
+    "pembahasan": "Aturan: rotasi -90 derajat (CCW). A: dua triangle hitam di pojok + arrow outline tengah -> rotasi -90 = B. C: dua diamond outline di pojok + circle hitam tengah -> rotasi -90 = D. Perhatikan perpindahan posisi pojok.",
+    "difficulty": "sulit",
+    "seed": 589
+  },
+  {
+    "kode": "TIU-226",
+    "fraktal": "226",
+    "narasi_soal": "Perhatikan analogi figural berikut. A : B = C : ?",
+    "frame_a": [
+      {
+        "shape": "circle",
+        "x": 0.3,
+        "y": 0.3,
+        "size": 0.25,
+        "filled": true,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "square",
+        "x": 0.7,
+        "y": 0.3,
+        "size": 0.2,
+        "filled": false,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "triangle",
+        "x": 0.3,
+        "y": 0.7,
+        "size": 0.2,
+        "filled": false,
+        "z": 2,
+        "rotation": 0
+      },
+      {
+        "shape": "diamond",
+        "x": 0.7,
+        "y": 0.7,
+        "size": 0.22,
+        "filled": true,
+        "z": 3,
+        "rotation": 0
+      }
+    ],
+    "frame_c": [
+      {
+        "shape": "diamond",
+        "x": 0.3,
+        "y": 0.3,
+        "size": 0.22,
+        "filled": false,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "triangle",
+        "x": 0.7,
+        "y": 0.3,
+        "size": 0.18,
+        "filled": true,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "square",
+        "x": 0.3,
+        "y": 0.7,
+        "size": 0.18,
+        "filled": true,
+        "z": 2,
+        "rotation": 0
+      },
+      {
+        "shape": "circle",
+        "x": 0.7,
+        "y": 0.7,
+        "size": 0.22,
+        "filled": false,
+        "z": 3,
+        "rotation": 0
+      }
+    ],
+    "transform_name": "mirror_vertical",
+    "distractor_specs": [
+      {
+        "type": "mirror_instead",
+        "dummy": true
+      },
+      {
+        "type": "wrong_rotation",
+        "degrees": 180
+      },
+      {
+        "type": "toggle_fill",
+        "index": 2
+      },
+      {
+        "type": "remove_layer",
+        "index": 0
+      }
+    ],
+    "pembahasan": "Aturan: mirror vertikal. Empat elemen di 4 pojok bertukar atas<->bawah. Perhatikan setiap pojok: isi dan shape-nya berubah sesuai mirror vertikal. C -> D: terapkan aturan mirror vertikal yang sama.",
+    "difficulty": "sulit",
+    "seed": 623
+  },
+  {
+    "kode": "TIU-227",
+    "fraktal": "227",
+    "narasi_soal": "Perhatikan analogi figural berikut. A : B = C : ?",
+    "frame_a": [
+      {
+        "shape": "circle",
+        "x": 0.15,
+        "y": 0.5,
+        "size": 0.18,
+        "filled": true,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "square",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.22,
+        "filled": false,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "triangle",
+        "x": 0.85,
+        "y": 0.5,
+        "size": 0.2,
+        "filled": true,
+        "z": 2,
+        "rotation": 0
+      }
+    ],
+    "frame_c": [
+      {
+        "shape": "diamond",
+        "x": 0.15,
+        "y": 0.5,
+        "size": 0.16,
+        "filled": false,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "pentagon",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.2,
+        "filled": true,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "arrow",
+        "x": 0.85,
+        "y": 0.5,
+        "size": 0.18,
+        "filled": false,
+        "z": 2,
+        "rotation": 90
+      }
+    ],
+    "transform_name": "mirror_horizontal",
+    "distractor_specs": [
+      {
+        "type": "mirror_instead",
+        "dummy": true
+      },
+      {
+        "type": "wrong_rotation",
+        "degrees": 180
+      },
+      {
+        "type": "toggle_fill",
+        "index": 1
+      },
+      {
+        "type": "resize_layer",
+        "index": 0,
+        "factor": 0.3
+      }
+    ],
+    "pembahasan": "Aturan: mirror horizontal. Urutan kiri<->kanan bertukar total. A (circle kiri, square tengah, triangle kanan) -> mirror = B (triangle kiri, square tengah, circle kanan). C -> D dengan aturan sama.",
+    "difficulty": "mudah",
+    "seed": 777
+  },
+  {
+    "kode": "TIU-228",
+    "fraktal": "228",
+    "narasi_soal": "Perhatikan analogi figural berikut. A : B = C : ?",
+    "frame_a": [
+      {
+        "shape": "arrow",
+        "x": 0.3,
+        "y": 0.3,
+        "size": 0.2,
+        "filled": true,
+        "z": 0,
+        "rotation": 45
+      },
+      {
+        "shape": "circle",
+        "x": 0.7,
+        "y": 0.3,
+        "size": 0.18,
+        "filled": false,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "arrow",
+        "x": 0.5,
+        "y": 0.7,
+        "size": 0.22,
+        "filled": true,
+        "z": 2,
+        "rotation": -45
+      }
+    ],
+    "frame_c": [
+      {
+        "shape": "arrow",
+        "x": 0.3,
+        "y": 0.3,
+        "size": 0.18,
+        "filled": false,
+        "z": 0,
+        "rotation": 90
+      },
+      {
+        "shape": "diamond",
+        "x": 0.7,
+        "y": 0.3,
+        "size": 0.16,
+        "filled": true,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "arrow",
+        "x": 0.5,
+        "y": 0.7,
+        "size": 0.2,
+        "filled": false,
+        "z": 2,
+        "rotation": -90
+      }
+    ],
+    "transform_name": "rotate_90",
+    "distractor_specs": [
+      {
+        "type": "wrong_rotation",
+        "degrees": -90
+      },
+      {
+        "type": "wrong_rotation",
+        "degrees": 180
+      },
+      {
+        "type": "mirror_instead"
+      },
+      {
+        "type": "toggle_fill",
+        "index": 2
+      }
+    ],
+    "pembahasan": "Aturan: rotasi 90 CW. Arrow memiliki orientasi yang berubah saat rotasi. A: arrow 45 kiri-atas + circle outline kanan-atas + arrow -45 bawah -> rotasi 90 = B. C -> D: perhatikan orientasi arrow berubah sesuai rotasi.",
+    "difficulty": "sulit",
+    "seed": 845
+  },
+  {
+    "kode": "TIU-229",
+    "fraktal": "229",
+    "narasi_soal": "Perhatikan analogi figural berikut. A : B = C : ?",
+    "frame_a": [
+      {
+        "shape": "pentagon",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.5,
+        "filled": false,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "circle",
+        "x": 0.3,
+        "y": 0.3,
+        "size": 0.12,
+        "filled": true,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "circle",
+        "x": 0.7,
+        "y": 0.3,
+        "size": 0.12,
+        "filled": true,
+        "z": 2,
+        "rotation": 0
+      }
+    ],
+    "frame_c": [
+      {
+        "shape": "circle",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.45,
+        "filled": true,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "diamond",
+        "x": 0.3,
+        "y": 0.3,
+        "size": 0.1,
+        "filled": false,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "diamond",
+        "x": 0.7,
+        "y": 0.3,
+        "size": 0.1,
+        "filled": false,
+        "z": 2,
+        "rotation": 0
+      }
+    ],
+    "transform_name": "mirror_vertical",
+    "distractor_specs": [
+      {
+        "type": "mirror_instead",
+        "dummy": true
+      },
+      {
+        "type": "wrong_rotation",
+        "degrees": 90
+      },
+      {
+        "type": "toggle_fill",
+        "index": 0
+      },
+      {
+        "type": "remove_layer",
+        "index": 2
+      }
+    ],
+    "pembahasan": "Aturan: mirror vertikal. Dua lingkaran kecil di atas pindah ke bawah. A (pentagon outline + 2 circle hitam atas) -> mirror = B (pentagon + 2 circle bawah). C (circle hitam + 2 diamond outline atas) -> D = mirror vertikal dari C.",
+    "difficulty": "sedang",
+    "seed": 901
+  },
+  {
+    "kode": "TIU-230",
+    "fraktal": "230",
+    "narasi_soal": "Perhatikan analogi figural berikut. A : B = C : ?",
+    "frame_a": [
+      {
+        "shape": "crescent",
+        "x": 0.3,
+        "y": 0.3,
+        "size": 0.3,
+        "filled": true,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "square",
+        "x": 0.7,
+        "y": 0.7,
+        "size": 0.25,
+        "filled": false,
+        "z": 1,
+        "rotation": 0
+      }
+    ],
+    "frame_c": [
+      {
+        "shape": "arrow",
+        "x": 0.3,
+        "y": 0.3,
+        "size": 0.28,
+        "filled": false,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "triangle",
+        "x": 0.7,
+        "y": 0.7,
+        "size": 0.22,
+        "filled": true,
+        "z": 1,
+        "rotation": 0
+      }
+    ],
+    "transform_name": "rotate_180",
+    "distractor_specs": [
+      {
+        "type": "wrong_rotation",
+        "degrees": -90
+      },
+      {
+        "type": "mirror_instead"
+      },
+      {
+        "type": "toggle_fill",
+        "index": 1
+      },
+      {
+        "type": "resize_layer",
+        "index": 0,
+        "factor": 1.8
+      }
+    ],
+    "pembahasan": "Aturan: rotasi 180. A (crescent kiri-atas + square outline kanan-bawah) -> 180 = B (crescent kanan-bawah + square outline kiri-atas). C -> D: terapkan rotasi 180 yang sama.",
+    "difficulty": "sedang",
+    "seed": 156
+  },
+  {
+    "kode": "TIU-231",
+    "fraktal": "231",
+    "narasi_soal": "Perhatikan analogi figural berikut. A : B = C : ?",
+    "frame_a": [
+      {
+        "shape": "triangle",
+        "x": 0.2,
+        "y": 0.2,
+        "size": 0.2,
+        "filled": true,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "square",
+        "x": 0.8,
+        "y": 0.2,
+        "size": 0.18,
+        "filled": false,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "circle",
+        "x": 0.2,
+        "y": 0.8,
+        "size": 0.18,
+        "filled": false,
+        "z": 2,
+        "rotation": 0
+      },
+      {
+        "shape": "diamond",
+        "x": 0.8,
+        "y": 0.8,
+        "size": 0.2,
+        "filled": true,
+        "z": 3,
+        "rotation": 0
+      }
+    ],
+    "frame_c": [
+      {
+        "shape": "diamond",
+        "x": 0.2,
+        "y": 0.2,
+        "size": 0.18,
+        "filled": false,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "circle",
+        "x": 0.8,
+        "y": 0.2,
+        "size": 0.16,
+        "filled": true,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "triangle",
+        "x": 0.2,
+        "y": 0.8,
+        "size": 0.18,
+        "filled": true,
+        "z": 2,
+        "rotation": 0
+      },
+      {
+        "shape": "square",
+        "x": 0.8,
+        "y": 0.8,
+        "size": 0.18,
+        "filled": false,
+        "z": 3,
+        "rotation": 0
+      }
+    ],
+    "transform_name": "rotate_-90",
+    "distractor_specs": [
+      {
+        "type": "wrong_rotation",
+        "degrees": 90
+      },
+      {
+        "type": "wrong_rotation",
+        "degrees": 45
+      },
+      {
+        "type": "toggle_fill",
+        "index": 3
+      },
+      {
+        "type": "remove_layer",
+        "index": 1
+      }
+    ],
+    "pembahasan": "Aturan: rotasi -90 CCW. Empat elemen di 4 sudut: setiap sudut bergeser ke sudut berikutnya berlawanan jarum jam. C -> D dengan rotasi -90 yang sama. Perhatikan perpindahan setiap shape ke sudut yang tepat.",
+    "difficulty": "sulit",
+    "seed": 237
+  },
+  {
+    "kode": "TIU-232",
+    "fraktal": "232",
+    "narasi_soal": "Perhatikan analogi figural berikut. A : B = C : ?",
+    "frame_a": [
+      {
+        "shape": "triangle",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.5,
+        "filled": true,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "triangle",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.3,
+        "filled": false,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "triangle",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.12,
+        "filled": true,
+        "z": 2,
+        "rotation": 0
+      }
+    ],
+    "frame_c": [
+      {
+        "shape": "square",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.45,
+        "filled": false,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "square",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.28,
+        "filled": true,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "square",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.12,
+        "filled": false,
+        "z": 2,
+        "rotation": 0
+      }
+    ],
+    "transform_name": "mirror_horizontal",
+    "distractor_specs": [
+      {
+        "type": "mirror_instead",
+        "dummy": true
+      },
+      {
+        "type": "wrong_rotation",
+        "degrees": 180
+      },
+      {
+        "type": "toggle_fill",
+        "index": 0
+      },
+      {
+        "type": "toggle_fill",
+        "index": 2
+      }
+    ],
+    "pembahasan": "Aturan: mirror horizontal. Tiga shape konsentris (bertumpuk di pusat): segitiga hitam besar, segitiga outline sedang, segitiga hitam kecil. Mirror horizontal tidak mengubah posisi tapi membalik orientasi. C -> D dengan aturan mirror horizontal yang sama.",
+    "difficulty": "sedang",
+    "seed": 318
+  },
+  {
+    "kode": "TIU-233",
+    "fraktal": "233",
+    "narasi_soal": "Perhatikan analogi figural berikut. A : B = C : ?",
+    "frame_a": [
+      {
+        "shape": "arrow",
+        "x": 0.3,
+        "y": 0.5,
+        "size": 0.2,
+        "filled": true,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "circle",
+        "x": 0.3,
+        "y": 0.5,
+        "size": 0.1,
+        "filled": false,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "square",
+        "x": 0.7,
+        "y": 0.5,
+        "size": 0.2,
+        "filled": true,
+        "z": 2,
+        "rotation": 0
+      },
+      {
+        "shape": "diamond",
+        "x": 0.7,
+        "y": 0.5,
+        "size": 0.1,
+        "filled": false,
+        "z": 3,
+        "rotation": 0
+      }
+    ],
+    "frame_c": [
+      {
+        "shape": "triangle",
+        "x": 0.3,
+        "y": 0.5,
+        "size": 0.2,
+        "filled": false,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "circle",
+        "x": 0.3,
+        "y": 0.5,
+        "size": 0.1,
+        "filled": true,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "arrow",
+        "x": 0.7,
+        "y": 0.5,
+        "size": 0.2,
+        "filled": true,
+        "z": 2,
+        "rotation": 180
+      },
+      {
+        "shape": "pentagon",
+        "x": 0.7,
+        "y": 0.5,
+        "size": 0.1,
+        "filled": false,
+        "z": 3,
+        "rotation": 0
+      }
+    ],
+    "transform_name": "rotate_90",
+    "distractor_specs": [
+      {
+        "type": "wrong_rotation",
+        "degrees": -90
+      },
+      {
+        "type": "wrong_rotation",
+        "degrees": 45
+      },
+      {
+        "type": "toggle_fill",
+        "index": 2
+      },
+      {
+        "type": "remove_layer",
+        "index": 3
+      }
+    ],
+    "pembahasan": "Aturan: rotasi 90 CW. Dua pasang shape (besar+kecil) di kiri dan kanan. Setelah rotasi: pasangan kiri pindah ke atas, pasangan kanan pindah ke bawah. C -> D: setiap pasangan berotasi 90 derajat.",
+    "difficulty": "sulit",
+    "seed": 499
+  },
+  {
+    "kode": "TIU-234",
+    "fraktal": "234",
+    "narasi_soal": "Perhatikan analogi figural berikut. A : B = C : ?",
+    "frame_a": [
+      {
+        "shape": "crescent",
+        "x": 0.5,
+        "y": 0.2,
+        "size": 0.35,
+        "filled": true,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "crescent",
+        "x": 0.5,
+        "y": 0.8,
+        "size": 0.35,
+        "filled": true,
+        "z": 1,
+        "rotation": 0
+      }
+    ],
+    "frame_c": [
+      {
+        "shape": "arrow",
+        "x": 0.5,
+        "y": 0.2,
+        "size": 0.3,
+        "filled": false,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "arrow",
+        "x": 0.5,
+        "y": 0.8,
+        "size": 0.3,
+        "filled": true,
+        "z": 1,
+        "rotation": 180
+      }
+    ],
+    "transform_name": "mirror_vertical",
+    "distractor_specs": [
+      {
+        "type": "mirror_instead",
+        "dummy": true
+      },
+      {
+        "type": "wrong_rotation",
+        "degrees": 90
+      },
+      {
+        "type": "toggle_fill",
+        "index": 1
+      },
+      {
+        "type": "resize_layer",
+        "index": 0,
+        "factor": 0.3
+      }
+    ],
+    "pembahasan": "Aturan: mirror vertikal. Dua crescent saling berhadapan (atas-bawah) bertukar posisi. A -> B: crescent atas-bawah bertukar. C: arrow outline atas + arrow hitam bawah (180) -> mirror = D: arrow hitam bawah pindah ke atas dan sebaliknya.",
+    "difficulty": "sedang",
+    "seed": 552
+  },
+  {
+    "kode": "TIU-235",
+    "fraktal": "235",
+    "narasi_soal": "Perhatikan analogi figural berikut. A : B = C : ?",
+    "frame_a": [
+      {
+        "shape": "triangle",
+        "x": 0.5,
+        "y": 0.15,
+        "size": 0.2,
+        "filled": true,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "square",
+        "x": 0.85,
+        "y": 0.5,
+        "size": 0.18,
+        "filled": false,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "triangle",
+        "x": 0.5,
+        "y": 0.85,
+        "size": 0.2,
+        "filled": true,
+        "z": 2,
+        "rotation": 0
+      },
+      {
+        "shape": "square",
+        "x": 0.15,
+        "y": 0.5,
+        "size": 0.18,
+        "filled": false,
+        "z": 3,
+        "rotation": 0
+      }
+    ],
+    "frame_c": [
+      {
+        "shape": "circle",
+        "x": 0.5,
+        "y": 0.15,
+        "size": 0.18,
+        "filled": false,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "diamond",
+        "x": 0.85,
+        "y": 0.5,
+        "size": 0.16,
+        "filled": true,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "circle",
+        "x": 0.5,
+        "y": 0.85,
+        "size": 0.18,
+        "filled": false,
+        "z": 2,
+        "rotation": 0
+      },
+      {
+        "shape": "diamond",
+        "x": 0.15,
+        "y": 0.5,
+        "size": 0.16,
+        "filled": true,
+        "z": 3,
+        "rotation": 0
+      }
+    ],
+    "transform_name": "rotate_180",
+    "distractor_specs": [
+      {
+        "type": "wrong_rotation",
+        "degrees": 90
+      },
+      {
+        "type": "mirror_instead"
+      },
+      {
+        "type": "toggle_fill",
+        "index": 0
+      },
+      {
+        "type": "remove_layer",
+        "index": 2
+      }
+    ],
+    "pembahasan": "Aturan: rotasi 180. Empat shape di 4 arah mata angin: atas-bawah-kiri-kanan. Rotasi 180: atas<->bawah, kiri<->kanan. C (circle outline atas, diamond hitam kanan, circle outline bawah, diamond hitam kiri) -> 180 = D.",
+    "difficulty": "sulit",
+    "seed": 684
+  },
+  {
+    "kode": "TIU-236",
+    "fraktal": "236",
+    "narasi_soal": "Perhatikan analogi figural berikut. A : B = C : ?",
+    "frame_a": [
+      {
+        "shape": "circle",
+        "x": 0.35,
+        "y": 0.5,
+        "size": 0.4,
+        "filled": true,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "square",
+        "x": 0.65,
+        "y": 0.5,
+        "size": 0.35,
+        "filled": false,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "triangle",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.2,
+        "filled": true,
+        "z": 2,
+        "rotation": 0
+      }
+    ],
+    "frame_c": [
+      {
+        "shape": "diamond",
+        "x": 0.35,
+        "y": 0.5,
+        "size": 0.38,
+        "filled": false,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "circle",
+        "x": 0.65,
+        "y": 0.5,
+        "size": 0.32,
+        "filled": true,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "square",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.18,
+        "filled": false,
+        "z": 2,
+        "rotation": 0
+      }
+    ],
+    "transform_name": "mirror_horizontal",
+    "distractor_specs": [
+      {
+        "type": "mirror_instead",
+        "dummy": true
+      },
+      {
+        "type": "wrong_rotation",
+        "degrees": 180
+      },
+      {
+        "type": "toggle_fill",
+        "index": 2
+      },
+      {
+        "type": "resize_layer",
+        "index": 1,
+        "factor": 0.4
+      }
+    ],
+    "pembahasan": "Aturan: mirror horizontal. Tiga shape overlap: kiri-atas bertukar dengan kanan-atas. A (circle hitam kiri + square outline kanan + triangle hitam tengah) -> mirror = B. C -> D dengan aturan yang sama.",
+    "difficulty": "mudah",
+    "seed": 731
+  },
+  {
+    "kode": "TIU-237",
+    "fraktal": "237",
+    "narasi_soal": "Perhatikan analogi figural berikut. A : B = C : ?",
+    "frame_a": [
+      {
+        "shape": "arrow",
+        "x": 0.3,
+        "y": 0.2,
+        "size": 0.18,
+        "filled": true,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "arrow",
+        "x": 0.7,
+        "y": 0.2,
+        "size": 0.18,
+        "filled": true,
+        "z": 1,
+        "rotation": 90
+      },
+      {
+        "shape": "arrow",
+        "x": 0.3,
+        "y": 0.8,
+        "size": 0.18,
+        "filled": true,
+        "z": 2,
+        "rotation": -90
+      },
+      {
+        "shape": "arrow",
+        "x": 0.7,
+        "y": 0.8,
+        "size": 0.18,
+        "filled": true,
+        "z": 3,
+        "rotation": 180
+      }
+    ],
+    "frame_c": [
+      {
+        "shape": "circle",
+        "x": 0.3,
+        "y": 0.2,
+        "size": 0.16,
+        "filled": false,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "diamond",
+        "x": 0.7,
+        "y": 0.2,
+        "size": 0.15,
+        "filled": true,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "triangle",
+        "x": 0.3,
+        "y": 0.8,
+        "size": 0.16,
+        "filled": true,
+        "z": 2,
+        "rotation": 0
+      },
+      {
+        "shape": "square",
+        "x": 0.7,
+        "y": 0.8,
+        "size": 0.15,
+        "filled": false,
+        "z": 3,
+        "rotation": 0
+      }
+    ],
+    "transform_name": "rotate_-90",
+    "distractor_specs": [
+      {
+        "type": "wrong_rotation",
+        "degrees": 90
+      },
+      {
+        "type": "wrong_rotation",
+        "degrees": 45
+      },
+      {
+        "type": "toggle_fill",
+        "index": 1
+      },
+      {
+        "type": "remove_layer",
+        "index": 3
+      }
+    ],
+    "pembahasan": "Aturan: rotasi -90 CCW. Empat arrow dengan orientasi berbeda di 4 sudut. Setelah rotasi -90: setiap arrow pindah ke sudut berikutnya CCW dan orientasinya berubah. C (4 shape berbeda di 4 sudut) -> rotasi -90 = D.",
+    "difficulty": "sulit",
+    "seed": 823
+  },
+  {
+    "kode": "TIU-238",
+    "fraktal": "238",
+    "narasi_soal": "Perhatikan analogi figural berikut. A : B = C : ?",
+    "frame_a": [
+      {
+        "shape": "pentagon",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.5,
+        "filled": false,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "circle",
+        "x": 0.5,
+        "y": 0.3,
+        "size": 0.15,
+        "filled": true,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "diamond",
+        "x": 0.5,
+        "y": 0.7,
+        "size": 0.12,
+        "filled": true,
+        "z": 2,
+        "rotation": 0
+      }
+    ],
+    "frame_c": [
+      {
+        "shape": "circle",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.45,
+        "filled": false,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "square",
+        "x": 0.5,
+        "y": 0.3,
+        "size": 0.14,
+        "filled": true,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "triangle",
+        "x": 0.5,
+        "y": 0.7,
+        "size": 0.14,
+        "filled": false,
+        "z": 2,
+        "rotation": 0
+      }
+    ],
+    "transform_name": "mirror_vertical",
+    "distractor_specs": [
+      {
+        "type": "mirror_instead",
+        "dummy": true
+      },
+      {
+        "type": "wrong_rotation",
+        "degrees": 180
+      },
+      {
+        "type": "toggle_fill",
+        "index": 1
+      },
+      {
+        "type": "resize_layer",
+        "index": 2,
+        "factor": 2.5
+      }
+    ],
+    "pembahasan": "Aturan: mirror vertikal. Dua elemen kecil di dalam frame: atas dan bawah bertukar. A (pentagon outline + circle hitam atas + diamond hitam bawah) -> mirror = B (pentagon + circle bawah + diamond atas). C -> D dengan aturan sama.",
+    "difficulty": "sedang",
+    "seed": 947
+  },
+  {
+    "kode": "TIU-239",
+    "fraktal": "239",
+    "narasi_soal": "Perhatikan analogi figural berikut. A : B = C : ?",
+    "frame_a": [
+      {
+        "shape": "circle",
+        "x": 0.5,
+        "y": 0.1,
+        "size": 0.14,
+        "filled": true,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "square",
+        "x": 0.9,
+        "y": 0.5,
+        "size": 0.14,
+        "filled": true,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "triangle",
+        "x": 0.5,
+        "y": 0.9,
+        "size": 0.14,
+        "filled": true,
+        "z": 2,
+        "rotation": 0
+      },
+      {
+        "shape": "diamond",
+        "x": 0.1,
+        "y": 0.5,
+        "size": 0.14,
+        "filled": true,
+        "z": 3,
+        "rotation": 0
+      },
+      {
+        "shape": "pentagon",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.18,
+        "filled": false,
+        "z": 4,
+        "rotation": 0
+      }
+    ],
+    "frame_c": [
+      {
+        "shape": "diamond",
+        "x": 0.5,
+        "y": 0.1,
+        "size": 0.12,
+        "filled": true,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "triangle",
+        "x": 0.9,
+        "y": 0.5,
+        "size": 0.12,
+        "filled": true,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "circle",
+        "x": 0.5,
+        "y": 0.9,
+        "size": 0.12,
+        "filled": true,
+        "z": 2,
+        "rotation": 0
+      },
+      {
+        "shape": "square",
+        "x": 0.1,
+        "y": 0.5,
+        "size": 0.12,
+        "filled": true,
+        "z": 3,
+        "rotation": 0
+      },
+      {
+        "shape": "arrow",
+        "x": 0.5,
+        "y": 0.5,
+        "size": 0.16,
+        "filled": false,
+        "z": 4,
+        "rotation": 0
+      }
+    ],
+    "transform_name": "rotate_90",
+    "distractor_specs": [
+      {
+        "type": "wrong_rotation",
+        "degrees": -90
+      },
+      {
+        "type": "wrong_rotation",
+        "degrees": 45
+      },
+      {
+        "type": "mirror_instead"
+      },
+      {
+        "type": "remove_layer",
+        "index": 4
+      }
+    ],
+    "pembahasan": "Aturan: rotasi 90 CW. Lima elemen: 4 di arah mata angin + 1 di tengah. Setelah rotasi, setiap elemen bergeser ke posisi berikutnya searah jarum jam. C (4 shape + arrow tengah) -> rotasi 90 = D. Perhatikan perpindahan setiap shape.",
+    "difficulty": "sulit",
+    "seed": 111
+  },
+  {
+    "kode": "TIU-240",
+    "fraktal": "240",
+    "narasi_soal": "Perhatikan analogi figural berikut. A : B = C : ?",
+    "frame_a": [
+      {
+        "shape": "crescent",
+        "x": 0.2,
+        "y": 0.3,
+        "size": 0.28,
+        "filled": true,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "arrow",
+        "x": 0.8,
+        "y": 0.3,
+        "size": 0.22,
+        "filled": true,
+        "z": 1,
+        "rotation": 180
+      },
+      {
+        "shape": "circle",
+        "x": 0.5,
+        "y": 0.7,
+        "size": 0.18,
+        "filled": false,
+        "z": 2,
+        "rotation": 0
+      }
+    ],
+    "frame_c": [
+      {
+        "shape": "pentagon",
+        "x": 0.2,
+        "y": 0.3,
+        "size": 0.25,
+        "filled": false,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "shape": "diamond",
+        "x": 0.8,
+        "y": 0.3,
+        "size": 0.2,
+        "filled": false,
+        "z": 1,
+        "rotation": 0
+      },
+      {
+        "shape": "square",
+        "x": 0.5,
+        "y": 0.7,
+        "size": 0.16,
+        "filled": true,
+        "z": 2,
+        "rotation": 0
+      }
+    ],
+    "transform_name": "mirror_horizontal",
+    "distractor_specs": [
+      {
+        "type": "mirror_instead",
+        "dummy": true
+      },
+      {
+        "type": "wrong_rotation",
+        "degrees": -90
+      },
+      {
+        "type": "toggle_fill",
+        "index": 2
+      },
+      {
+        "type": "remove_layer",
+        "index": 0
+      }
+    ],
+    "pembahasan": "Aturan: mirror horizontal. Tiga shape: kiri, kanan, tengah-bawah. Kiri<->kanan bertukar, tengah tetap. A (crescent kiri + arrow kanan + circle tengah-bawah) -> mirror = B. C (pentagon kiri + diamond kanan + kotak hitam tengah-bawah) -> mirror = D.",
+    "difficulty": "sedang",
+    "seed": 263
+  }
+]

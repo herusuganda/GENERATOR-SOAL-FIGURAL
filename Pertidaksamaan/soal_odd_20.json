@@ -1,0 +1,162 @@
+[
+  {
+    "kode": "TIU-301",
+    "fraktal": "301",
+    "rule_name": "two_outline_plus_small_solid",
+    "seed": 30101,
+    "pembahasan": "Empat gambar terdiri dari dua bentuk garis (outline) besar yang saling tumpang tindih di bagian atas, ditambah satu bentuk kecil berwarna hitam solid. Gambar jawaban berbeda karena posisi bentuk solid dan outline-nya terbalik (bentuk solid di atas, bentuk outline di bawah). Jawaban yang benar adalah opsi A.",
+    "difficulty": "sedang"
+  },
+  {
+    "kode": "TIU-302",
+    "fraktal": "302",
+    "rule_name": "sharp_angular_overlap",
+    "seed": 30202,
+    "pembahasan": "Empat gambar tersusun dari bentuk-bentuk bersudut tajam (segitiga, wajik, atau panah) yang saling tumpang tindih. Gambar jawaban berbeda karena hanya terdiri dari bentuk lengkung (lingkaran) tanpa sudut tajam sama sekali. Jawaban yang benar adalah opsi A.",
+    "difficulty": "sedang"
+  },
+  {
+    "kode": "TIU-303",
+    "fraktal": "303",
+    "rule_name": "dense_jagged_cluster",
+    "seed": 30303,
+    "pembahasan": "Empat gambar terdiri dari kumpulan bentuk bersudut banyak (seperti panah/kilat) yang saling tumpang tindih rapat, dengan satu bagian berwarna hitam solid. Gambar jawaban berbeda karena bentuk-bentuknya tersebar longgar (tidak tumpang tindih) dan semuanya hanya garis outline tanpa bagian solid. Jawaban yang benar adalah opsi E.",
+    "difficulty": "sulit"
+  },
+  {
+    "kode": "TIU-304",
+    "fraktal": "304",
+    "rule_name": "two_outline_plus_small_solid",
+    "seed": 30404,
+    "pembahasan": "Empat gambar terdiri dari dua bentuk garis (outline) besar yang saling tumpang tindih di bagian atas, ditambah satu bentuk kecil berwarna hitam solid. Gambar jawaban berbeda karena posisi bentuk solid dan outline-nya terbalik (bentuk solid di atas, bentuk outline di bawah). Jawaban yang benar adalah opsi B.",
+    "difficulty": "sedang"
+  },
+  {
+    "kode": "TIU-305",
+    "fraktal": "305",
+    "rule_name": "sharp_angular_overlap",
+    "seed": 30505,
+    "pembahasan": "Empat gambar tersusun dari bentuk-bentuk bersudut tajam (segitiga, wajik, atau panah) yang saling tumpang tindih. Gambar jawaban berbeda karena hanya terdiri dari bentuk lengkung (lingkaran) tanpa sudut tajam sama sekali. Jawaban yang benar adalah opsi A.",
+    "difficulty": "sedang"
+  },
+  {
+    "kode": "TIU-306",
+    "fraktal": "306",
+    "rule_name": "dense_jagged_cluster",
+    "seed": 30606,
+    "pembahasan": "Empat gambar terdiri dari kumpulan bentuk bersudut banyak (seperti panah/kilat) yang saling tumpang tindih rapat, dengan satu bagian berwarna hitam solid. Gambar jawaban berbeda karena bentuk-bentuknya tersebar longgar (tidak tumpang tindih) dan semuanya hanya garis outline tanpa bagian solid. Jawaban yang benar adalah opsi C.",
+    "difficulty": "sulit"
+  },
+  {
+    "kode": "TIU-307",
+    "fraktal": "307",
+    "rule_name": "two_outline_plus_small_solid",
+    "seed": 30707,
+    "pembahasan": "Empat gambar terdiri dari dua bentuk garis (outline) besar yang saling tumpang tindih di bagian atas, ditambah satu bentuk kecil berwarna hitam solid. Gambar jawaban berbeda karena posisi bentuk solid dan outline-nya terbalik (bentuk solid di atas, bentuk outline di bawah). Jawaban yang benar adalah opsi A.",
+    "difficulty": "sedang"
+  },
+  {
+    "kode": "TIU-308",
+    "fraktal": "308",
+    "rule_name": "sharp_angular_overlap",
+    "seed": 30808,
+    "pembahasan": "Empat gambar tersusun dari bentuk-bentuk bersudut tajam (segitiga, wajik, atau panah) yang saling tumpang tindih. Gambar jawaban berbeda karena hanya terdiri dari bentuk lengkung (lingkaran) tanpa sudut tajam sama sekali. Jawaban yang benar adalah opsi E.",
+    "difficulty": "sedang"
+  },
+  {
+    "kode": "TIU-309",
+    "fraktal": "309",
+    "rule_name": "dense_jagged_cluster",
+    "seed": 30909,
+    "pembahasan": "Empat gambar terdiri dari kumpulan bentuk bersudut banyak (seperti panah/kilat) yang saling tumpang tindih rapat, dengan satu bagian berwarna hitam solid. Gambar jawaban berbeda karena bentuk-bentuknya tersebar longgar (tidak tumpang tindih) dan semuanya hanya garis outline tanpa bagian solid. Jawaban yang benar adalah opsi A.",
+    "difficulty": "sulit"
+  },
+  {
+    "kode": "TIU-310",
+    "fraktal": "310",
+    "rule_name": "two_outline_plus_small_solid",
+    "seed": 31010,
+    "pembahasan": "Empat gambar terdiri dari dua bentuk garis (outline) besar yang saling tumpang tindih di bagian atas, ditambah satu bentuk kecil berwarna hitam solid. Gambar jawaban berbeda karena posisi bentuk solid dan outline-nya terbalik (bentuk solid di atas, bentuk outline di bawah). Jawaban yang benar adalah opsi E.",
+    "difficulty": "sedang"
+  },
+  {
+    "kode": "TIU-311",
+    "fraktal": "311",
+    "rule_name": "sharp_angular_overlap",
+    "seed": 31111,
+    "pembahasan": "Empat gambar tersusun dari bentuk-bentuk bersudut tajam (segitiga, wajik, atau panah) yang saling tumpang tindih. Gambar jawaban berbeda karena hanya terdiri dari bentuk lengkung (lingkaran) tanpa sudut tajam sama sekali. Jawaban yang benar adalah opsi A.",
+    "difficulty": "sedang"
+  },
+  {
+    "kode": "TIU-312",
+    "fraktal": "312",
+    "rule_name": "dense_jagged_cluster",
+    "seed": 31212,
+    "pembahasan": "Empat gambar terdiri dari kumpulan bentuk bersudut banyak (seperti panah/kilat) yang saling tumpang tindih rapat, dengan satu bagian berwarna hitam solid. Gambar jawaban berbeda karena bentuk-bentuknya tersebar longgar (tidak tumpang tindih) dan semuanya hanya garis outline tanpa bagian solid. Jawaban yang benar adalah opsi B.",
+    "difficulty": "sulit"
+  },
+  {
+    "kode": "TIU-313",
+    "fraktal": "313",
+    "rule_name": "two_outline_plus_small_solid",
+    "seed": 31313,
+    "pembahasan": "Empat gambar terdiri dari dua bentuk garis (outline) besar yang saling tumpang tindih di bagian atas, ditambah satu bentuk kecil berwarna hitam solid. Gambar jawaban berbeda karena posisi bentuk solid dan outline-nya terbalik (bentuk solid di atas, bentuk outline di bawah). Jawaban yang benar adalah opsi E.",
+    "difficulty": "sedang"
+  },
+  {
+    "kode": "TIU-314",
+    "fraktal": "314",
+    "rule_name": "sharp_angular_overlap",
+    "seed": 31414,
+    "pembahasan": "Empat gambar tersusun dari bentuk-bentuk bersudut tajam (segitiga, wajik, atau panah) yang saling tumpang tindih. Gambar jawaban berbeda karena hanya terdiri dari bentuk lengkung (lingkaran) tanpa sudut tajam sama sekali. Jawaban yang benar adalah opsi E.",
+    "difficulty": "sedang"
+  },
+  {
+    "kode": "TIU-315",
+    "fraktal": "315",
+    "rule_name": "dense_jagged_cluster",
+    "seed": 31515,
+    "pembahasan": "Empat gambar terdiri dari kumpulan bentuk bersudut banyak (seperti panah/kilat) yang saling tumpang tindih rapat, dengan satu bagian berwarna hitam solid. Gambar jawaban berbeda karena bentuk-bentuknya tersebar longgar (tidak tumpang tindih) dan semuanya hanya garis outline tanpa bagian solid. Jawaban yang benar adalah opsi A.",
+    "difficulty": "sulit"
+  },
+  {
+    "kode": "TIU-316",
+    "fraktal": "316",
+    "rule_name": "two_outline_plus_small_solid",
+    "seed": 31616,
+    "pembahasan": "Empat gambar terdiri dari dua bentuk garis (outline) besar yang saling tumpang tindih di bagian atas, ditambah satu bentuk kecil berwarna hitam solid. Gambar jawaban berbeda karena posisi bentuk solid dan outline-nya terbalik (bentuk solid di atas, bentuk outline di bawah). Jawaban yang benar adalah opsi D.",
+    "difficulty": "sedang"
+  },
+  {
+    "kode": "TIU-317",
+    "fraktal": "317",
+    "rule_name": "sharp_angular_overlap",
+    "seed": 31717,
+    "pembahasan": "Empat gambar tersusun dari bentuk-bentuk bersudut tajam (segitiga, wajik, atau panah) yang saling tumpang tindih. Gambar jawaban berbeda karena hanya terdiri dari bentuk lengkung (lingkaran) tanpa sudut tajam sama sekali. Jawaban yang benar adalah opsi C.",
+    "difficulty": "sedang"
+  },
+  {
+    "kode": "TIU-318",
+    "fraktal": "318",
+    "rule_name": "dense_jagged_cluster",
+    "seed": 31818,
+    "pembahasan": "Empat gambar terdiri dari kumpulan bentuk bersudut banyak (seperti panah/kilat) yang saling tumpang tindih rapat, dengan satu bagian berwarna hitam solid. Gambar jawaban berbeda karena bentuk-bentuknya tersebar longgar (tidak tumpang tindih) dan semuanya hanya garis outline tanpa bagian solid. Jawaban yang benar adalah opsi E.",
+    "difficulty": "sulit"
+  },
+  {
+    "kode": "TIU-319",
+    "fraktal": "319",
+    "rule_name": "two_outline_plus_small_solid",
+    "seed": 31919,
+    "pembahasan": "Empat gambar terdiri dari dua bentuk garis (outline) besar yang saling tumpang tindih di bagian atas, ditambah satu bentuk kecil berwarna hitam solid. Gambar jawaban berbeda karena posisi bentuk solid dan outline-nya terbalik (bentuk solid di atas, bentuk outline di bawah). Jawaban yang benar adalah opsi C.",
+    "difficulty": "sedang"
+  },
+  {
+    "kode": "TIU-320",
+    "fraktal": "320",
+    "rule_name": "sharp_angular_overlap",
+    "seed": 32020,
+    "pembahasan": "Empat gambar tersusun dari bentuk-bentuk bersudut tajam (segitiga, wajik, atau panah) yang saling tumpang tindih. Gambar jawaban berbeda karena hanya terdiri dari bentuk lengkung (lingkaran) tanpa sudut tajam sama sekali. Jawaban yang benar adalah opsi D.",
+    "difficulty": "sedang"
+  }
+]

@@ -1,0 +1,351 @@
+kode,fraktal,topik,pertanyaan,pilihan_a,pilihan_b,pilihan_c,pilihan_d,pilihan_e,kunci_jawaban,pembahasan,pattern_atas,pattern_kanan,pattern_bawah,pattern_kiri,difficulty,shape_type
+TIU-543,543,Figural - Gabungan Objek (Overlay) - Sulit,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<g transform='translate(133.2, 133.2)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(45)'/></g>
+<g transform='translate(400, 133.2)'><circle cx='0' cy='0' r='70' fill='none' stroke='#000' stroke-width='2.2'/></g>
+<g transform='translate(666.6, 133.2)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(45)'/><circle cx='0' cy='0' r='70' fill='none' stroke='#000' stroke-width='2.2'/></g>
+<g transform='translate(133.2, 400)'><rect x='-60' y='-60' width='120' height='120' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(30)'/></g>
+<g transform='translate(400, 400)'><line x1='-80' y1='-80' x2='80' y2='80' stroke='#000' stroke-width='2.2'/><line x1='80' y1='-80' x2='-80' y2='80' stroke='#000' stroke-width='2.2'/></g>
+<g transform='translate(666.6, 400)'><rect x='-60' y='-60' width='120' height='120' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(30)'/><line x1='-80' y1='-80' x2='80' y2='80' stroke='#000' stroke-width='2.2'/><line x1='80' y1='-80' x2='-80' y2='80' stroke='#000' stroke-width='2.2'/></g>
+<g transform='translate(133.2, 666.6)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(60)'/></g>
+<g transform='translate(400, 666.6)'><ellipse cx='0' cy='0' rx='80' ry='50' fill='none' stroke='#000' stroke-width='2.2'/></g>
+<g transform='translate(666.6, 666.6)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?</text></g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<polygon points='200,80 261,200 200,320 139,200' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(60, 200, 200)'/>
+<ellipse cx='200' cy='200' rx='120' ry='80' fill='none' stroke='#000' stroke-width='2.2'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<polygon points='200,80 261,200 200,320 139,200' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(60, 200, 200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<ellipse cx='200' cy='200' rx='120' ry='80' fill='none' stroke='#000' stroke-width='2.2'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<polygon points='200,80 261,200 200,320 139,200' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(60, 200, 200)'/>
+<line x1='120' y1='120' x2='280' y2='280' stroke='#000' stroke-width='2.2'/><line x1='280' y1='120' x2='120' y2='280' stroke='#000' stroke-width='2.2'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<circle cx='200' cy='200' r='100' fill='none' stroke='#000' stroke-width='2.2'/>
+<ellipse cx='200' cy='200' rx='120' ry='80' fill='none' stroke='#000' stroke-width='2.2'/>
+</svg>",a,"Pola: baris1 segitiga (rotasi45) + lingkaran = overlay, baris2 persegi (rotasi30) + silang = overlay, baris3 segi enam (rotasi60) + elips = overlay. Jawaban A (segi enam rotasi60 + elips).",0,0,0,0,sulit,overlay-complex
+TIU-544,544,Figural - Gabungan Objek (Overlay) - Sulit,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<g transform='translate(133.2, 133.2)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='scale(1.2)'/></g>
+<g transform='translate(400, 133.2)'><rect x='-60' y='-60' width='120' height='120' fill='none' stroke='#000' stroke-width='2.2'/></g>
+<g transform='translate(666.6, 133.2)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='scale(1.2)'/><rect x='-60' y='-60' width='120' height='120' fill='none' stroke='#000' stroke-width='2.2'/></g>
+<g transform='translate(133.2, 400)'><ellipse cx='0' cy='0' rx='80' ry='50' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(90)'/></g>
+<g transform='translate(400, 400)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(180)'/></g>
+<g transform='translate(666.6, 400)'><ellipse cx='0' cy='0' rx='80' ry='50' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(90)'/><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(180)'/></g>
+<g transform='translate(133.2, 666.6)'><line x1='-80' y1='-80' x2='80' y2='80' stroke='#000' stroke-width='2.2'/><line x1='80' y1='-80' x2='-80' y2='80' stroke='#000' stroke-width='2.2' transform='rotate(45)'/></g>
+<g transform='translate(400, 666.6)'><circle cx='0' cy='0' r='70' fill='none' stroke='#000' stroke-width='2.2' transform='scale(0.8)'/></g>
+<g transform='translate(666.6, 666.6)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?</text></g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='120' y1='120' x2='280' y2='280' stroke='#000' stroke-width='2.2'/><line x1='280' y1='120' x2='120' y2='280' stroke='#000' stroke-width='2.2' transform='rotate(45,200,200)'/>
+<circle cx='200' cy='200' r='80' fill='none' stroke='#000' stroke-width='2.2' transform='scale(0.8)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='120' y1='120' x2='280' y2='280' stroke='#000' stroke-width='2.2'/><line x1='280' y1='120' x2='120' y2='280' stroke='#000' stroke-width='2.2' transform='rotate(45,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<circle cx='200' cy='200' r='80' fill='none' stroke='#000' stroke-width='2.2' transform='scale(0.8)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='120' y1='120' x2='280' y2='280' stroke='#000' stroke-width='2.2'/><line x1='280' y1='120' x2='120' y2='280' stroke='#000' stroke-width='2.2' transform='rotate(45,200,200)'/>
+<ellipse cx='200' cy='200' rx='120' ry='80' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(90,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<circle cx='200' cy='200' r='80' fill='none' stroke='#000' stroke-width='2.2' transform='scale(0.8)'/>
+<rect x='120' y='120' width='160' height='160' fill='none' stroke='#000' stroke-width='2.2'/>
+</svg>",e,"Pola: baris1 segitiga(skala1.2)+persegi, baris2 elips(rot90)+segitiga(rot180), baris3 silang(rot45)+lingkaran(skala0.8). Jawaban E (lingkaran skala0.8 + persegi).",0,0,0,0,sulit,overlay-complex
+TIU-545,545,Figural - Gabungan Objek (Overlay) - Sulit,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<g transform='translate(133.2, 133.2)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='translate(0,-20)'/></g>
+<g transform='translate(400, 133.2)'><circle cx='0' cy='0' r='70' fill='none' stroke='#000' stroke-width='2.2' transform='translate(20,0)'/></g>
+<g transform='translate(666.6, 133.2)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='translate(0,-20)'/><circle cx='0' cy='0' r='70' fill='none' stroke='#000' stroke-width='2.2' transform='translate(20,0)'/></g>
+<g transform='translate(133.2, 400)'><rect x='-60' y='-60' width='120' height='120' fill='none' stroke='#000' stroke-width='2.2' transform='translate(10,10)'/></g>
+<g transform='translate(400, 400)'><line x1='-80' y1='-80' x2='80' y2='80' stroke='#000' stroke-width='2.2'/><line x1='80' y1='-80' x2='-80' y2='80' stroke='#000' stroke-width='2.2' transform='translate(-10,10)'/></g>
+<g transform='translate(666.6, 400)'><rect x='-60' y='-60' width='120' height='120' fill='none' stroke='#000' stroke-width='2.2' transform='translate(10,10)'/><line x1='-80' y1='-80' x2='80' y2='80' stroke='#000' stroke-width='2.2'/><line x1='80' y1='-80' x2='-80' y2='80' stroke='#000' stroke-width='2.2' transform='translate(-10,10)'/></g>
+<g transform='translate(133.2, 666.6)'><ellipse cx='0' cy='0' rx='80' ry='50' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(30)'/></g>
+<g transform='translate(400, 666.6)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(-45)'/></g>
+<g transform='translate(666.6, 666.6)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?</text></g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<ellipse cx='200' cy='200' rx='120' ry='80' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(30,200,200)'/>
+<polygon points='200,80 261,200 200,320 139,200' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(-45,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<ellipse cx='200' cy='200' rx='120' ry='80' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(30,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<polygon points='200,80 261,200 200,320 139,200' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(-45,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<ellipse cx='200' cy='200' rx='120' ry='80' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(30,200,200)'/>
+<rect x='120' y='120' width='160' height='160' fill='none' stroke='#000' stroke-width='2.2'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<circle cx='200' cy='200' r='100' fill='none' stroke='#000' stroke-width='2.2'/>
+<ellipse cx='200' cy='200' rx='120' ry='80' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(30,200,200)'/>
+</svg>",d,"Pola: baris1 segitiga(translate0,-20)+lingkaran(translate20,0), baris2 persegi(10,10)+silang(-10,10), baris3 elips(rot30)+segitiga(rot-45). Jawaban D (elips rot30 + persegi).",0,0,0,0,sulit,overlay-complex
+TIU-546,546,Figural - Gabungan Objek (Overlay) - Sulit,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<g transform='translate(133.2, 133.2)'><circle cx='0' cy='0' r='60' fill='none' stroke='#000' stroke-width='2.2'/><circle cx='0' cy='0' r='40' fill='none' stroke='#000' stroke-width='2.2'/><circle cx='0' cy='0' r='20' fill='none' stroke='#000' stroke-width='2.2'/></g>
+<g transform='translate(400, 133.2)'><rect x='-60' y='-60' width='120' height='120' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(45)'/></g>
+<g transform='translate(666.6, 133.2)'><circle cx='0' cy='0' r='60' fill='none' stroke='#000' stroke-width='2.2'/><circle cx='0' cy='0' r='40' fill='none' stroke='#000' stroke-width='2.2'/><circle cx='0' cy='0' r='20' fill='none' stroke='#000' stroke-width='2.2'/><rect x='-60' y='-60' width='120' height='120' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(45)'/></g>
+<g transform='translate(133.2, 400)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(90)'/></g>
+<g transform='translate(400, 400)'><line x1='-80' y1='-80' x2='80' y2='80' stroke='#000' stroke-width='2.2'/><line x1='80' y1='-80' x2='-80' y2='80' stroke='#000' stroke-width='2.2' transform='rotate(30)'/></g>
+<g transform='translate(666.6, 400)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(90)'/><line x1='-80' y1='-80' x2='80' y2='80' stroke='#000' stroke-width='2.2'/><line x1='80' y1='-80' x2='-80' y2='80' stroke='#000' stroke-width='2.2' transform='rotate(30)'/></g>
+<g transform='translate(133.2, 666.6)'><ellipse cx='0' cy='0' rx='80' ry='50' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(60)'/></g>
+<g transform='translate(400, 666.6)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(-60)'/></g>
+<g transform='translate(666.6, 666.6)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?</text></g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<ellipse cx='200' cy='200' rx='120' ry='80' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(60,200,200)'/>
+<polygon points='200,80 261,200 200,320 139,200' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(-60,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<ellipse cx='200' cy='200' rx='120' ry='80' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(60,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<polygon points='200,80 261,200 200,320 139,200' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(-60,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<ellipse cx='200' cy='200' rx='120' ry='80' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(60,200,200)'/>
+<circle cx='200' cy='200' r='100' fill='none' stroke='#000' stroke-width='2.2'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<circle cx='200' cy='200' r='100' fill='none' stroke='#000' stroke-width='2.2'/>
+<polygon points='200,80 261,200 200,320 139,200' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(-60,200,200)'/>
+</svg>",b,"Pola: baris1 lingkaran konsentris+persegi(rot45), baris2 segitiga(rot90)+silang(rot30), baris3 elips(rot60)+segitiga(rot-60). Jawaban B (elips rot60 + segitiga rot-60).",0,0,0,0,sulit,overlay-complex
+TIU-547,547,Figural - Gabungan Objek (Overlay) - Sulit,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<g transform='translate(133.2, 133.2)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='skewX(20)'/></g>
+<g transform='translate(400, 133.2)'><rect x='-60' y='-60' width='120' height='120' fill='none' stroke='#000' stroke-width='2.2' transform='skewY(15)'/></g>
+<g transform='translate(666.6, 133.2)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='skewX(20)'/><rect x='-60' y='-60' width='120' height='120' fill='none' stroke='#000' stroke-width='2.2' transform='skewY(15)'/></g>
+<g transform='translate(133.2, 400)'><ellipse cx='0' cy='0' rx='80' ry='50' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(45)'/></g>
+<g transform='translate(400, 400)'><line x1='-80' y1='-80' x2='80' y2='80' stroke='#000' stroke-width='2.2'/><line x1='80' y1='-80' x2='-80' y2='80' stroke='#000' stroke-width='2.2' transform='rotate(15)'/></g>
+<g transform='translate(666.6, 400)'><ellipse cx='0' cy='0' rx='80' ry='50' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(45)'/><line x1='-80' y1='-80' x2='80' y2='80' stroke='#000' stroke-width='2.2'/><line x1='80' y1='-80' x2='-80' y2='80' stroke='#000' stroke-width='2.2' transform='rotate(15)'/></g>
+<g transform='translate(133.2, 666.6)'><circle cx='0' cy='0' r='70' fill='none' stroke='#000' stroke-width='2.2' transform='scale(1.3)'/></g>
+<g transform='translate(400, 666.6)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(180)'/></g>
+<g transform='translate(666.6, 666.6)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?</text></g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<circle cx='200' cy='200' r='100' fill='none' stroke='#000' stroke-width='2.2' transform='scale(1.3)'/>
+<polygon points='200,80 261,200 200,320 139,200' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(180,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<circle cx='200' cy='200' r='100' fill='none' stroke='#000' stroke-width='2.2' transform='scale(1.3)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<polygon points='200,80 261,200 200,320 139,200' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(180,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<circle cx='200' cy='200' r='100' fill='none' stroke='#000' stroke-width='2.2' transform='scale(1.3)'/>
+<line x1='120' y1='120' x2='280' y2='280' stroke='#000' stroke-width='2.2'/><line x1='280' y1='120' x2='120' y2='280' stroke='#000' stroke-width='2.2' transform='rotate(15,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<ellipse cx='200' cy='200' rx='120' ry='80' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(45,200,200)'/>
+<polygon points='200,80 261,200 200,320 139,200' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(180,200,200)'/>
+</svg>",c,"Pola: baris1 segitiga(skewX)+persegi(skewY), baris2 elips(rot45)+silang(rot15), baris3 lingkaran(skala1.3)+segitiga(rot180). Jawaban C (lingkaran skala1.3 + segitiga rot180).",0,0,0,0,sulit,overlay-complex
+TIU-548,548,Figural - Gabungan Objek (Overlay) - Sulit,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<g transform='translate(133.2, 133.2)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(90)'/></g>
+<g transform='translate(400, 133.2)'><ellipse cx='0' cy='0' rx='80' ry='50' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(180)'/></g>
+<g transform='translate(666.6, 133.2)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(90)'/><ellipse cx='0' cy='0' rx='80' ry='50' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(180)'/></g>
+<g transform='translate(133.2, 400)'><rect x='-60' y='-60' width='120' height='120' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(45)'/></g>
+<g transform='translate(400, 400)'><line x1='-80' y1='-80' x2='80' y2='80' stroke='#000' stroke-width='2.2'/><line x1='80' y1='-80' x2='-80' y2='80' stroke='#000' stroke-width='2.2' transform='rotate(60)'/></g>
+<g transform='translate(666.6, 400)'><rect x='-60' y='-60' width='120' height='120' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(45)'/><line x1='-80' y1='-80' x2='80' y2='80' stroke='#000' stroke-width='2.2'/><line x1='80' y1='-80' x2='-80' y2='80' stroke='#000' stroke-width='2.2' transform='rotate(60)'/></g>
+<g transform='translate(133.2, 666.6)'><circle cx='0' cy='0' r='70' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(30)'/></g>
+<g transform='translate(400, 666.6)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(-30)'/></g>
+<g transform='translate(666.6, 666.6)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?</text></g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<circle cx='200' cy='200' r='100' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(30,200,200)'/>
+<polygon points='200,80 261,200 200,320 139,200' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(-30,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<circle cx='200' cy='200' r='100' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(30,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<polygon points='200,80 261,200 200,320 139,200' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(-30,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<circle cx='200' cy='200' r='100' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(30,200,200)'/>
+<ellipse cx='200' cy='200' rx='120' ry='80' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(180,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<ellipse cx='200' cy='200' rx='120' ry='80' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(180,200,200)'/>
+<polygon points='200,80 261,200 200,320 139,200' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(-30,200,200)'/>
+</svg>",a,"Pola: baris1 segitiga(rot90)+elips(rot180), baris2 persegi(rot45)+silang(rot60), baris3 lingkaran(rot30)+segitiga(rot-30). Jawaban A (lingkaran rot30 + segitiga rot-30).",0,0,0,0,sulit,overlay-complex
+TIU-549,549,Figural - Gabungan Objek (Overlay) - Sulit,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<g transform='translate(133.2, 133.2)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='scale(-1,1)'/></g>
+<g transform='translate(400, 133.2)'><circle cx='0' cy='0' r='70' fill='none' stroke='#000' stroke-width='2.2' transform='scale(1,-1)'/></g>
+<g transform='translate(666.6, 133.2)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='scale(-1,1)'/><circle cx='0' cy='0' r='70' fill='none' stroke='#000' stroke-width='2.2' transform='scale(1,-1)'/></g>
+<g transform='translate(133.2, 400)'><rect x='-60' y='-60' width='120' height='120' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(180)'/></g>
+<g transform='translate(400, 400)'><line x1='-80' y1='-80' x2='80' y2='80' stroke='#000' stroke-width='2.2'/><line x1='80' y1='-80' x2='-80' y2='80' stroke='#000' stroke-width='2.2' transform='scale(-1,1)'/></g>
+<g transform='translate(666.6, 400)'><rect x='-60' y='-60' width='120' height='120' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(180)'/><line x1='-80' y1='-80' x2='80' y2='80' stroke='#000' stroke-width='2.2'/><line x1='80' y1='-80' x2='-80' y2='80' stroke='#000' stroke-width='2.2' transform='scale(-1,1)'/></g>
+<g transform='translate(133.2, 666.6)'><ellipse cx='0' cy='0' rx='80' ry='50' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(90)'/></g>
+<g transform='translate(400, 666.6)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(270)'/></g>
+<g transform='translate(666.6, 666.6)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?</text></g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<ellipse cx='200' cy='200' rx='120' ry='80' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(90,200,200)'/>
+<polygon points='200,80 261,200 200,320 139,200' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(270,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<ellipse cx='200' cy='200' rx='120' ry='80' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(90,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<polygon points='200,80 261,200 200,320 139,200' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(270,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<ellipse cx='200' cy='200' rx='120' ry='80' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(90,200,200)'/>
+<rect x='120' y='120' width='160' height='160' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(180,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<circle cx='200' cy='200' r='100' fill='none' stroke='#000' stroke-width='2.2' transform='scale(1,-1)'/>
+<ellipse cx='200' cy='200' rx='120' ry='80' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(90,200,200)'/>
+</svg>",d,"Pola: baris1 segitiga(flip horizontal)+lingkaran(flip vertikal), baris2 persegi(rot180)+silang(flip horizontal), baris3 elips(rot90)+segitiga(rot270). Jawaban D (elips rot90 + persegi rot180).",0,0,0,0,sulit,overlay-complex
+TIU-550,550,Figural - Gabungan Objek (Overlay) - Sulit,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<g transform='translate(133.2, 133.2)'><rect x='-60' y='-30' width='120' height='60' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(30)'/></g>
+<g transform='translate(400, 133.2)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='scale(0.8)'/></g>
+<g transform='translate(666.6, 133.2)'><rect x='-60' y='-30' width='120' height='60' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(30)'/><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='scale(0.8)'/></g>
+<g transform='translate(133.2, 400)'><ellipse cx='0' cy='0' rx='80' ry='50' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(60)'/></g>
+<g transform='translate(400, 400)'><line x1='-80' y1='-80' x2='80' y2='80' stroke='#000' stroke-width='2.2'/><line x1='80' y1='-80' x2='-80' y2='80' stroke='#000' stroke-width='2.2' transform='rotate(45)'/></g>
+<g transform='translate(666.6, 400)'><ellipse cx='0' cy='0' rx='80' ry='50' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(60)'/><line x1='-80' y1='-80' x2='80' y2='80' stroke='#000' stroke-width='2.2'/><line x1='80' y1='-80' x2='-80' y2='80' stroke='#000' stroke-width='2.2' transform='rotate(45)'/></g>
+<g transform='translate(133.2, 666.6)'><circle cx='0' cy='0' r='70' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(15)'/></g>
+<g transform='translate(400, 666.6)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(-15)'/></g>
+<g transform='translate(666.6, 666.6)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?</text></g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<circle cx='200' cy='200' r='100' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(15,200,200)'/>
+<polygon points='200,80 261,200 200,320 139,200' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(-15,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<circle cx='200' cy='200' r='100' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(15,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<polygon points='200,80 261,200 200,320 139,200' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(-15,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<circle cx='200' cy='200' r='100' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(15,200,200)'/>
+<ellipse cx='200' cy='200' rx='120' ry='80' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(60,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<ellipse cx='200' cy='200' rx='120' ry='80' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(60,200,200)'/>
+<polygon points='200,80 261,200 200,320 139,200' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(-15,200,200)'/>
+</svg>",b,"Pola: baris1 persegi panjang(rot30)+segitiga(skala0.8), baris2 elips(rot60)+silang(rot45), baris3 lingkaran(rot15)+segitiga(rot-15). Jawaban B (lingkaran rot15 + segitiga rot-15).",0,0,0,0,sulit,overlay-complex
+TIU-551,551,Figural - Gabungan Objek (Overlay) - Sulit,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<g transform='translate(133.2, 133.2)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(15)'/></g>
+<g transform='translate(400, 133.2)'><rect x='-60' y='-60' width='120' height='120' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(45)'/></g>
+<g transform='translate(666.6, 133.2)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(15)'/><rect x='-60' y='-60' width='120' height='120' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(45)'/></g>
+<g transform='translate(133.2, 400)'><ellipse cx='0' cy='0' rx='80' ry='50' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(75)'/></g>
+<g transform='translate(400, 400)'><line x1='-80' y1='-80' x2='80' y2='80' stroke='#000' stroke-width='2.2'/><line x1='80' y1='-80' x2='-80' y2='80' stroke='#000' stroke-width='2.2' transform='rotate(20)'/></g>
+<g transform='translate(666.6, 400)'><ellipse cx='0' cy='0' rx='80' ry='50' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(75)'/><line x1='-80' y1='-80' x2='80' y2='80' stroke='#000' stroke-width='2.2'/><line x1='80' y1='-80' x2='-80' y2='80' stroke='#000' stroke-width='2.2' transform='rotate(20)'/></g>
+<g transform='translate(133.2, 666.6)'><circle cx='0' cy='0' r='70' fill='none' stroke='#000' stroke-width='2.2' transform='scale(1.2)'/></g>
+<g transform='translate(400, 666.6)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(180)'/></g>
+<g transform='translate(666.6, 666.6)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?</text></g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<circle cx='200' cy='200' r='100' fill='none' stroke='#000' stroke-width='2.2' transform='scale(1.2)'/>
+<polygon points='200,80 261,200 200,320 139,200' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(180,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<circle cx='200' cy='200' r='100' fill='none' stroke='#000' stroke-width='2.2' transform='scale(1.2)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<polygon points='200,80 261,200 200,320 139,200' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(180,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<circle cx='200' cy='200' r='100' fill='none' stroke='#000' stroke-width='2.2' transform='scale(1.2)'/>
+<line x1='120' y1='120' x2='280' y2='280' stroke='#000' stroke-width='2.2'/><line x1='280' y1='120' x2='120' y2='280' stroke='#000' stroke-width='2.2' transform='rotate(20,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<ellipse cx='200' cy='200' rx='120' ry='80' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(75,200,200)'/>
+<polygon points='200,80 261,200 200,320 139,200' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(180,200,200)'/>
+</svg>",c,"Pola: baris1 segitiga(rot15)+persegi(rot45), baris2 elips(rot75)+silang(rot20), baris3 lingkaran(skala1.2)+segitiga(rot180). Jawaban C (lingkaran skala1.2 + segitiga rot180).",0,0,0,0,sulit,overlay-complex
+TIU-552,552,Figural - Gabungan Objek (Overlay) - Sulit,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<g transform='translate(133.2, 133.2)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(30)'/></g>
+<g transform='translate(400, 133.2)'><circle cx='0' cy='0' r='70' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(60)'/></g>
+<g transform='translate(666.6, 133.2)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(30)'/><circle cx='0' cy='0' r='70' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(60)'/></g>
+<g transform='translate(133.2, 400)'><rect x='-60' y='-60' width='120' height='120' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(120)'/></g>
+<g transform='translate(400, 400)'><line x1='-80' y1='-80' x2='80' y2='80' stroke='#000' stroke-width='2.2'/><line x1='80' y1='-80' x2='-80' y2='80' stroke='#000' stroke-width='2.2' transform='rotate(30)'/></g>
+<g transform='translate(666.6, 400)'><rect x='-60' y='-60' width='120' height='120' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(120)'/><line x1='-80' y1='-80' x2='80' y2='80' stroke='#000' stroke-width='2.2'/><line x1='80' y1='-80' x2='-80' y2='80' stroke='#000' stroke-width='2.2' transform='rotate(30)'/></g>
+<g transform='translate(133.2, 666.6)'><ellipse cx='0' cy='0' rx='80' ry='50' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(45)'/></g>
+<g transform='translate(400, 666.6)'><polygon points='0,-70 61,70 -61,70' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(-45)'/></g>
+<g transform='translate(666.6, 666.6)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?</text></g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<ellipse cx='200' cy='200' rx='120' ry='80' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(45,200,200)'/>
+<polygon points='200,80 261,200 200,320 139,200' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(-45,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<ellipse cx='200' cy='200' rx='120' ry='80' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(45,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<polygon points='200,80 261,200 200,320 139,200' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(-45,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<ellipse cx='200' cy='200' rx='120' ry='80' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(45,200,200)'/>
+<circle cx='200' cy='200' r='100' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(60,200,200)'/>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<circle cx='200' cy='200' r='100' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(60,200,200)'/>
+<polygon points='200,80 261,200 200,320 139,200' fill='none' stroke='#000' stroke-width='2.2' transform='rotate(-45,200,200)'/>
+</svg>",a,"Pola: baris1 segitiga(rot30)+lingkaran(rot60), baris2 persegi(rot120)+silang(rot30), baris3 elips(rot45)+segitiga(rot-45). Jawaban A (elips rot45 + segitiga rot-45).",0,0,0,0,sulit,overlay-complex

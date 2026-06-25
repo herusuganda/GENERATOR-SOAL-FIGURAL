@@ -1,0 +1,44 @@
+kode,fraktal,topik,pertanyaan,pilihan_a,pilihan_b,pilihan_c,pilihan_d,pilihan_e,kunci_jawaban,pembahasan,pattern_atas,pattern_kanan,pattern_bawah,pattern_kiri,difficulty,shape_type
+TIU-X01,901,Figural - Analogi (A:B = C:?),"Perhatikan analogi figural berikut. A:B = C:? Tentukan pilihan yang tepat.
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1365 400' width='100%' height='100%'>
+<g transform='translate(0,0)'><rect x='7' y='7' width='371' height='371' fill='none' stroke='#888' stroke-width='2'/><g transform='translate(192.5, 177.5)'><polygon points='3.398394867633905e-15,-55.5 52.78363665438102,-17.150443187809582 32.62208150223226,44.900443187809586 -32.622081502232255,44.900443187809586 -52.78363665438103,-17.150443187809575' fill='none' stroke='#000000' stroke-width='2.2'/></g><text x='192.5' y='381' font-size='14' text-anchor='middle' fill='#888'>A</text></g>
+<g transform='translate(470,0)'><rect x='7' y='7' width='371' height='371' fill='none' stroke='#888' stroke-width='2'/><g transform='translate(192.5, 177.5)'><polygon points='3.398394867633905e-15,-55.5 52.78363665438102,-17.150443187809582 32.62208150223226,44.900443187809586 -32.622081502232255,44.900443187809586 -52.78363665438103,-17.150443187809575' fill='none' stroke='#000000' stroke-width='2.2'/>
+<ellipse cx='0' cy='0' rx='55.5' ry='38.849999999999994' fill='none' stroke='#000000' stroke-width='2.2'/></g><text x='192.5' y='381' font-size='14' text-anchor='middle' fill='#888'>B</text></g>
+<g transform='translate(940,0)'><rect x='7' y='7' width='371' height='371' fill='none' stroke='#888' stroke-width='2'/><g transform='translate(192.5, 177.5)'><polygon points='0,-49.95 55.5,49.95 -55.5,49.95' fill='none' stroke='#000000' stroke-width='2.2'/></g><text x='192.5' y='381' font-size='14' text-anchor='middle' fill='#888'>C</text></g>
+<text x='427.5' y='200' font-size='36' text-anchor='middle' fill='#000' font-weight='bold' font-family='serif'>:</text>
+<text x='897.5' y='200' font-size='36' text-anchor='middle' fill='#000' font-weight='bold' font-family='serif'>=</text>
+<text x='1345.0' y='200' font-size='36' text-anchor='middle' fill='#000' font-weight='bold' font-family='serif'>?</text>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='7' y='7' width='386' height='386' fill='none' stroke='#888' stroke-width='2'/>
+<g transform='translate(200.0, 185.0)'>
+<polygon points='0,-63.0 70.0,63.0 -70.0,63.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-70.0' y1='0' x2='70.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<text x='200.0' y='392' font-size='14' text-anchor='middle' fill='#888'>D?</text>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='7' y='7' width='386' height='386' fill='none' stroke='#888' stroke-width='2'/>
+<g transform='translate(200.0, 185.0)'>
+<ellipse cx='0' cy='0' rx='70.0' ry='49.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<text x='200.0' y='392' font-size='14' text-anchor='middle' fill='#888'>D?</text>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='7' y='7' width='386' height='386' fill='none' stroke='#888' stroke-width='2'/>
+<g transform='translate(200.0, 185.0)'>
+<polygon points='0,-63.0 70.0,63.0 -70.0,63.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-63.0 70.0,63.0 -70.0,63.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<text x='200.0' y='392' font-size='14' text-anchor='middle' fill='#888'>D?</text>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='7' y='7' width='386' height='386' fill='none' stroke='#888' stroke-width='2'/>
+<g transform='translate(200.0, 185.0)'>
+<polygon points='0,-63.0 70.0,63.0 -70.0,63.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<text x='200.0' y='392' font-size='14' text-anchor='middle' fill='#888'>D?</text>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='7' y='7' width='386' height='386' fill='none' stroke='#888' stroke-width='2'/>
+<g transform='translate(200.0, 185.0)'>
+<polygon points='0,-63.0 70.0,63.0 -70.0,63.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<ellipse cx='0' cy='0' rx='70.0' ry='49.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<text x='200.0' y='392' font-size='14' text-anchor='middle' fill='#888'>D?</text>
+</svg>",e,Pola: A ke B ditambah shape ellipse. Maka C = triangle ditambah ellipse = triangle+ellipse. Jawaban: E.,0,0,0,0,sedang,analogi

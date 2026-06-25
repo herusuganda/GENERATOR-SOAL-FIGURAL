@@ -1,0 +1,76 @@
+[
+  {
+    "kode": "TIU-201",
+    "fraktal": "201",
+    "topik": "Figural - Analogi Komposisi",
+    "narasi_soal": "Perhatikan analogi figural berikut. A:B = C:? Tentukan pilihan yang tepat untuk menggantikan tanda tanya.",
+    "frame_a": [
+      {"shape": "circle", "x": 0.5, "y": 0.5, "size": 0.6, "filled": true, "z": 0},
+      {"shape": "square", "x": 0.5, "y": 0.5, "size": 0.3, "filled": false, "z": 1}
+    ],
+    "frame_c": [
+      {"shape": "square", "x": 0.5, "y": 0.5, "size": 0.5, "filled": true, "z": 0},
+      {"shape": "triangle", "x": 0.5, "y": 0.5, "size": 0.25, "filled": false, "z": 1}
+    ],
+    "transform_name": "rotate_90",
+    "distractor_specs": [
+      {"type": "wrong_rotation", "degrees": 45},
+      {"type": "wrong_rotation", "degrees": 180},
+      {"type": "mirror_instead"},
+      {"type": "toggle_fill", "index": 0}
+    ],
+    "pembahasan": "Aturan: komposisi berotasi 90 derajat searah jarum jam. A (lingkaran hitam + kotak outline) berubah menjadi B dengan rotasi 90. C (kotak hitam + segitiga outline) diterapkan aturan sama = D dengan rotasi 90. Opsi yang tepat adalah yang menunjukkan komposisi C setelah rotasi 90 derajat. Opsi lain salah karena: rotasi 45 derajat, rotasi 180 derajat, mirror horizontal, dan perubahan fill yang tidak sesuai aturan.",
+    "difficulty": "sedang",
+    "seed": 42
+  },
+  {
+    "kode": "TIU-202",
+    "fraktal": "202",
+    "topik": "Figural - Analogi Komposisi",
+    "narasi_soal": "Perhatikan analogi figural berikut. A:B = C:? Tentukan pilihan yang tepat.",
+    "frame_a": [
+      {"shape": "circle", "x": 0.3, "y": 0.3, "size": 0.35, "filled": true, "z": 0},
+      {"shape": "diamond", "x": 0.7, "y": 0.7, "size": 0.3, "filled": false, "z": 1}
+    ],
+    "frame_c": [
+      {"shape": "square", "x": 0.3, "y": 0.3, "size": 0.3, "filled": true, "z": 0},
+      {"shape": "circle", "x": 0.7, "y": 0.7, "size": 0.25, "filled": false, "z": 1}
+    ],
+    "transform_name": "mirror_horizontal",
+    "distractor_specs": [
+      {"type": "mirror_instead", "dummy": true},
+      {"type": "wrong_rotation", "degrees": 90},
+      {"type": "toggle_fill", "index": 0},
+      {"type": "remove_layer", "index": 1}
+    ],
+    "pembahasan": "Aturan: komposisi dicerminkan secara horizontal (kiri<->kanan). A memiliki lingkaran hitam di kiri atas dan diamond outline di kanan bawah. Setelah mirror horizontal, lingkaran pindah ke kanan atas dan diamond ke kiri bawah (B). C memiliki kotak hitam di kiri atas dan lingkaran outline di kanan bawah. D (jawaban) = kotak hitam di kanan atas, lingkaran outline di kiri bawah. Opsi mirror_instead hanya mirror horizontal biasa tapi untuk A ke B sama saja jadi dianggap salah untuk konteks ini. Opsi rotation, toggle fill, dan remove layer semuanya salah karena tidak mencerminkan aturan mirror horizontal.",
+    "difficulty": "sedang",
+    "seed": 99
+  },
+  {
+    "kode": "TIU-203",
+    "fraktal": "203",
+    "topik": "Figural - Analogi Komposisi",
+    "narasi_soal": "Perhatikan analogi figural berikut. A:B = C:? Tentukan pilihan yang tepat.",
+    "frame_a": [
+      {"shape": "circle", "x": 0.5, "y": 0.5, "size": 0.55, "filled": true, "z": 0},
+      {"shape": "triangle", "x": 0.3, "y": 0.3, "size": 0.2, "filled": true, "z": 1},
+      {"shape": "square", "x": 0.7, "y": 0.7, "size": 0.18, "filled": false, "z": 2}
+    ],
+    "frame_c": [
+      {"shape": "diamond", "x": 0.5, "y": 0.5, "size": 0.5, "filled": false, "z": 0},
+      {"shape": "circle", "x": 0.3, "y": 0.3, "size": 0.18, "filled": true, "z": 1},
+      {"shape": "triangle", "x": 0.7, "y": 0.7, "size": 0.18, "filled": true, "z": 2}
+    ],
+    "transform_name": "rotate_-90",
+    "distractor_specs": [
+      {"type": "wrong_rotation", "degrees": 90},
+      {"type": "wrong_rotation", "degrees": 180},
+      {"type": "mirror_instead"},
+      {"type": "toggle_fill", "index": 1}
+    ],
+    "pembahasan": "Aturan: komposisi berotasi 90 derajat berlawanan arah jarum jam. A (lingkaran hitam besar + segitiga hitam kecil kiri atas + kotak outline kanan bawah) berotasi -90 menjadi B. C (diamond outline besar + lingkaran hitam kecil kiri atas + segitiga hitam kecil kanan bawah) harus dirotasi -90 untuk mendapatkan D. Opsi yang benar adalah komposisi C setelah rotasi -90 derajat.",
+    "difficulty": "sulit",
+    "seed": 77
+  }
+]

@@ -1,0 +1,583 @@
+kode,fraktal,topik,pertanyaan,pilihan_a,pilihan_b,pilihan_c,pilihan_d,pilihan_e,kunci_jawaban,pembahasan,pattern_atas,pattern_kanan,pattern_bawah,pattern_kiri,difficulty,shape_type
+TIU-6001,601,Figural - Seri Pola Pinwheel 3x3,"Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi setiap seri gambar yang diberikan!
+<table border=""1"" cellpadding=""4"" cellspacing=""0"" style=""border-collapse:collapse;margin:auto;border-color:#333"">
+<tr>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 132.0 136.0 164.0 100.0 Q 132.0 64.0 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 84.82308546376021 145.71281292110203 132.0 155.42562584220406 Q 147.1769145362398 109.71281292110203 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 52.82308546376021 109.71281292110206 68.00000000000001 155.42562584220408 Q 115.17691453623979 145.71281292110203 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 68.0 64.0 36.0 100.00000000000001 Q 68.0 136.0 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 115.17691453623976 54.28718707889796 67.99999999999997 44.57437415779594 Q 52.8230854637602 90.28718707889799 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 147.1769145362398 90.28718707889797 132.0 44.57437415779593 Q 84.82308546376021 54.287187078897965 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 136.0 68.0 99.99999999999999 36.0 Q 64.0 68.0 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 145.71281292110206 115.17691453623976 155.42562584220406 67.99999999999997 Q 109.71281292110201 52.82308546376021 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 109.71281292110203 147.1769145362398 155.42562584220406 132.0 Q 145.71281292110203 84.82308546376021 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 64.00000000000001 132.0 100.00000000000001 164.0 Q 136.0 132.0 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 54.287187078897965 84.82308546376021 44.574374157795916 132.0 Q 90.28718707889794 147.1769145362398 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 90.28718707889792 52.82308546376022 44.574374157795894 68.00000000000006 Q 54.28718707889797 115.17691453623983 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%""><rect x=""10"" y=""10"" width=""180"" height=""180"" fill=""none"" stroke=""#888"" stroke-width=""3"" stroke-dasharray=""8,8"" rx=""5""/><text x=""100"" y=""115"" font-size=""64"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></td>
+</tr>
+<tr>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 84.82308546376021 145.71281292110203 132.0 155.42562584220406 Q 147.1769145362398 109.71281292110203 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 52.82308546376021 109.71281292110206 68.00000000000001 155.42562584220408 Q 115.17691453623979 145.71281292110203 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 68.0 64.0 36.0 100.00000000000001 Q 68.0 136.0 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 115.17691453623976 54.28718707889796 67.99999999999997 44.57437415779594 Q 52.8230854637602 90.28718707889799 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 147.1769145362398 90.28718707889797 132.0 44.57437415779593 Q 84.82308546376021 54.287187078897965 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 132.0 136.0 164.0 99.99999999999999 Q 132.0 63.999999999999986 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%""><rect x=""10"" y=""10"" width=""180"" height=""180"" fill=""none"" stroke=""#888"" stroke-width=""3"" stroke-dasharray=""8,8"" rx=""5""/><text x=""100"" y=""115"" font-size=""64"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 115.17691453623976 54.28718707889796 67.99999999999997 44.57437415779594 Q 52.8230854637602 90.28718707889799 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 147.1769145362398 90.28718707889797 132.0 44.57437415779593 Q 84.82308546376021 54.287187078897965 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 132.0 136.0 164.0 99.99999999999999 Q 132.0 63.999999999999986 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 84.82308546376018 145.71281292110203 131.99999999999997 155.42562584220408 Q 147.1769145362398 109.71281292110206 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 52.82308546376022 109.71281292110208 68.00000000000006 155.4256258422041 Q 115.17691453623983 145.71281292110203 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 67.99999999999999 64.00000000000001 36.0 100.00000000000003 Q 68.00000000000001 136.0 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+</tr>
+<tr>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 132.0 136.0 164.0 100.0 Q 132.0 64.0 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 84.82308546376021 145.71281292110203 132.0 155.42562584220406 Q 147.1769145362398 109.71281292110203 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 52.82308546376021 109.71281292110206 68.00000000000001 155.42562584220408 Q 115.17691453623979 145.71281292110203 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 68.0 64.0 36.0 100.00000000000001 Q 68.0 136.0 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 115.17691453623976 54.28718707889796 67.99999999999997 44.57437415779594 Q 52.8230854637602 90.28718707889799 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 147.1769145362398 90.28718707889797 132.0 44.57437415779593 Q 84.82308546376021 54.287187078897965 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 136.0 68.0 99.99999999999999 36.0 Q 64.0 68.0 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 145.71281292110206 115.17691453623976 155.42562584220406 67.99999999999997 Q 109.71281292110201 52.82308546376021 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 109.71281292110203 147.1769145362398 155.42562584220406 132.0 Q 145.71281292110203 84.82308546376021 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 64.00000000000001 132.0 100.00000000000001 164.0 Q 136.0 132.0 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 54.287187078897965 84.82308546376021 44.574374157795916 132.0 Q 90.28718707889794 147.1769145362398 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 90.28718707889792 52.82308546376022 44.574374157795894 68.00000000000006 Q 54.28718707889797 115.17691453623983 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 68.0 64.0 36.0 100.00000000000001 Q 68.0 136.0 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 115.17691453623976 54.28718707889796 67.99999999999997 44.57437415779594 Q 52.8230854637602 90.28718707889799 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 147.1769145362398 90.28718707889797 132.0 44.57437415779593 Q 84.82308546376021 54.287187078897965 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 132.0 136.0 164.0 99.99999999999999 Q 132.0 63.999999999999986 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 84.82308546376018 145.71281292110203 131.99999999999997 155.42562584220408 Q 147.1769145362398 109.71281292110206 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 52.82308546376022 109.71281292110208 68.00000000000006 155.4256258422041 Q 115.17691453623983 145.71281292110203 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+</tr>
+</table>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 115.17691453623976 54.28718707889796 67.99999999999997 44.57437415779594 Q 52.8230854637602 90.28718707889799 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 147.1769145362398 90.28718707889797 132.0 44.57437415779593 Q 84.82308546376021 54.287187078897965 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 132.0 136.0 164.0 99.99999999999999 Q 132.0 63.999999999999986 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 84.82308546376018 145.71281292110203 131.99999999999997 155.42562584220408 Q 147.1769145362398 109.71281292110206 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 52.82308546376022 109.71281292110208 68.00000000000006 155.4256258422041 Q 115.17691453623983 145.71281292110203 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 67.99999999999999 64.00000000000001 36.0 100.00000000000003 Q 68.00000000000001 136.0 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 121.59214081755945 143.05553918968712 161.81925288250036 116.56441888656133 Q 140.22711206494094 73.5088796968742 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 73.5088796968742 140.22711206494094 116.56441888656133 161.81925288250036 Q 143.05553918968712 121.59214081755945 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 51.916738879314764 97.17157287525382 54.74516600406096 145.25483399593904 Q 102.8284271247462 148.08326112068522 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 78.40785918244057 56.944460810312876 38.18074711749963 83.43558111343867 Q 59.77288793505907 126.4911203031258 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 126.4911203031258 59.772887935059074 83.43558111343867 38.18074711749963 Q 56.944460810312876 78.40785918244056 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 148.08326112068522 102.82842712474617 145.25483399593904 54.74516600406095 Q 97.1715728752538 51.916738879314764 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 145.71281292110206 115.17691453623976 155.42562584220406 67.99999999999997 Q 109.71281292110201 52.82308546376021 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 109.71281292110203 147.1769145362398 155.42562584220406 132.0 Q 145.71281292110203 84.82308546376021 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 64.00000000000001 132.0 100.00000000000001 164.0 Q 136.0 132.0 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 54.287187078897965 84.82308546376021 44.574374157795916 132.0 Q 90.28718707889794 147.1769145362398 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 90.28718707889792 52.82308546376022 44.574374157795894 68.00000000000006 Q 54.28718707889797 115.17691453623983 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 136.0 67.99999999999999 99.99999999999997 36.0 Q 63.999999999999986 68.00000000000001 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 84.82308546376021 145.71281292110203 132.0 155.42562584220406 Q 147.1769145362398 109.71281292110203 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 52.82308546376021 109.71281292110206 68.00000000000001 155.42562584220408 Q 115.17691453623979 145.71281292110203 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 68.0 64.0 36.0 100.00000000000001 Q 68.0 136.0 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 115.17691453623976 54.28718707889796 67.99999999999997 44.57437415779594 Q 52.8230854637602 90.28718707889799 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 147.1769145362398 90.28718707889797 132.0 44.57437415779593 Q 84.82308546376021 54.287187078897965 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 132.0 136.0 164.0 99.99999999999999 Q 132.0 63.999999999999986 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 145.71281292110206 115.17691453623976 155.42562584220406 67.99999999999997 Q 109.71281292110201 52.82308546376021 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 109.71281292110203 147.1769145362398 155.42562584220406 132.0 Q 145.71281292110203 84.82308546376021 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 64.00000000000001 132.0 100.00000000000001 164.0 Q 136.0 132.0 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 54.287187078897965 84.82308546376021 44.574374157795916 132.0 Q 90.28718707889794 147.1769145362398 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 90.28718707889792 52.82308546376022 44.574374157795894 68.00000000000006 Q 54.28718707889797 115.17691453623983 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 136.0 67.99999999999999 99.99999999999997 36.0 Q 63.999999999999986 68.00000000000001 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg>",e,"Soal ini menguji kemampuan mengenali pola seri figural. Pada grid 3×3, setiap baris mengikuti pola transformasi: Rotasi 90° berlawanan arah jarum jam setiap langkah. Dengan menerapkan pola tersebut, sel yang bertanda (?) seharusnya berisi gambar dengan konfigurasi: rotasi=330°, pola fill kelopak=[1, 0, 1, 1, 0, 0]. Jawaban yang benar adalah opsi E.",0,0,0,0,sedang,pinwheel
+TIU-6002,602,Figural - Seri Pola Pinwheel 3x3,"Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi setiap seri gambar yang diberikan!
+<table border=""1"" cellpadding=""4"" cellspacing=""0"" style=""border-collapse:collapse;margin:auto;border-color:#333"">
+<tr>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 89.81766235091371,123.758787847868 145.25483399593904,145.25483399593904 123.758787847868,89.81766235091371"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 76.241212152132,89.81766235091372 54.74516600406096,145.25483399593904 110.18233764908629,123.75878784786799"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 110.18233764908628,76.241212152132 54.74516600406095,54.74516600406096 76.24121215213201,110.18233764908629"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 123.758787847868,110.18233764908628 145.25483399593904,54.74516600406095 89.81766235091371,76.24121215213201"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 109.6,124.0 164.0,100.0 109.6,76.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 76.0,109.6 100.0,164.0 124.0,109.6"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 90.4,76.0 36.0,100.00000000000001 90.4,124.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 124.0,90.4 99.99999999999999,36.0 76.0,90.4"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%""><rect x=""10"" y=""10"" width=""180"" height=""180"" fill=""none"" stroke=""#888"" stroke-width=""3"" stroke-dasharray=""8,8"" rx=""5""/><text x=""100"" y=""115"" font-size=""64"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></td>
+</tr>
+<tr>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 109.6,124.0 164.0,100.0 109.6,76.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 76.0,109.6 100.0,164.0 124.0,109.6"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 90.4,76.0 36.0,100.00000000000001 90.4,124.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 124.0,90.4 99.99999999999999,36.0 76.0,90.4"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 123.758787847868,110.18233764908628 145.25483399593904,54.74516600406095 89.81766235091371,76.24121215213201"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 89.81766235091372,123.758787847868 145.25483399593907,145.25483399593904 123.75878784786799,89.81766235091371"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 76.24121215213201,89.81766235091371 54.745166004060934,145.254833995939 110.18233764908628,123.758787847868"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 110.18233764908629,76.24121215213201 54.745166004060984,54.745166004060934 76.241212152132,110.18233764908628"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 124.0,90.4 99.99999999999999,36.0 76.0,90.4"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 109.6,124.0 164.0,99.99999999999999 109.6,76.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 76.0,109.60000000000001 100.00000000000001,164.0 124.0,109.59999999999998"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 90.39999999999999,76.0 36.0,100.00000000000003 90.40000000000002,124.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+</tr>
+<tr>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 90.4,76.0 36.0,100.00000000000001 90.4,124.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 124.0,90.4 99.99999999999999,36.0 76.0,90.4"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 109.6,124.0 164.0,99.99999999999999 109.6,76.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 76.0,109.60000000000001 100.00000000000001,164.0 124.0,109.59999999999998"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 76.241212152132,89.81766235091372 54.74516600406096,145.25483399593904 110.18233764908629,123.75878784786799"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 110.18233764908628,76.241212152132 54.74516600406095,54.74516600406096 76.24121215213201,110.18233764908629"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 123.758787847868,110.18233764908628 145.25483399593904,54.74516600406095 89.81766235091371,76.24121215213201"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 89.81766235091372,123.758787847868 145.25483399593907,145.25483399593904 123.75878784786799,89.81766235091371"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%""><rect x=""10"" y=""10"" width=""180"" height=""180"" fill=""none"" stroke=""#888"" stroke-width=""3"" stroke-dasharray=""8,8"" rx=""5""/><text x=""100"" y=""115"" font-size=""64"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></td>
+</tr>
+</table>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 76.241212152132,89.81766235091372 54.74516600406096,145.25483399593904 110.18233764908629,123.75878784786799"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 110.18233764908628,76.241212152132 54.74516600406095,54.74516600406096 76.24121215213201,110.18233764908629"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 123.758787847868,110.18233764908628 145.25483399593904,54.74516600406095 89.81766235091371,76.24121215213201"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 89.81766235091372,123.758787847868 145.25483399593907,145.25483399593904 123.75878784786799,89.81766235091371"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 76.0,109.6 100.0,164.0 124.0,109.6"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 90.4,76.0 36.0,100.00000000000001 90.4,124.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 124.0,90.4 99.99999999999999,36.0 76.0,90.4"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 109.6,124.0 164.0,99.99999999999999 109.6,76.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 76.0,109.6 100.0,164.0 124.0,109.6"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 90.4,76.0 36.0,100.00000000000001 90.4,124.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 124.0,90.4 99.99999999999999,36.0 76.0,90.4"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 109.6,124.0 164.0,99.99999999999999 109.6,76.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 124.0,90.4 99.99999999999999,36.0 76.0,90.4"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 109.6,124.0 164.0,99.99999999999999 109.6,76.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 76.0,109.60000000000001 100.00000000000001,164.0 124.0,109.59999999999998"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 90.39999999999999,76.0 36.0,100.00000000000003 90.40000000000002,124.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 76.0,109.6 100.0,164.0 124.0,109.6"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 90.4,76.0 36.0,100.00000000000001 90.4,124.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 124.0,90.4 99.99999999999999,36.0 76.0,90.4"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<polygon points=""100.0,100.0 109.6,124.0 164.0,99.99999999999999 109.6,76.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg>",e,"Soal ini menguji kemampuan mengenali pola seri figural. Pada grid 3×3, setiap baris mengikuti pola transformasi: Rotasi 45° berlawanan arah jarum jam setiap langkah. Dengan menerapkan pola tersebut, sel yang bertanda (?) seharusnya berisi gambar dengan konfigurasi: rotasi=90°, pola fill kelopak=[0, 1, 1, 0]. Jawaban yang benar adalah opsi E.",0,0,0,0,sulit,pinwheel
+TIU-6003,603,Figural - Seri Pola Pinwheel 3x3,"Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi setiap seri gambar yang diberikan!
+<table border=""1"" cellpadding=""4"" cellspacing=""0"" style=""border-collapse:collapse;margin:auto;border-color:#333"">
+<tr>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 109.71281292110204 147.1769145362398 155.42562584220408 132.0 Q 145.71281292110203 84.82308546376021 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 64.0 132.0 100.0 164.0 Q 136.0 132.0 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 54.28718707889796 84.82308546376021 44.57437415779592 132.0 Q 90.28718707889796 147.1769145362398 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 90.28718707889797 52.82308546376021 44.57437415779593 68.0 Q 54.287187078897965 115.17691453623979 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 136.0 68.0 99.99999999999999 36.0 Q 64.0 68.0 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 145.71281292110206 115.17691453623976 155.42562584220406 67.99999999999997 Q 109.71281292110201 52.82308546376021 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 73.5088796968742 140.22711206494094 116.56441888656133 161.81925288250036 Q 143.05553918968712 121.59214081755945 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 51.916738879314764 97.17157287525382 54.74516600406096 145.25483399593904 Q 102.8284271247462 148.08326112068522 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 78.40785918244057 56.944460810312876 38.18074711749963 83.43558111343867 Q 59.77288793505907 126.4911203031258 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 126.4911203031258 59.772887935059074 83.43558111343867 38.18074711749963 Q 56.944460810312876 78.40785918244056 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 148.08326112068522 102.82842712474617 145.25483399593904 54.74516600406095 Q 97.1715728752538 51.916738879314764 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 121.59214081755947 143.05553918968712 161.8192528825004 116.5644188865613 Q 140.2271120649409 73.50887969687419 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%""><rect x=""10"" y=""10"" width=""180"" height=""180"" fill=""none"" stroke=""#888"" stroke-width=""3"" stroke-dasharray=""8,8"" rx=""5""/><text x=""100"" y=""115"" font-size=""64"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></td>
+</tr>
+<tr>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 84.82308546376021 145.71281292110203 132.0 155.42562584220406 Q 147.1769145362398 109.71281292110203 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 52.82308546376021 109.71281292110206 68.00000000000001 155.42562584220408 Q 115.17691453623979 145.71281292110203 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 68.0 64.0 36.0 100.00000000000001 Q 68.0 136.0 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 115.17691453623976 54.28718707889796 67.99999999999997 44.57437415779594 Q 52.8230854637602 90.28718707889799 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 147.1769145362398 90.28718707889797 132.0 44.57437415779593 Q 84.82308546376021 54.287187078897965 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 132.0 136.0 164.0 99.99999999999999 Q 132.0 63.999999999999986 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 56.944460810312876 121.59214081755945 83.43558111343867 161.81925288250036 Q 126.4911203031258 140.22711206494094 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 59.77288793505906 73.50887969687423 38.180747117499635 116.56441888656134 Q 78.40785918244057 143.05553918968712 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 102.82842712474618 51.916738879314764 54.74516600406095 54.74516600406096 Q 51.91673887931476 102.8284271247462 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 143.05553918968712 78.40785918244053 116.5644188865613 38.18074711749962 Q 73.50887969687419 59.772887935059074 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 140.22711206494094 126.4911203031258 161.81925288250036 83.43558111343867 Q 121.59214081755945 56.944460810312876 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 97.17157287525383 148.08326112068522 145.25483399593907 145.25483399593904 Q 148.08326112068522 97.1715728752538 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 54.28718707889796 84.82308546376021 44.57437415779592 132.0 Q 90.28718707889796 147.1769145362398 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 90.28718707889797 52.82308546376021 44.57437415779593 68.0 Q 54.287187078897965 115.17691453623979 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 136.0 68.0 99.99999999999999 36.0 Q 64.0 68.0 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 145.71281292110206 115.17691453623976 155.42562584220406 67.99999999999997 Q 109.71281292110201 52.82308546376021 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 109.71281292110203 147.1769145362398 155.42562584220406 132.0 Q 145.71281292110203 84.82308546376021 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 64.00000000000001 132.0 100.00000000000001 164.0 Q 136.0 132.0 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+</tr>
+<tr>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 52.82308546376021 109.71281292110206 68.00000000000001 155.42562584220408 Q 115.17691453623979 145.71281292110203 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 68.0 64.0 36.0 100.00000000000001 Q 68.0 136.0 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 115.17691453623976 54.28718707889796 67.99999999999997 44.57437415779594 Q 52.8230854637602 90.28718707889799 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 147.1769145362398 90.28718707889797 132.0 44.57437415779593 Q 84.82308546376021 54.287187078897965 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 132.0 136.0 164.0 99.99999999999999 Q 132.0 63.999999999999986 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 84.82308546376018 145.71281292110203 131.99999999999997 155.42562584220408 Q 147.1769145362398 109.71281292110206 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%""><rect x=""10"" y=""10"" width=""180"" height=""180"" fill=""none"" stroke=""#888"" stroke-width=""3"" stroke-dasharray=""8,8"" rx=""5""/><text x=""100"" y=""115"" font-size=""64"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 90.28718707889797 52.82308546376021 44.57437415779593 68.0 Q 54.287187078897965 115.17691453623979 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 136.0 68.0 99.99999999999999 36.0 Q 64.0 68.0 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 145.71281292110206 115.17691453623976 155.42562584220406 67.99999999999997 Q 109.71281292110201 52.82308546376021 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 109.71281292110203 147.1769145362398 155.42562584220406 132.0 Q 145.71281292110203 84.82308546376021 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 64.00000000000001 132.0 100.00000000000001 164.0 Q 136.0 132.0 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 54.287187078897965 84.82308546376021 44.574374157795916 132.0 Q 90.28718707889794 147.1769145362398 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+</tr>
+</table>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 52.82308546376021 109.71281292110206 68.00000000000001 155.42562584220408 Q 115.17691453623979 145.71281292110203 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 68.0 64.0 36.0 100.00000000000001 Q 68.0 136.0 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 115.17691453623976 54.28718707889796 67.99999999999997 44.57437415779594 Q 52.8230854637602 90.28718707889799 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 147.1769145362398 90.28718707889797 132.0 44.57437415779593 Q 84.82308546376021 54.287187078897965 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 132.0 136.0 164.0 99.99999999999999 Q 132.0 63.999999999999986 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 84.82308546376018 145.71281292110203 131.99999999999997 155.42562584220408 Q 147.1769145362398 109.71281292110206 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 59.77288793505906 73.50887969687423 38.180747117499635 116.56441888656134 Q 78.40785918244057 143.05553918968712 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 102.82842712474618 51.916738879314764 54.74516600406095 54.74516600406096 Q 51.91673887931476 102.8284271247462 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 143.05553918968712 78.40785918244053 116.5644188865613 38.18074711749962 Q 73.50887969687419 59.772887935059074 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 140.22711206494094 126.4911203031258 161.81925288250036 83.43558111343867 Q 121.59214081755945 56.944460810312876 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 97.17157287525383 148.08326112068522 145.25483399593907 145.25483399593904 Q 148.08326112068522 97.1715728752538 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 56.94446081031289 121.59214081755947 83.4355811134387 161.8192528825004 Q 126.49112030312581 140.2271120649409 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 52.82308546376021 109.71281292110206 68.00000000000001 155.42562584220408 Q 115.17691453623979 145.71281292110203 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 68.0 64.0 36.0 100.00000000000001 Q 68.0 136.0 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 115.17691453623976 54.28718707889796 67.99999999999997 44.57437415779594 Q 52.8230854637602 90.28718707889799 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 147.1769145362398 90.28718707889797 132.0 44.57437415779593 Q 84.82308546376021 54.287187078897965 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 132.0 136.0 164.0 99.99999999999999 Q 132.0 63.999999999999986 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 84.82308546376018 145.71281292110203 131.99999999999997 155.42562584220408 Q 147.1769145362398 109.71281292110206 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 73.5088796968742 140.22711206494094 116.56441888656133 161.81925288250036 Q 143.05553918968712 121.59214081755945 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 51.916738879314764 97.17157287525382 54.74516600406096 145.25483399593904 Q 102.8284271247462 148.08326112068522 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 78.40785918244057 56.944460810312876 38.18074711749963 83.43558111343867 Q 59.77288793505907 126.4911203031258 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 126.4911203031258 59.772887935059074 83.43558111343867 38.18074711749963 Q 56.944460810312876 78.40785918244056 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 148.08326112068522 102.82842712474617 145.25483399593904 54.74516600406095 Q 97.1715728752538 51.916738879314764 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 121.59214081755947 143.05553918968712 161.8192528825004 116.5644188865613 Q 140.2271120649409 73.50887969687419 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 52.82308546376021 109.71281292110206 68.00000000000001 155.42562584220408 Q 115.17691453623979 145.71281292110203 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 68.0 64.0 36.0 100.00000000000001 Q 68.0 136.0 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 115.17691453623976 54.28718707889796 67.99999999999997 44.57437415779594 Q 52.8230854637602 90.28718707889799 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 147.1769145362398 90.28718707889797 132.0 44.57437415779593 Q 84.82308546376021 54.287187078897965 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 132.0 136.0 164.0 99.99999999999999 Q 132.0 63.999999999999986 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 84.82308546376018 145.71281292110203 131.99999999999997 155.42562584220408 Q 147.1769145362398 109.71281292110206 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg>",c,"Soal ini menguji kemampuan mengenali pola seri figural. Pada grid 3×3, setiap baris mengikuti pola transformasi: Rotasi 45° CW + shift fill 1 posisi CW setiap langkah. Dengan menerapkan pola tersebut, sel yang bertanda (?) seharusnya berisi gambar dengan konfigurasi: rotasi=120°, pola fill kelopak=[0, 0, 1, 0, 0, 1]. Jawaban yang benar adalah opsi C.",0,0,0,0,mudah,pinwheel
+TIU-6004,604,Figural - Seri Pola Pinwheel 3x3,"Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi setiap seri gambar yang diberikan!
+<table border=""1"" cellpadding=""4"" cellspacing=""0"" style=""border-collapse:collapse;margin:auto;border-color:#333"">
+<tr>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 132.0 136.0 164.0 100.0 Q 132.0 64.0 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 64.0 132.0 100.0 164.0 Q 136.0 132.0 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 68.0 64.0 36.0 100.00000000000001 Q 68.0 136.0 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 136.0 68.0 99.99999999999999 36.0 Q 64.0 68.0 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 132.0 136.0 164.0 100.0 Q 132.0 64.0 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 64.0 132.0 100.0 164.0 Q 136.0 132.0 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 68.0 64.0 36.0 100.00000000000001 Q 68.0 136.0 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 136.0 68.0 99.99999999999999 36.0 Q 64.0 68.0 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 132.0 136.0 164.0 100.0 Q 132.0 64.0 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 64.0 132.0 100.0 164.0 Q 136.0 132.0 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 68.0 64.0 36.0 100.00000000000001 Q 68.0 136.0 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 136.0 68.0 99.99999999999999 36.0 Q 64.0 68.0 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+</tr>
+<tr>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 97.1715728752538 148.08326112068522 145.25483399593904 145.25483399593904 Q 148.08326112068522 97.1715728752538 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 51.916738879314764 97.17157287525382 54.74516600406096 145.25483399593904 Q 102.8284271247462 148.08326112068522 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 102.82842712474618 51.916738879314764 54.74516600406095 54.74516600406096 Q 51.91673887931476 102.8284271247462 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 148.08326112068522 102.82842712474617 145.25483399593904 54.74516600406095 Q 97.1715728752538 51.916738879314764 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 97.1715728752538 148.08326112068522 145.25483399593904 145.25483399593904 Q 148.08326112068522 97.1715728752538 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 51.916738879314764 97.17157287525382 54.74516600406096 145.25483399593904 Q 102.8284271247462 148.08326112068522 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 102.82842712474618 51.916738879314764 54.74516600406095 54.74516600406096 Q 51.91673887931476 102.8284271247462 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 148.08326112068522 102.82842712474617 145.25483399593904 54.74516600406095 Q 97.1715728752538 51.916738879314764 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 97.1715728752538 148.08326112068522 145.25483399593904 145.25483399593904 Q 148.08326112068522 97.1715728752538 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 51.916738879314764 97.17157287525382 54.74516600406096 145.25483399593904 Q 102.8284271247462 148.08326112068522 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 102.82842712474618 51.916738879314764 54.74516600406095 54.74516600406096 Q 51.91673887931476 102.8284271247462 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 148.08326112068522 102.82842712474617 145.25483399593904 54.74516600406095 Q 97.1715728752538 51.916738879314764 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+</tr>
+<tr>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 64.0 132.0 100.0 164.0 Q 136.0 132.0 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 68.0 64.0 36.0 100.00000000000001 Q 68.0 136.0 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 136.0 68.0 99.99999999999999 36.0 Q 64.0 68.0 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 132.0 136.0 164.0 99.99999999999999 Q 132.0 63.999999999999986 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%""><rect x=""10"" y=""10"" width=""180"" height=""180"" fill=""none"" stroke=""#888"" stroke-width=""3"" stroke-dasharray=""8,8"" rx=""5""/><text x=""100"" y=""115"" font-size=""64"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%""><rect x=""10"" y=""10"" width=""180"" height=""180"" fill=""none"" stroke=""#888"" stroke-width=""3"" stroke-dasharray=""8,8"" rx=""5""/><text x=""100"" y=""115"" font-size=""64"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></td>
+</tr>
+</table>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 132.0 136.0 164.0 100.0 Q 132.0 64.0 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 64.0 132.0 100.0 164.0 Q 136.0 132.0 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 68.0 64.0 36.0 100.00000000000001 Q 68.0 136.0 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 136.0 68.0 99.99999999999999 36.0 Q 64.0 68.0 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 51.916738879314764 97.17157287525382 54.74516600406096 145.25483399593904 Q 102.8284271247462 148.08326112068522 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 102.82842712474618 51.916738879314764 54.74516600406095 54.74516600406096 Q 51.91673887931476 102.8284271247462 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 148.08326112068522 102.82842712474617 145.25483399593904 54.74516600406095 Q 97.1715728752538 51.916738879314764 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 97.17157287525383 148.08326112068522 145.25483399593907 145.25483399593904 Q 148.08326112068522 97.1715728752538 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 68.0 64.0 36.0 100.00000000000001 Q 68.0 136.0 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 136.0 68.0 99.99999999999999 36.0 Q 64.0 68.0 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 132.0 136.0 164.0 99.99999999999999 Q 132.0 63.999999999999986 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 64.00000000000001 132.0 100.00000000000001 164.0 Q 136.0 132.0 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 64.0 132.0 100.0 164.0 Q 136.0 132.0 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 68.0 64.0 36.0 100.00000000000001 Q 68.0 136.0 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 136.0 68.0 99.99999999999999 36.0 Q 64.0 68.0 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 132.0 136.0 164.0 99.99999999999999 Q 132.0 63.999999999999986 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 51.916738879314764 97.17157287525382 54.74516600406096 145.25483399593904 Q 102.8284271247462 148.08326112068522 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 102.82842712474618 51.916738879314764 54.74516600406095 54.74516600406096 Q 51.91673887931476 102.8284271247462 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 148.08326112068522 102.82842712474617 145.25483399593904 54.74516600406095 Q 97.1715728752538 51.916738879314764 100.0 100.0 Z"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<path d=""M 100.0 100.0 Q 97.17157287525383 148.08326112068522 145.25483399593907 145.25483399593904 Q 148.08326112068522 97.1715728752538 100.0 100.0 Z"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg>",d,"Soal ini menguji kemampuan mengenali pola seri figural. Pada grid 3×3, setiap baris mengikuti pola transformasi: Pola fill di-invert (hitam↔putih) setiap langkah. Dengan menerapkan pola tersebut, sel yang bertanda (?) seharusnya berisi gambar dengan konfigurasi: rotasi=90°, pola fill kelopak=[0, 1, 1, 0]. Jawaban yang benar adalah opsi D.",0,0,0,0,sulit,pinwheel
+TIU-6005,605,Figural - Seri Pola Pinwheel 3x3,"Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi setiap seri gambar yang diberikan!
+<table border=""1"" cellpadding=""4"" cellspacing=""0"" style=""border-collapse:collapse;margin:auto;border-color:#333"">
+<tr>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""127.71281292110204"" cy=""116.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(29.999999999999996 127.71281292110204 116.0)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""100.0"" cy=""132.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(90.0 100.0 132.0)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""72.28718707889796"" cy=""116.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(150.0 72.28718707889796 116.0)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""72.28718707889797"" cy=""84.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(210.00000000000003 72.28718707889797 84.0)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""100.0"" cy=""68.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(270.0 100.0 68.0)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""127.71281292110203"" cy=""83.99999999999999"" rx=""28.8"" ry=""21.6"" transform=""rotate(330.0 127.71281292110203 83.99999999999999)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""84.0"" cy=""127.71281292110204"" rx=""28.8"" ry=""21.6"" transform=""rotate(119.99999999999999 84.0 127.71281292110204)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""68.0"" cy=""100.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(180.0 68.0 100.0)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""83.99999999999999"" cy=""72.28718707889797"" rx=""28.8"" ry=""21.6"" transform=""rotate(239.99999999999997 83.99999999999999 72.28718707889797)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""116.0"" cy=""72.28718707889797"" rx=""28.8"" ry=""21.6"" transform=""rotate(300.0 116.0 72.28718707889797)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""132.0"" cy=""99.99999999999999"" rx=""28.8"" ry=""21.6"" transform=""rotate(360.0 132.0 99.99999999999999)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""115.99999999999999"" cy=""127.71281292110204"" rx=""28.8"" ry=""21.6"" transform=""rotate(420.00000000000006 115.99999999999999 127.71281292110204)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""72.28718707889797"" cy=""84.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(210.00000000000003 72.28718707889797 84.0)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""100.0"" cy=""68.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(270.0 100.0 68.0)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""127.71281292110203"" cy=""83.99999999999999"" rx=""28.8"" ry=""21.6"" transform=""rotate(330.0 127.71281292110203 83.99999999999999)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""127.71281292110203"" cy=""116.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(390.0 127.71281292110203 116.0)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""100.00000000000001"" cy=""132.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(450.0 100.00000000000001 132.0)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""72.28718707889796"" cy=""116.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(510.00000000000006 72.28718707889796 116.0)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+</tr>
+<tr>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""127.71281292110204"" cy=""116.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(29.999999999999996 127.71281292110204 116.0)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""100.0"" cy=""132.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(90.0 100.0 132.0)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""72.28718707889796"" cy=""116.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(150.0 72.28718707889796 116.0)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""72.28718707889797"" cy=""84.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(210.00000000000003 72.28718707889797 84.0)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""100.0"" cy=""68.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(270.0 100.0 68.0)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""127.71281292110203"" cy=""83.99999999999999"" rx=""28.8"" ry=""21.6"" transform=""rotate(330.0 127.71281292110203 83.99999999999999)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""84.0"" cy=""127.71281292110204"" rx=""28.8"" ry=""21.6"" transform=""rotate(119.99999999999999 84.0 127.71281292110204)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""68.0"" cy=""100.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(180.0 68.0 100.0)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""83.99999999999999"" cy=""72.28718707889797"" rx=""28.8"" ry=""21.6"" transform=""rotate(239.99999999999997 83.99999999999999 72.28718707889797)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""116.0"" cy=""72.28718707889797"" rx=""28.8"" ry=""21.6"" transform=""rotate(300.0 116.0 72.28718707889797)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""132.0"" cy=""99.99999999999999"" rx=""28.8"" ry=""21.6"" transform=""rotate(360.0 132.0 99.99999999999999)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""115.99999999999999"" cy=""127.71281292110204"" rx=""28.8"" ry=""21.6"" transform=""rotate(420.00000000000006 115.99999999999999 127.71281292110204)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%""><rect x=""10"" y=""10"" width=""180"" height=""180"" fill=""none"" stroke=""#888"" stroke-width=""3"" stroke-dasharray=""8,8"" rx=""5""/><text x=""100"" y=""115"" font-size=""64"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></td>
+</tr>
+<tr>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""132.0"" cy=""100.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(0.0 132.0 100.0)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""116.0"" cy=""127.71281292110203"" rx=""28.8"" ry=""21.6"" transform=""rotate(59.99999999999999 116.0 127.71281292110203)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""84.0"" cy=""127.71281292110204"" rx=""28.8"" ry=""21.6"" transform=""rotate(119.99999999999999 84.0 127.71281292110204)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""68.0"" cy=""100.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(180.0 68.0 100.0)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""83.99999999999999"" cy=""72.28718707889797"" rx=""28.8"" ry=""21.6"" transform=""rotate(239.99999999999997 83.99999999999999 72.28718707889797)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""116.0"" cy=""72.28718707889797"" rx=""28.8"" ry=""21.6"" transform=""rotate(300.0 116.0 72.28718707889797)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""100.0"" cy=""132.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(90.0 100.0 132.0)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""72.28718707889796"" cy=""116.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(150.0 72.28718707889796 116.0)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""72.28718707889797"" cy=""84.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(210.00000000000003 72.28718707889797 84.0)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""100.0"" cy=""68.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(270.0 100.0 68.0)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""127.71281292110203"" cy=""83.99999999999999"" rx=""28.8"" ry=""21.6"" transform=""rotate(330.0 127.71281292110203 83.99999999999999)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""127.71281292110203"" cy=""116.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(390.0 127.71281292110203 116.0)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg></td>
+<td style=""width:160px;height:160px;padding:4px;text-align:center;vertical-align:middle""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%""><rect x=""10"" y=""10"" width=""180"" height=""180"" fill=""none"" stroke=""#888"" stroke-width=""3"" stroke-dasharray=""8,8"" rx=""5""/><text x=""100"" y=""115"" font-size=""64"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></td>
+</tr>
+</table>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""72.28718707889797"" cy=""84.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(210.00000000000003 72.28718707889797 84.0)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""100.0"" cy=""68.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(270.0 100.0 68.0)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""127.71281292110203"" cy=""83.99999999999999"" rx=""28.8"" ry=""21.6"" transform=""rotate(330.0 127.71281292110203 83.99999999999999)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""127.71281292110203"" cy=""116.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(390.0 127.71281292110203 116.0)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""100.00000000000001"" cy=""132.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(450.0 100.00000000000001 132.0)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""72.28718707889796"" cy=""116.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(510.00000000000006 72.28718707889796 116.0)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""72.28718707889797"" cy=""84.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(210.00000000000003 72.28718707889797 84.0)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""100.0"" cy=""68.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(270.0 100.0 68.0)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""127.71281292110203"" cy=""83.99999999999999"" rx=""28.8"" ry=""21.6"" transform=""rotate(330.0 127.71281292110203 83.99999999999999)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""127.71281292110203"" cy=""116.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(390.0 127.71281292110203 116.0)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""100.00000000000001"" cy=""132.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(450.0 100.00000000000001 132.0)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""72.28718707889796"" cy=""116.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(510.00000000000006 72.28718707889796 116.0)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""72.28718707889797"" cy=""84.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(210.00000000000003 72.28718707889797 84.0)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""100.0"" cy=""68.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(270.0 100.0 68.0)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""127.71281292110203"" cy=""83.99999999999999"" rx=""28.8"" ry=""21.6"" transform=""rotate(330.0 127.71281292110203 83.99999999999999)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""127.71281292110203"" cy=""116.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(390.0 127.71281292110203 116.0)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""100.00000000000001"" cy=""132.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(450.0 100.00000000000001 132.0)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""72.28718707889796"" cy=""116.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(510.00000000000006 72.28718707889796 116.0)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""69.09037355874982"" cy=""108.28220944328068"" rx=""28.8"" ry=""21.6"" transform=""rotate(165.0 69.09037355874982 108.28220944328068)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""77.37258300203047"" cy=""77.37258300203048"" rx=""28.8"" ry=""21.6"" transform=""rotate(225.0 77.37258300203047 77.37258300203048)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""108.28220944328065"" cy=""69.0903735587498"" rx=""28.8"" ry=""21.6"" transform=""rotate(285.0 108.28220944328065 69.0903735587498)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""130.9096264412502"" cy=""91.71779055671934"" rx=""28.8"" ry=""21.6"" transform=""rotate(345.0 130.9096264412502 91.71779055671934)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""122.62741699796953"" cy=""122.62741699796952"" rx=""28.8"" ry=""21.6"" transform=""rotate(405.0 122.62741699796953 122.62741699796952)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""91.71779055671935"" cy=""130.9096264412502"" rx=""28.8"" ry=""21.6"" transform=""rotate(465.0 91.71779055671935 130.9096264412502)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 200 200"" width=""100%"" height=""100%"">
+<rect width=""200"" height=""200"" fill=""#FFFFFF""/>
+<circle cx=""100.0"" cy=""100.0"" r=""12.0"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""127.71281292110204"" cy=""116.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(29.999999999999996 127.71281292110204 116.0)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""100.0"" cy=""132.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(90.0 100.0 132.0)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""72.28718707889796"" cy=""116.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(150.0 72.28718707889796 116.0)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""72.28718707889797"" cy=""84.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(210.00000000000003 72.28718707889797 84.0)"" fill=""#333333"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""100.0"" cy=""68.0"" rx=""28.8"" ry=""21.6"" transform=""rotate(270.0 100.0 68.0)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+<ellipse cx=""127.71281292110203"" cy=""83.99999999999999"" rx=""28.8"" ry=""21.6"" transform=""rotate(330.0 127.71281292110203 83.99999999999999)"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2.0""/>
+</svg>",b,"Soal ini menguji kemampuan mengenali pola seri figural. Pada grid 3×3, setiap baris mengikuti pola transformasi: Rotasi 90° CW + invert fill setiap langkah. Dengan menerapkan pola tersebut, sel yang bertanda (?) seharusnya berisi gambar dengan konfigurasi: rotasi=210°, pola fill kelopak=[0, 1, 1, 1, 0, 0]. Jawaban yang benar adalah opsi B.",0,0,0,0,sedang,pinwheel

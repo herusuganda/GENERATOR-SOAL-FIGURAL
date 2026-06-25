@@ -1,0 +1,2016 @@
+kode,fraktal,topik,pertanyaan,pilihan_a,pilihan_b,pilihan_c,pilihan_d,pilihan_e,kunci_jawaban,pembahasan,pattern_atas,pattern_kanan,pattern_bawah,pattern_kiri,difficulty,shape_type
+TIU-901,901,Figural - Grid 3x3 Overlay (2 kosong) - Variasi,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<g transform='translate(133.3, 133.3)'>
+<polygon points='0,-77.9805 86.64500000000001,77.9805 -86.64500000000001,77.9805' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 133.3)'>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 133.3)'>
+<polygon points='0,-77.9805 86.64500000000001,77.9805 -86.64500000000001,77.9805' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 400.0)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?1</text></g>
+<g transform='translate(400.0, 400.0)'>
+<ellipse cx='0' cy='0' rx='86.64500000000001' ry='60.651500000000006' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 400.0)'>
+<line x1='-43.322500000000005' y1='-86.64500000000001' x2='-43.322500000000005' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-86.64500000000001' x2='0.0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='43.322500000000005' y1='-86.64500000000001' x2='43.322500000000005' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<ellipse cx='0' cy='0' rx='86.64500000000001' ry='60.651500000000006' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 666.7)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?2</text></g>
+<g transform='translate(400.0, 666.7)'>
+<polygon points='0,-86.64500000000001 86.64500000000001,0 0,86.64500000000001 -86.64500000000001,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 666.7)'>
+<polygon points='5.3054760956061216e-15,-86.64500000000001 82.40429185439359,-26.77477747761732 50.92865318488134,70.09727747761733 -50.928653184881334,70.09727747761733 -82.40429185439359,-26.77477747761731' fill='none' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-86.64500000000001 86.64500000000001,0 0,86.64500000000001 -86.64500000000001,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<ellipse cx='0' cy='0' rx='60.0' ry='42.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<polygon points='3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-30.0' y1='-60.0' x2='-30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-60.0' x2='0.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='30.0' y1='-60.0' x2='30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='-60.0' x2='60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='60.0' y1='-60.0' x2='-60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<circle cx='0' cy='0' r='60.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-30.0' y1='-60.0' x2='-30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-60.0' x2='0.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='30.0' y1='-60.0' x2='30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<polygon points='3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>",e,"Pola: setiap baris, kiri + tengah digabung (overlay) = kanan. Baris 1: triangle+line_h=triangle+line_h, Baris 2: ?1+ellipse=lines_v+ellipse jadi ?1=lines_v, Baris 3: ?2+diamond=pentagon+diamond jadi ?2=pentagon",0,0,0,0,sedang,overlay-grid-3x3
+TIU-902,902,Figural - Grid 3x3 Overlay (2 kosong) - Variasi,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<g transform='translate(133.3, 133.3)'>
+<polygon points='0,-86.64500000000001 86.64500000000001,0 0,86.64500000000001 -86.64500000000001,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 133.3)'>
+<rect x='-86.64500000000001' y='-86.64500000000001' width='173.29000000000002' height='173.29000000000002' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 133.3)'>
+<polygon points='0,-86.64500000000001 86.64500000000001,0 0,86.64500000000001 -86.64500000000001,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<rect x='-86.64500000000001' y='-86.64500000000001' width='173.29000000000002' height='173.29000000000002' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 400.0)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?1</text></g>
+<g transform='translate(400.0, 400.0)'>
+<polygon points='0,-77.9805 86.64500000000001,77.9805 -86.64500000000001,77.9805' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 400.0)'>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-77.9805 86.64500000000001,77.9805 -86.64500000000001,77.9805' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 666.7)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?2</text></g>
+<g transform='translate(400.0, 666.7)'>
+<line x1='-86.64500000000001' y1='-86.64500000000001' x2='86.64500000000001' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='86.64500000000001' y1='-86.64500000000001' x2='-86.64500000000001' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 666.7)'>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='-86.64500000000001' y1='-86.64500000000001' x2='86.64500000000001' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='86.64500000000001' y1='-86.64500000000001' x2='-86.64500000000001' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<ellipse cx='0' cy='0' rx='60.0' ry='42.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<circle cx='0' cy='0' r='60.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='-60.0' x2='60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='60.0' y1='-60.0' x2='-60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-60.0 60.0,0 0,60.0 -60.0,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<circle cx='0' cy='0' r='60.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='-60.0' x2='60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='60.0' y1='-60.0' x2='-60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='-30.0' y1='-60.0' x2='-30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-60.0' x2='0.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='30.0' y1='-60.0' x2='30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>",b,"Pola: setiap baris, kiri + tengah digabung (overlay) = kanan. Baris 1: diamond+square=diamond+square, Baris 2: ?1+triangle=line_h+triangle jadi ?1=line_h, Baris 3: ?2+x_cross=cross+x_cross jadi ?2=cross",0,0,0,0,sedang,overlay-grid-3x3
+TIU-903,903,Figural - Grid 3x3 Overlay (2 kosong) - Variasi,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<g transform='translate(133.3, 133.3)'>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 133.3)'>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 133.3)'>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 400.0)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?1</text></g>
+<g transform='translate(400.0, 400.0)'>
+<rect x='-86.64500000000001' y='-86.64500000000001' width='173.29000000000002' height='173.29000000000002' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 400.0)'>
+<polygon points='0,-86.64500000000001 86.64500000000001,0 0,86.64500000000001 -86.64500000000001,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<rect x='-86.64500000000001' y='-86.64500000000001' width='173.29000000000002' height='173.29000000000002' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 666.7)'>
+<line x1='-86.64500000000001' y1='-86.64500000000001' x2='86.64500000000001' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='86.64500000000001' y1='-86.64500000000001' x2='-86.64500000000001' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 666.7)'>
+<circle cx='0' cy='0' r='86.64500000000001' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 666.7)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?2</text></g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<polygon points='0,-60.0 60.0,0 0,60.0 -60.0,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<circle cx='0' cy='0' r='60.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<polygon points='0,-60.0 60.0,0 0,60.0 -60.0,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-60.0 60.0,0 0,60.0 -60.0,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<circle cx='0' cy='0' r='60.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='-60.0' x2='60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='60.0' y1='-60.0' x2='-60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<circle cx='0' cy='0' r='60.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<polygon points='0,-60.0 60.0,0 0,60.0 -60.0,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='-60.0' x2='60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='60.0' y1='-60.0' x2='-60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<circle cx='0' cy='0' r='60.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<polygon points='3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>",d,"Pola: setiap baris, kiri + tengah digabung (overlay) = kanan. Baris 1: line_h+cross=line_h+cross, Baris 2: ?1+square=diamond+square jadi ?1=diamond, Baris 3: x_cross+circle=?2 jadi ?2=x_cross+circle",0,0,0,0,sedang,overlay-grid-3x3
+TIU-904,904,Figural - Grid 3x3 Overlay (2 kosong) - Variasi,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<g transform='translate(133.3, 133.3)'>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 133.3)'>
+<polygon points='0,-86.64500000000001 86.64500000000001,0 0,86.64500000000001 -86.64500000000001,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 133.3)'>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-86.64500000000001 86.64500000000001,0 0,86.64500000000001 -86.64500000000001,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 400.0)'>
+<rect x='-86.64500000000001' y='-86.64500000000001' width='173.29000000000002' height='173.29000000000002' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 400.0)'>
+<ellipse cx='0' cy='0' rx='86.64500000000001' ry='60.651500000000006' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 400.0)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?1</text></g>
+<g transform='translate(133.3, 666.7)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?2</text></g>
+<g transform='translate(400.0, 666.7)'>
+<polygon points='0,-77.9805 86.64500000000001,77.9805 -86.64500000000001,77.9805' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 666.7)'>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-77.9805 86.64500000000001,77.9805 -86.64500000000001,77.9805' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<polygon points='3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836' fill='none' stroke='#000000' stroke-width='2.2'/>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<ellipse cx='0' cy='0' rx='60.0' ry='42.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<polygon points='0,-60.0 60.0,0 0,60.0 -60.0,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<ellipse cx='0' cy='0' rx='60.0' ry='42.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-60.0 60.0,0 0,60.0 -60.0,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>",b,"Pola: setiap baris, kiri + tengah digabung (overlay) = kanan. Baris 1: line_v+diamond=line_v+diamond, Baris 2: square+ellipse=?1 jadi ?1=square+ellipse, Baris 3: ?2+triangle=cross+triangle jadi ?2=cross",0,0,0,0,sedang,overlay-grid-3x3
+TIU-905,905,Figural - Grid 3x3 Overlay (2 kosong) - Variasi,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<g transform='translate(133.3, 133.3)'>
+<line x1='-86.64500000000001' y1='-86.64500000000001' x2='86.64500000000001' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='86.64500000000001' y1='-86.64500000000001' x2='-86.64500000000001' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 133.3)'>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 133.3)'>
+<line x1='-86.64500000000001' y1='-86.64500000000001' x2='86.64500000000001' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='86.64500000000001' y1='-86.64500000000001' x2='-86.64500000000001' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 400.0)'>
+<ellipse cx='0' cy='0' rx='86.64500000000001' ry='60.651500000000006' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 400.0)'>
+<circle cx='0' cy='0' r='86.64500000000001' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 400.0)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?1</text></g>
+<g transform='translate(133.3, 666.7)'>
+<rect x='-86.64500000000001' y='-86.64500000000001' width='173.29000000000002' height='173.29000000000002' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 666.7)'>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 666.7)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?2</text></g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-60.0' y1='-60.0' x2='60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='60.0' y1='-60.0' x2='-60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<ellipse cx='0' cy='0' rx='60.0' ry='42.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<circle cx='0' cy='0' r='60.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<ellipse cx='0' cy='0' rx='60.0' ry='42.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<circle cx='0' cy='0' r='60.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<ellipse cx='0' cy='0' rx='60.0' ry='42.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<circle cx='0' cy='0' r='60.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-30.0' y1='-60.0' x2='-30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-60.0' x2='0.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='30.0' y1='-60.0' x2='30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<ellipse cx='0' cy='0' rx='60.0' ry='42.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-60.0' y1='-60.0' x2='60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='60.0' y1='-60.0' x2='-60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>",b,"Pola: setiap baris, kiri + tengah digabung (overlay) = kanan. Baris 1: x_cross+line_v=x_cross+line_v, Baris 2: ellipse+circle=?1 jadi ?1=ellipse+circle, Baris 3: square+line_h=?2 jadi ?2=square+line_h",0,0,0,0,sedang,overlay-grid-3x3
+TIU-906,906,Figural - Grid 3x3 Overlay (2 kosong) - Variasi,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<g transform='translate(133.3, 133.3)'>
+<polygon points='5.3054760956061216e-15,-86.64500000000001 82.40429185439359,-26.77477747761732 50.92865318488134,70.09727747761733 -50.928653184881334,70.09727747761733 -82.40429185439359,-26.77477747761731' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 133.3)'>
+<circle cx='0' cy='0' r='86.64500000000001' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 133.3)'>
+<polygon points='5.3054760956061216e-15,-86.64500000000001 82.40429185439359,-26.77477747761732 50.92865318488134,70.09727747761733 -50.928653184881334,70.09727747761733 -82.40429185439359,-26.77477747761731' fill='none' stroke='#000000' stroke-width='2.2'/>
+<circle cx='0' cy='0' r='86.64500000000001' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 400.0)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?1</text></g>
+<g transform='translate(400.0, 400.0)'>
+<polygon points='0,-77.9805 86.64500000000001,77.9805 -86.64500000000001,77.9805' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 400.0)'>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-77.9805 86.64500000000001,77.9805 -86.64500000000001,77.9805' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 666.7)'>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 666.7)'>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 666.7)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?2</text></g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<polygon points='3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='-60.0' x2='60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='60.0' y1='-60.0' x2='-60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<polygon points='3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='-60.0' x2='60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='60.0' y1='-60.0' x2='-60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<circle cx='0' cy='0' r='60.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>",c,"Pola: setiap baris, kiri + tengah digabung (overlay) = kanan. Baris 1: pentagon+circle=pentagon+circle, Baris 2: ?1+triangle=cross+triangle jadi ?1=cross, Baris 3: line_v+line_h=?2 jadi ?2=line_v+line_h",0,0,0,0,sedang,overlay-grid-3x3
+TIU-907,907,Figural - Grid 3x3 Overlay (2 kosong) - Variasi,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<g transform='translate(133.3, 133.3)'>
+<rect x='-86.64500000000001' y='-86.64500000000001' width='173.29000000000002' height='173.29000000000002' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 133.3)'>
+<ellipse cx='0' cy='0' rx='86.64500000000001' ry='60.651500000000006' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 133.3)'>
+<rect x='-86.64500000000001' y='-86.64500000000001' width='173.29000000000002' height='173.29000000000002' fill='none' stroke='#000000' stroke-width='2.2'/>
+<ellipse cx='0' cy='0' rx='86.64500000000001' ry='60.651500000000006' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 400.0)'>
+<polygon points='0,-77.9805 86.64500000000001,77.9805 -86.64500000000001,77.9805' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 400.0)'>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 400.0)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?1</text></g>
+<g transform='translate(133.3, 666.7)'>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 666.7)'>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 666.7)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?2</text></g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<ellipse cx='0' cy='0' rx='60.0' ry='42.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<ellipse cx='0' cy='0' rx='60.0' ry='42.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<circle cx='0' cy='0' r='60.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='-60.0' x2='60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='60.0' y1='-60.0' x2='-60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='-30.0' y1='-60.0' x2='-30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-60.0' x2='0.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='30.0' y1='-60.0' x2='30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>",d,"Pola: setiap baris, kiri + tengah digabung (overlay) = kanan. Baris 1: square+ellipse=square+ellipse, Baris 2: triangle+cross=?1 jadi ?1=triangle+cross, Baris 3: line_v+line_h=?2 jadi ?2=line_v+line_h",0,0,0,0,sedang,overlay-grid-3x3
+TIU-908,908,Figural - Grid 3x3 Overlay (2 kosong) - Variasi,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<g transform='translate(133.3, 133.3)'>
+<rect x='-86.64500000000001' y='-86.64500000000001' width='173.29000000000002' height='173.29000000000002' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 133.3)'>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 133.3)'>
+<rect x='-86.64500000000001' y='-86.64500000000001' width='173.29000000000002' height='173.29000000000002' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 400.0)'>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 400.0)'>
+<polygon points='0,-86.64500000000001 86.64500000000001,0 0,86.64500000000001 -86.64500000000001,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 400.0)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?1</text></g>
+<g transform='translate(133.3, 666.7)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?2</text></g>
+<g transform='translate(400.0, 666.7)'>
+<circle cx='0' cy='0' r='86.64500000000001' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 666.7)'>
+<line x1='-86.64500000000001' y1='-86.64500000000001' x2='86.64500000000001' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='86.64500000000001' y1='-86.64500000000001' x2='-86.64500000000001' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<circle cx='0' cy='0' r='86.64500000000001' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-60.0 60.0,0 0,60.0 -60.0,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-30.0' y1='-60.0' x2='-30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-60.0' x2='0.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='30.0' y1='-60.0' x2='30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-60.0 60.0,0 0,60.0 -60.0,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='-60.0' x2='60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='60.0' y1='-60.0' x2='-60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-30.0' y1='-60.0' x2='-30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-60.0' x2='0.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='30.0' y1='-60.0' x2='30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<circle cx='0' cy='0' r='60.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-30.0' y1='-60.0' x2='-30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-60.0' x2='0.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='30.0' y1='-60.0' x2='30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='-60.0' x2='60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='60.0' y1='-60.0' x2='-60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>",b,"Pola: setiap baris, kiri + tengah digabung (overlay) = kanan. Baris 1: square+cross=square+cross, Baris 2: line_v+diamond=?1 jadi ?1=line_v+diamond, Baris 3: ?2+circle=x_cross+circle jadi ?2=x_cross",0,0,0,0,sedang,overlay-grid-3x3
+TIU-909,909,Figural - Grid 3x3 Overlay (2 kosong) - Variasi,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<g transform='translate(133.3, 133.3)'>
+<circle cx='0' cy='0' r='86.64500000000001' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 133.3)'>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 133.3)'>
+<circle cx='0' cy='0' r='86.64500000000001' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 400.0)'>
+<polygon points='0,-77.9805 86.64500000000001,77.9805 -86.64500000000001,77.9805' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 400.0)'>
+<polygon points='5.3054760956061216e-15,-86.64500000000001 82.40429185439359,-26.77477747761732 50.92865318488134,70.09727747761733 -50.928653184881334,70.09727747761733 -82.40429185439359,-26.77477747761731' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 400.0)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?1</text></g>
+<g transform='translate(133.3, 666.7)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?2</text></g>
+<g transform='translate(400.0, 666.7)'>
+<ellipse cx='0' cy='0' rx='86.64500000000001' ry='60.651500000000006' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 666.7)'>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<ellipse cx='0' cy='0' rx='86.64500000000001' ry='60.651500000000006' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='-60.0' x2='60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='60.0' y1='-60.0' x2='-60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<ellipse cx='0' cy='0' rx='60.0' ry='42.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<polygon points='3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-30.0' y1='-60.0' x2='-30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-60.0' x2='0.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='30.0' y1='-60.0' x2='30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<polygon points='3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<polygon points='3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>",c,"Pola: setiap baris, kiri + tengah digabung (overlay) = kanan. Baris 1: circle+line_h=circle+line_h, Baris 2: triangle+pentagon=?1 jadi ?1=triangle+pentagon, Baris 3: ?2+ellipse=cross+ellipse jadi ?2=cross",0,0,0,0,sedang,overlay-grid-3x3
+TIU-910,910,Figural - Grid 3x3 Overlay (2 kosong) - Variasi,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<g transform='translate(133.3, 133.3)'>
+<ellipse cx='0' cy='0' rx='86.64500000000001' ry='60.651500000000006' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 133.3)'>
+<rect x='-86.64500000000001' y='-86.64500000000001' width='173.29000000000002' height='173.29000000000002' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 133.3)'>
+<ellipse cx='0' cy='0' rx='86.64500000000001' ry='60.651500000000006' fill='none' stroke='#000000' stroke-width='2.2'/>
+<rect x='-86.64500000000001' y='-86.64500000000001' width='173.29000000000002' height='173.29000000000002' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 400.0)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?1</text></g>
+<g transform='translate(400.0, 400.0)'>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 400.0)'>
+<line x1='-43.322500000000005' y1='-86.64500000000001' x2='-43.322500000000005' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-86.64500000000001' x2='0.0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='43.322500000000005' y1='-86.64500000000001' x2='43.322500000000005' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 666.7)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?2</text></g>
+<g transform='translate(400.0, 666.7)'>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 666.7)'>
+<polygon points='0,-86.64500000000001 86.64500000000001,0 0,86.64500000000001 -86.64500000000001,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-30.0' y1='-60.0' x2='-30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-60.0' x2='0.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='30.0' y1='-60.0' x2='30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<polygon points='3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<ellipse cx='0' cy='0' rx='60.0' ry='42.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-30.0' y1='-60.0' x2='-30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-60.0' x2='0.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='30.0' y1='-60.0' x2='30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<polygon points='0,-60.0 60.0,0 0,60.0 -60.0,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<ellipse cx='0' cy='0' rx='60.0' ry='42.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-60.0' y1='-60.0' x2='60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='60.0' y1='-60.0' x2='-60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<polygon points='0,-60.0 60.0,0 0,60.0 -60.0,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>",c,"Pola: setiap baris, kiri + tengah digabung (overlay) = kanan. Baris 1: ellipse+square=ellipse+square, Baris 2: ?1+cross=lines_v+cross jadi ?1=lines_v, Baris 3: ?2+line_v=diamond+line_v jadi ?2=diamond",0,0,0,0,sedang,overlay-grid-3x3
+TIU-911,911,Figural - Grid 3x3 Overlay (2 kosong) - Variasi,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<g transform='translate(133.3, 133.3)'>
+<ellipse cx='0' cy='0' rx='86.64500000000001' ry='60.651500000000006' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 133.3)'>
+<rect x='-86.64500000000001' y='-86.64500000000001' width='173.29000000000002' height='173.29000000000002' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 133.3)'>
+<ellipse cx='0' cy='0' rx='86.64500000000001' ry='60.651500000000006' fill='none' stroke='#000000' stroke-width='2.2'/>
+<rect x='-86.64500000000001' y='-86.64500000000001' width='173.29000000000002' height='173.29000000000002' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 400.0)'>
+<polygon points='0,-86.64500000000001 86.64500000000001,0 0,86.64500000000001 -86.64500000000001,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 400.0)'>
+<line x1='-43.322500000000005' y1='-86.64500000000001' x2='-43.322500000000005' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-86.64500000000001' x2='0.0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='43.322500000000005' y1='-86.64500000000001' x2='43.322500000000005' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 400.0)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?1</text></g>
+<g transform='translate(133.3, 666.7)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?2</text></g>
+<g transform='translate(400.0, 666.7)'>
+<polygon points='0,-77.9805 86.64500000000001,77.9805 -86.64500000000001,77.9805' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 666.7)'>
+<polygon points='5.3054760956061216e-15,-86.64500000000001 82.40429185439359,-26.77477747761732 50.92865318488134,70.09727747761733 -50.928653184881334,70.09727747761733 -82.40429185439359,-26.77477747761731' fill='none' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-77.9805 86.64500000000001,77.9805 -86.64500000000001,77.9805' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<polygon points='0,-60.0 60.0,0 0,60.0 -60.0,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-30.0' y1='-60.0' x2='-30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-60.0' x2='0.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='30.0' y1='-60.0' x2='30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<polygon points='3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-60.0' y1='-60.0' x2='60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='60.0' y1='-60.0' x2='-60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<polygon points='0,-60.0 60.0,0 0,60.0 -60.0,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-30.0' y1='-60.0' x2='-30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-60.0' x2='0.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='30.0' y1='-60.0' x2='30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<circle cx='0' cy='0' r='60.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<polygon points='3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836' fill='none' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-60.0 60.0,0 0,60.0 -60.0,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<polygon points='3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>",a,"Pola: setiap baris, kiri + tengah digabung (overlay) = kanan. Baris 1: ellipse+square=ellipse+square, Baris 2: diamond+lines_v=?1 jadi ?1=diamond+lines_v, Baris 3: ?2+triangle=pentagon+triangle jadi ?2=pentagon",0,0,0,0,sedang,overlay-grid-3x3
+TIU-912,912,Figural - Grid 3x3 Overlay (2 kosong) - Variasi,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<g transform='translate(133.3, 133.3)'>
+<rect x='-86.64500000000001' y='-86.64500000000001' width='173.29000000000002' height='173.29000000000002' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 133.3)'>
+<polygon points='5.3054760956061216e-15,-86.64500000000001 82.40429185439359,-26.77477747761732 50.92865318488134,70.09727747761733 -50.928653184881334,70.09727747761733 -82.40429185439359,-26.77477747761731' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 133.3)'>
+<rect x='-86.64500000000001' y='-86.64500000000001' width='173.29000000000002' height='173.29000000000002' fill='none' stroke='#000000' stroke-width='2.2'/>
+<polygon points='5.3054760956061216e-15,-86.64500000000001 82.40429185439359,-26.77477747761732 50.92865318488134,70.09727747761733 -50.928653184881334,70.09727747761733 -82.40429185439359,-26.77477747761731' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 400.0)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?1</text></g>
+<g transform='translate(400.0, 400.0)'>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 400.0)'>
+<ellipse cx='0' cy='0' rx='86.64500000000001' ry='60.651500000000006' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 666.7)'>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 666.7)'>
+<circle cx='0' cy='0' r='86.64500000000001' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 666.7)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?2</text></g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-60.0 60.0,0 0,60.0 -60.0,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<ellipse cx='0' cy='0' rx='60.0' ry='42.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<circle cx='0' cy='0' r='60.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<ellipse cx='0' cy='0' rx='60.0' ry='42.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<polygon points='3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<circle cx='0' cy='0' r='60.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<ellipse cx='0' cy='0' rx='60.0' ry='42.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-30.0' y1='-60.0' x2='-30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-60.0' x2='0.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='30.0' y1='-60.0' x2='30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>",b,"Pola: setiap baris, kiri + tengah digabung (overlay) = kanan. Baris 1: square+pentagon=square+pentagon, Baris 2: ?1+line_v=ellipse+line_v jadi ?1=ellipse, Baris 3: cross+circle=?2 jadi ?2=cross+circle",0,0,0,0,sedang,overlay-grid-3x3
+TIU-913,913,Figural - Grid 3x3 Overlay (2 kosong) - Variasi,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<g transform='translate(133.3, 133.3)'>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 133.3)'>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 133.3)'>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 400.0)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?1</text></g>
+<g transform='translate(400.0, 400.0)'>
+<polygon points='0,-86.64500000000001 86.64500000000001,0 0,86.64500000000001 -86.64500000000001,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 400.0)'>
+<circle cx='0' cy='0' r='86.64500000000001' fill='none' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-86.64500000000001 86.64500000000001,0 0,86.64500000000001 -86.64500000000001,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 666.7)'>
+<line x1='-86.64500000000001' y1='-86.64500000000001' x2='86.64500000000001' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='86.64500000000001' y1='-86.64500000000001' x2='-86.64500000000001' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 666.7)'>
+<line x1='-43.322500000000005' y1='-86.64500000000001' x2='-43.322500000000005' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-86.64500000000001' x2='0.0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='43.322500000000005' y1='-86.64500000000001' x2='43.322500000000005' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 666.7)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?2</text></g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<circle cx='0' cy='0' r='60.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<circle cx='0' cy='0' r='60.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<circle cx='0' cy='0' r='60.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='-60.0' x2='60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='60.0' y1='-60.0' x2='-60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='-30.0' y1='-60.0' x2='-30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-60.0' x2='0.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='30.0' y1='-60.0' x2='30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<ellipse cx='0' cy='0' rx='60.0' ry='42.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-60.0 60.0,0 0,60.0 -60.0,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<circle cx='0' cy='0' r='60.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<polygon points='3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<polygon points='3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='-60.0' x2='60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='60.0' y1='-60.0' x2='-60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='-30.0' y1='-60.0' x2='-30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-60.0' x2='0.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='30.0' y1='-60.0' x2='30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>",b,"Pola: setiap baris, kiri + tengah digabung (overlay) = kanan. Baris 1: cross+line_v=cross+line_v, Baris 2: ?1+diamond=circle+diamond jadi ?1=circle, Baris 3: x_cross+lines_v=?2 jadi ?2=x_cross+lines_v",0,0,0,0,sedang,overlay-grid-3x3
+TIU-914,914,Figural - Grid 3x3 Overlay (2 kosong) - Variasi,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<g transform='translate(133.3, 133.3)'>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 133.3)'>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 133.3)'>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 400.0)'>
+<rect x='-86.64500000000001' y='-86.64500000000001' width='173.29000000000002' height='173.29000000000002' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 400.0)'>
+<line x1='-86.64500000000001' y1='-86.64500000000001' x2='86.64500000000001' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='86.64500000000001' y1='-86.64500000000001' x2='-86.64500000000001' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 400.0)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?1</text></g>
+<g transform='translate(133.3, 666.7)'>
+<circle cx='0' cy='0' r='86.64500000000001' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 666.7)'>
+<polygon points='0,-77.9805 86.64500000000001,77.9805 -86.64500000000001,77.9805' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 666.7)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?2</text></g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<circle cx='0' cy='0' r='60.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-60.0' y1='-60.0' x2='60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='60.0' y1='-60.0' x2='-60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<circle cx='0' cy='0' r='60.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-60.0' y1='-60.0' x2='60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='60.0' y1='-60.0' x2='-60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<ellipse cx='0' cy='0' rx='60.0' ry='42.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<polygon points='3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-60.0' y1='-60.0' x2='60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='60.0' y1='-60.0' x2='-60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>",b,"Pola: setiap baris, kiri + tengah digabung (overlay) = kanan. Baris 1: line_h+line_v=line_h+line_v, Baris 2: square+x_cross=?1 jadi ?1=square+x_cross, Baris 3: circle+triangle=?2 jadi ?2=circle+triangle",0,0,0,0,sedang,overlay-grid-3x3
+TIU-915,915,Figural - Grid 3x3 Overlay (2 kosong) - Variasi,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<g transform='translate(133.3, 133.3)'>
+<circle cx='0' cy='0' r='86.64500000000001' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 133.3)'>
+<rect x='-86.64500000000001' y='-86.64500000000001' width='173.29000000000002' height='173.29000000000002' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 133.3)'>
+<circle cx='0' cy='0' r='86.64500000000001' fill='none' stroke='#000000' stroke-width='2.2'/>
+<rect x='-86.64500000000001' y='-86.64500000000001' width='173.29000000000002' height='173.29000000000002' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 400.0)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?1</text></g>
+<g transform='translate(400.0, 400.0)'>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 400.0)'>
+<line x1='-86.64500000000001' y1='-86.64500000000001' x2='86.64500000000001' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='86.64500000000001' y1='-86.64500000000001' x2='-86.64500000000001' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 666.7)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?2</text></g>
+<g transform='translate(400.0, 666.7)'>
+<line x1='-43.322500000000005' y1='-86.64500000000001' x2='-43.322500000000005' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-86.64500000000001' x2='0.0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='43.322500000000005' y1='-86.64500000000001' x2='43.322500000000005' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 666.7)'>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='-43.322500000000005' y1='-86.64500000000001' x2='-43.322500000000005' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-86.64500000000001' x2='0.0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='43.322500000000005' y1='-86.64500000000001' x2='43.322500000000005' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<ellipse cx='0' cy='0' rx='60.0' ry='42.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-30.0' y1='-60.0' x2='-30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-60.0' x2='0.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='30.0' y1='-60.0' x2='30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<polygon points='3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-60.0' y1='-60.0' x2='60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='60.0' y1='-60.0' x2='-60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-60.0' y1='-60.0' x2='60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='60.0' y1='-60.0' x2='-60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-60.0' y1='-60.0' x2='60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='60.0' y1='-60.0' x2='-60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>",c,"Pola: setiap baris, kiri + tengah digabung (overlay) = kanan. Baris 1: circle+square=circle+square, Baris 2: ?1+cross=x_cross+cross jadi ?1=x_cross, Baris 3: ?2+lines_v=line_h+lines_v jadi ?2=line_h",0,0,0,0,sedang,overlay-grid-3x3
+TIU-916,916,Figural - Grid 3x3 Overlay (2 kosong) - Variasi,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<g transform='translate(133.3, 133.3)'>
+<line x1='-43.322500000000005' y1='-86.64500000000001' x2='-43.322500000000005' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-86.64500000000001' x2='0.0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='43.322500000000005' y1='-86.64500000000001' x2='43.322500000000005' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 133.3)'>
+<polygon points='0,-77.9805 86.64500000000001,77.9805 -86.64500000000001,77.9805' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 133.3)'>
+<line x1='-43.322500000000005' y1='-86.64500000000001' x2='-43.322500000000005' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-86.64500000000001' x2='0.0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='43.322500000000005' y1='-86.64500000000001' x2='43.322500000000005' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-77.9805 86.64500000000001,77.9805 -86.64500000000001,77.9805' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 400.0)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?1</text></g>
+<g transform='translate(400.0, 400.0)'>
+<polygon points='5.3054760956061216e-15,-86.64500000000001 82.40429185439359,-26.77477747761732 50.92865318488134,70.09727747761733 -50.928653184881334,70.09727747761733 -82.40429185439359,-26.77477747761731' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 400.0)'>
+<rect x='-86.64500000000001' y='-86.64500000000001' width='173.29000000000002' height='173.29000000000002' fill='none' stroke='#000000' stroke-width='2.2'/>
+<polygon points='5.3054760956061216e-15,-86.64500000000001 82.40429185439359,-26.77477747761732 50.92865318488134,70.09727747761733 -50.928653184881334,70.09727747761733 -82.40429185439359,-26.77477747761731' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 666.7)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?2</text></g>
+<g transform='translate(400.0, 666.7)'>
+<line x1='-86.64500000000001' y1='-86.64500000000001' x2='86.64500000000001' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='86.64500000000001' y1='-86.64500000000001' x2='-86.64500000000001' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 666.7)'>
+<polygon points='0,-86.64500000000001 86.64500000000001,0 0,86.64500000000001 -86.64500000000001,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-86.64500000000001' y1='-86.64500000000001' x2='86.64500000000001' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='86.64500000000001' y1='-86.64500000000001' x2='-86.64500000000001' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<polygon points='0,-60.0 60.0,0 0,60.0 -60.0,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<ellipse cx='0' cy='0' rx='60.0' ry='42.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<polygon points='0,-60.0 60.0,0 0,60.0 -60.0,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<polygon points='0,-60.0 60.0,0 0,60.0 -60.0,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>",d,"Pola: setiap baris, kiri + tengah digabung (overlay) = kanan. Baris 1: lines_v+triangle=lines_v+triangle, Baris 2: ?1+pentagon=square+pentagon jadi ?1=square, Baris 3: ?2+x_cross=diamond+x_cross jadi ?2=diamond",0,0,0,0,sedang,overlay-grid-3x3
+TIU-917,917,Figural - Grid 3x3 Overlay (2 kosong) - Variasi,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<g transform='translate(133.3, 133.3)'>
+<circle cx='0' cy='0' r='86.64500000000001' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 133.3)'>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 133.3)'>
+<circle cx='0' cy='0' r='86.64500000000001' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 400.0)'>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 400.0)'>
+<polygon points='5.3054760956061216e-15,-86.64500000000001 82.40429185439359,-26.77477747761732 50.92865318488134,70.09727747761733 -50.928653184881334,70.09727747761733 -82.40429185439359,-26.77477747761731' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 400.0)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?1</text></g>
+<g transform='translate(133.3, 666.7)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?2</text></g>
+<g transform='translate(400.0, 666.7)'>
+<polygon points='0,-77.9805 86.64500000000001,77.9805 -86.64500000000001,77.9805' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 666.7)'>
+<line x1='-86.64500000000001' y1='-86.64500000000001' x2='86.64500000000001' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='86.64500000000001' y1='-86.64500000000001' x2='-86.64500000000001' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-77.9805 86.64500000000001,77.9805 -86.64500000000001,77.9805' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<polygon points='3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<circle cx='0' cy='0' r='60.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<polygon points='3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<ellipse cx='0' cy='0' rx='60.0' ry='42.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-30.0' y1='-60.0' x2='-30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-60.0' x2='0.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='30.0' y1='-60.0' x2='30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='-60.0' x2='60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='60.0' y1='-60.0' x2='-60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<polygon points='3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-60.0' y1='-60.0' x2='60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='60.0' y1='-60.0' x2='-60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-60.0' y1='-60.0' x2='60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='60.0' y1='-60.0' x2='-60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>",d,"Pola: setiap baris, kiri + tengah digabung (overlay) = kanan. Baris 1: circle+line_h=circle+line_h, Baris 2: line_v+pentagon=?1 jadi ?1=line_v+pentagon, Baris 3: ?2+triangle=x_cross+triangle jadi ?2=x_cross",0,0,0,0,sedang,overlay-grid-3x3
+TIU-918,918,Figural - Grid 3x3 Overlay (2 kosong) - Variasi,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<g transform='translate(133.3, 133.3)'>
+<line x1='-43.322500000000005' y1='-86.64500000000001' x2='-43.322500000000005' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-86.64500000000001' x2='0.0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='43.322500000000005' y1='-86.64500000000001' x2='43.322500000000005' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 133.3)'>
+<circle cx='0' cy='0' r='86.64500000000001' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 133.3)'>
+<line x1='-43.322500000000005' y1='-86.64500000000001' x2='-43.322500000000005' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-86.64500000000001' x2='0.0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='43.322500000000005' y1='-86.64500000000001' x2='43.322500000000005' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<circle cx='0' cy='0' r='86.64500000000001' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 400.0)'>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 400.0)'>
+<polygon points='0,-86.64500000000001 86.64500000000001,0 0,86.64500000000001 -86.64500000000001,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 400.0)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?1</text></g>
+<g transform='translate(133.3, 666.7)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?2</text></g>
+<g transform='translate(400.0, 666.7)'>
+<rect x='-86.64500000000001' y='-86.64500000000001' width='173.29000000000002' height='173.29000000000002' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 666.7)'>
+<polygon points='0,-77.9805 86.64500000000001,77.9805 -86.64500000000001,77.9805' fill='none' stroke='#000000' stroke-width='2.2'/>
+<rect x='-86.64500000000001' y='-86.64500000000001' width='173.29000000000002' height='173.29000000000002' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-60.0 60.0,0 0,60.0 -60.0,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<ellipse cx='0' cy='0' rx='60.0' ry='42.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-30.0' y1='-60.0' x2='-30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-60.0' x2='0.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='30.0' y1='-60.0' x2='30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-60.0 60.0,0 0,60.0 -60.0,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-60.0' y1='-60.0' x2='60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='60.0' y1='-60.0' x2='-60.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<polygon points='0,-60.0 60.0,0 0,60.0 -60.0,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<polygon points='3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>",b,"Pola: setiap baris, kiri + tengah digabung (overlay) = kanan. Baris 1: lines_v+circle=lines_v+circle, Baris 2: line_v+diamond=?1 jadi ?1=line_v+diamond, Baris 3: ?2+square=triangle+square jadi ?2=triangle",0,0,0,0,sedang,overlay-grid-3x3
+TIU-919,919,Figural - Grid 3x3 Overlay (2 kosong) - Variasi,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<g transform='translate(133.3, 133.3)'>
+<polygon points='0,-86.64500000000001 86.64500000000001,0 0,86.64500000000001 -86.64500000000001,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 133.3)'>
+<line x1='-43.322500000000005' y1='-86.64500000000001' x2='-43.322500000000005' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-86.64500000000001' x2='0.0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='43.322500000000005' y1='-86.64500000000001' x2='43.322500000000005' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 133.3)'>
+<polygon points='0,-86.64500000000001 86.64500000000001,0 0,86.64500000000001 -86.64500000000001,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-43.322500000000005' y1='-86.64500000000001' x2='-43.322500000000005' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-86.64500000000001' x2='0.0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='43.322500000000005' y1='-86.64500000000001' x2='43.322500000000005' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 400.0)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?1</text></g>
+<g transform='translate(400.0, 400.0)'>
+<polygon points='5.3054760956061216e-15,-86.64500000000001 82.40429185439359,-26.77477747761732 50.92865318488134,70.09727747761733 -50.928653184881334,70.09727747761733 -82.40429185439359,-26.77477747761731' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 400.0)'>
+<ellipse cx='0' cy='0' rx='86.64500000000001' ry='60.651500000000006' fill='none' stroke='#000000' stroke-width='2.2'/>
+<polygon points='5.3054760956061216e-15,-86.64500000000001 82.40429185439359,-26.77477747761732 50.92865318488134,70.09727747761733 -50.928653184881334,70.09727747761733 -82.40429185439359,-26.77477747761731' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 666.7)'>
+<rect x='-86.64500000000001' y='-86.64500000000001' width='173.29000000000002' height='173.29000000000002' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 666.7)'>
+<polygon points='0,-77.9805 86.64500000000001,77.9805 -86.64500000000001,77.9805' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 666.7)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?2</text></g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<polygon points='3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<polygon points='3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836' fill='none' stroke='#000000' stroke-width='2.2'/>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-30.0' y1='-60.0' x2='-30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-60.0' x2='0.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='30.0' y1='-60.0' x2='30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-60.0' y1='0' x2='60.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='0' y1='-60.0' x2='0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<circle cx='0' cy='0' r='60.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<ellipse cx='0' cy='0' rx='60.0' ry='42.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<polygon points='0,-60.0 60.0,0 0,60.0 -60.0,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<ellipse cx='0' cy='0' rx='60.0' ry='42.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<ellipse cx='0' cy='0' rx='60.0' ry='42.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>",e,"Pola: setiap baris, kiri + tengah digabung (overlay) = kanan. Baris 1: diamond+lines_v=diamond+lines_v, Baris 2: ?1+pentagon=ellipse+pentagon jadi ?1=ellipse, Baris 3: square+triangle=?2 jadi ?2=square+triangle",0,0,0,0,sedang,overlay-grid-3x3
+TIU-920,920,Figural - Grid 3x3 Overlay (2 kosong) - Variasi,"Apa isian yang tepat untuk melengkapi pola ini ?
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' width='100%' height='100%'>
+<rect x='0' y='0' width='800' height='800' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='0' y1='266.6' x2='800' y2='266.6' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='266.6' y1='0' x2='266.6' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='0' y1='533.2' x2='800' y2='533.2' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<line x1='533.2' y1='0' x2='533.2' y2='800' stroke='#999' stroke-width='1' stroke-dasharray='4,3'/>
+<g transform='translate(133.3, 133.3)'>
+<circle cx='0' cy='0' r='86.64500000000001' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 133.3)'>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 133.3)'>
+<circle cx='0' cy='0' r='86.64500000000001' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-86.64500000000001' y1='0' x2='86.64500000000001' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-86.64500000000001' x2='0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 400.0)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?1</text></g>
+<g transform='translate(400.0, 400.0)'>
+<polygon points='0,-77.9805 86.64500000000001,77.9805 -86.64500000000001,77.9805' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 400.0)'>
+<line x1='-43.322500000000005' y1='-86.64500000000001' x2='-43.322500000000005' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-86.64500000000001' x2='0.0' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<line x1='43.322500000000005' y1='-86.64500000000001' x2='43.322500000000005' y2='86.64500000000001' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-77.9805 86.64500000000001,77.9805 -86.64500000000001,77.9805' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(133.3, 666.7)'>
+<rect x='-86.64500000000001' y='-86.64500000000001' width='173.29000000000002' height='173.29000000000002' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(400.0, 666.7)'>
+<polygon points='5.3054760956061216e-15,-86.64500000000001 82.40429185439359,-26.77477747761732 50.92865318488134,70.09727747761733 -50.928653184881334,70.09727747761733 -82.40429185439359,-26.77477747761731' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(666.7, 666.7)'><text x='0' y='28' font-size='96' text-anchor='middle' fill='#aaa' font-weight='bold'>?2</text></g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-30.0' y1='-60.0' x2='-30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-60.0' x2='0.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='30.0' y1='-60.0' x2='30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<polygon points='3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-30.0' y1='-60.0' x2='-30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-60.0' x2='0.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='30.0' y1='-60.0' x2='30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<line x1='-30.0' y1='-60.0' x2='-30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-60.0' x2='0.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='30.0' y1='-60.0' x2='30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<ellipse cx='0' cy='0' rx='60.0' ry='42.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<ellipse cx='0' cy='0' rx='60.0' ry='42.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<ellipse cx='0' cy='0' rx='60.0' ry='42.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<line x1='-30.0' y1='-60.0' x2='-30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0.0' y1='-60.0' x2='0.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='30.0' y1='-60.0' x2='30.0' y2='60.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<polygon points='0,-60.0 60.0,0 0,60.0 -60.0,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='1' y='1' width='398' height='398' fill='none' stroke='#333' stroke-width='2'/>
+<line x1='200.0' y1='10' x2='200.0' y2='380' stroke='#ccc' stroke-width='1' stroke-dasharray='3,2'/>
+<text x='100.0' y='392' font-size='11' text-anchor='middle' fill='#888'>1</text>
+<text x='300.0' y='392' font-size='11' text-anchor='middle' fill='#888'>2</text>
+<g transform='translate(100.0, 180.0)'>
+<polygon points='0,-54.0 60.0,54.0 -60.0,54.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+<g transform='translate(300.0, 180.0)'>
+<rect x='-60.0' y='-60.0' width='120.0' height='120.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<polygon points='3.67394039744206e-15,-60.0 57.06339097770921,-18.541019662496844 35.26711513754839,48.54101966249685 -35.26711513754838,48.54101966249685 -57.06339097770922,-18.541019662496836' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>",a,"Pola: setiap baris, kiri + tengah digabung (overlay) = kanan. Baris 1: circle+cross=circle+cross, Baris 2: ?1+triangle=lines_v+triangle jadi ?1=lines_v, Baris 3: square+pentagon=?2 jadi ?2=square+pentagon",0,0,0,0,sedang,overlay-grid-3x3

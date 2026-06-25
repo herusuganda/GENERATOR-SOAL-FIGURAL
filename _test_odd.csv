@@ -1,0 +1,35 @@
+kode,fraktal,topik,pertanyaan,pilihan_a,pilihan_b,pilihan_c,pilihan_d,pilihan_e,kunci_jawaban,pembahasan,pattern_atas,pattern_kanan,pattern_bawah,pattern_kiri,difficulty,shape_type
+TIU-X01,901,Figural - Cari Pola Berbeda (Odd One Out),"Diantara lima pilihan gambar yang disajikan, carilah satu gambar yang TIDAK memiliki kesamaan pola dengan empat gambar lain!","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='7' y='7' width='386' height='386' fill='none' stroke='#888' stroke-width='2'/>
+<g transform='translate(200.0, 185.0)'>
+<circle cx='0' cy='0' r='70.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-70.0 70.0,0 0,70.0 -70.0,0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='7' y='7' width='386' height='386' fill='none' stroke='#888' stroke-width='2'/>
+<g transform='translate(200.0, 185.0)'>
+<line x1='-70.0' y1='0' x2='70.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-70.0' x2='0' y2='70.0' stroke='#000000' stroke-width='2.2'/>
+<polygon points='0,-63.0 70.0,63.0 -70.0,63.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='7' y='7' width='386' height='386' fill='none' stroke='#888' stroke-width='2'/>
+<g transform='translate(200.0, 185.0)'>
+<circle cx='0' cy='0' r='70.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-70.0' y1='0' x2='70.0' y2='0' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-70.0' x2='0' y2='70.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='7' y='7' width='386' height='386' fill='none' stroke='#888' stroke-width='2'/>
+<g transform='translate(200.0, 185.0)'>
+<circle cx='0' cy='0' r='70.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='-70.0' y1='-70.0' x2='70.0' y2='70.0' stroke='#000000' stroke-width='2.2'/>
+<line x1='70.0' y1='-70.0' x2='-70.0' y2='70.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>","<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' width='100%' height='100%'>
+<rect x='7' y='7' width='386' height='386' fill='none' stroke='#888' stroke-width='2'/>
+<g transform='translate(200.0, 185.0)'>
+<circle cx='0' cy='0' r='70.0' fill='none' stroke='#000000' stroke-width='2.2'/>
+<line x1='0' y1='-70.0' x2='0' y2='70.0' stroke='#000000' stroke-width='2.2'/>
+</g>
+</svg>",b,4 gambar adalah overlay dari circle dengan shape lain. Gambar B (cross+triangle) tidak mengandung circle.,0,0,0,0,sedang,odd-one-out

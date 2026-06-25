@@ -1,0 +1,112 @@
+[
+  {
+    "kode": "TIU-101",
+    "fraktal": "101",
+    "topik": "Figural - Pola Pengisian Simbol",
+    "narasi_soal": "Perhatikan pola tiga kotak figural berikut. Manakah kotak ke-4 yang melanjutkan pola tersebut?",
+    "frames": [
+      {"row1": {"shape": "heart", "cells": [0,0,0]}, "row2": {"shape": "diamond", "cells": [0,0,0]}, "row3": {"shape": "cross", "cells": [1,1,1]}},
+      {"row1": {"shape": "heart", "cells": [1,0,0]}, "row2": {"shape": "diamond", "cells": [0,0,0]}, "row3": {"shape": "cross", "cells": [1,1,0]}},
+      {"row1": {"shape": "heart", "cells": [1,1,0]}, "row2": {"shape": "diamond", "cells": [0,0,0]}, "row3": {"shape": "cross", "cells": [1,0,0]}}
+    ],
+    "pilihan": {
+      "a": {"row1": {"shape": "heart", "cells": [1,1,1]}, "row2": {"shape": "diamond", "cells": [0,0,0]}, "row3": {"shape": "cross", "cells": [1,0,0]}},
+      "b": {"row1": {"shape": "heart", "cells": [1,1,0]}, "row2": {"shape": "diamond", "cells": [0,1,0]}, "row3": {"shape": "cross", "cells": [1,1,1]}},
+      "c": {"row1": {"shape": "heart", "cells": [1,1,0]}, "row2": {"shape": "diamond", "cells": [1,0,0]}, "row3": {"shape": "cross", "cells": [1,1,1]}},
+      "d": {"row1": {"shape": "heart", "cells": [1,1,0]}, "row2": {"shape": "diamond", "cells": [0,1,0]}, "row3": {"shape": "cross", "cells": [1,1,1]}},
+      "e": {"row1": {"shape": "heart", "cells": [1,1,0]}, "row2": {"shape": "diamond", "cells": [0,0,0]}, "row3": {"shape": "cross", "cells": [1,1,1]}}
+    },
+    "kunci_jawaban": "a",
+    "pembahasan": "Baris hati bertambah 1 terisi tiap kotak dari kiri. Baris wajik selalu kosong. Baris salib berkurang 1 terisi tiap kotak, sisa di kiri. Kotak ke-4: hati penuh, wajik kosong, salib 1 terisi di kiri = opsi A.",
+    "difficulty": "sedang",
+    "shape_type": "custom-symbol"
+  },
+  {
+    "kode": "TIU-102",
+    "fraktal": "102",
+    "topik": "Figural - Pola Pengisian Simbol",
+    "narasi_soal": "Perhatikan pola tiga kotak figural berikut. Manakah kotak ke-4 yang melanjutkan pola tersebut?",
+    "frames": [
+      {"row1": {"shape": "square", "cells": [1,0,0]}, "row2": {"shape": "circle", "cells": [0,0,0]}, "row3": {"shape": "star", "cells": [0,0,1]}},
+      {"row1": {"shape": "square", "cells": [1,1,0]}, "row2": {"shape": "circle", "cells": [0,0,0]}, "row3": {"shape": "star", "cells": [0,1,1]}},
+      {"row1": {"shape": "square", "cells": [1,1,1]}, "row2": {"shape": "circle", "cells": [0,0,0]}, "row3": {"shape": "star", "cells": [1,1,1]}}
+    ],
+    "pilihan": {
+      "a": {"row1": {"shape": "square", "cells": [0,0,0]}, "row2": {"shape": "circle", "cells": [0,0,0]}, "row3": {"shape": "star", "cells": [1,1,1]}},
+      "b": {"row1": {"shape": "square", "cells": [1,1,1]}, "row2": {"shape": "circle", "cells": [1,0,0]}, "row3": {"shape": "star", "cells": [1,1,1]}},
+      "c": {"row1": {"shape": "square", "cells": [1,1,1]}, "row2": {"shape": "circle", "cells": [0,0,0]}, "row3": {"shape": "star", "cells": [0,0,0]}},
+      "d": {"row1": {"shape": "square", "cells": [0,0,0]}, "row2": {"shape": "circle", "cells": [0,0,0]}, "row3": {"shape": "star", "cells": [0,0,0]}},
+      "e": {"row1": {"shape": "square", "cells": [1,0,1]}, "row2": {"shape": "circle", "cells": [0,1,0]}, "row3": {"shape": "star", "cells": [1,0,1]}}
+    },
+    "kunci_jawaban": "d",
+    "pembahasan": "Pola sudah mencapai titik balik: setelah kotak 3 penuh (semua terisi di baris kotak & bintang), kotak ke-4 mengulang dari kosong (reset). Baris lingkaran selalu kosong. Jawaban: D (semua kosong).",
+    "difficulty": "sedang",
+    "shape_type": "square"
+  },
+  {
+    "kode": "TIU-103",
+    "fraktal": "103",
+    "topik": "Figural - Pola Pengisian Simbol",
+    "narasi_soal": "Perhatikan pola tiga kotak figural berikut. Manakah kotak ke-4 yang melanjutkan pola tersebut?",
+    "frames": [
+      {"row1": {"shape": "triangle", "cells": [1,1,1]}, "row2": {"shape": "arrow", "cells": [1,0,0]}, "row3": {"shape": "diamond", "cells": [0,0,0]}},
+      {"row1": {"shape": "triangle", "cells": [0,1,1]}, "row2": {"shape": "arrow", "cells": [1,1,0]}, "row3": {"shape": "diamond", "cells": [0,0,0]}},
+      {"row1": {"shape": "triangle", "cells": [0,0,1]}, "row2": {"shape": "arrow", "cells": [1,1,1]}, "row3": {"shape": "diamond", "cells": [0,0,0]}}
+    ],
+    "pilihan": {
+      "a": {"row1": {"shape": "triangle", "cells": [0,0,0]}, "row2": {"shape": "arrow", "cells": [1,1,1]}, "row3": {"shape": "diamond", "cells": [0,0,0]}},
+      "b": {"row1": {"shape": "triangle", "cells": [1,1,1]}, "row2": {"shape": "arrow", "cells": [0,0,0]}, "row3": {"shape": "diamond", "cells": [0,0,0]}},
+      "c": {"row1": {"shape": "triangle", "cells": [0,0,0]}, "row2": {"shape": "arrow", "cells": [1,1,0]}, "row3": {"shape": "diamond", "cells": [1,0,0]}},
+      "d": {"row1": {"shape": "triangle", "cells": [0,0,0]}, "row2": {"shape": "arrow", "cells": [1,1,1]}, "row3": {"shape": "diamond", "cells": [1,0,0]}},
+      "e": {"row1": {"shape": "triangle", "cells": [1,0,0]}, "row2": {"shape": "arrow", "cells": [1,1,1]}, "row3": {"shape": "diamond", "cells": [0,0,0]}}
+    },
+    "kunci_jawaban": "a",
+    "pembahasan": "Baris segitiga kehilangan 1 isian dari kiri tiap kotak (3->2->1->0). Baris panah bertambah 1 isian dari kiri tiap kotak (1->2->3, sudah penuh di kotak 3, tetap penuh). Baris wajik selalu kosong. Jawaban: A.",
+    "difficulty": "sulit",
+    "shape_type": "triangle"
+  },
+  {
+    "kode": "TIU-104",
+    "fraktal": "104",
+    "topik": "Figural - Pola Pengisian Simbol",
+    "narasi_soal": "Perhatikan pola tiga kotak figural berikut. Manakah kotak ke-4 yang melanjutkan pola tersebut?",
+    "frames": [
+      {"row1": {"shape": "circle", "cells": [1,0,1]}, "row2": {"shape": "square", "cells": [0,1,0]}, "row3": {"shape": "heart", "cells": [1,0,1]}},
+      {"row1": {"shape": "circle", "cells": [0,1,0]}, "row2": {"shape": "square", "cells": [1,0,1]}, "row3": {"shape": "heart", "cells": [0,1,0]}},
+      {"row1": {"shape": "circle", "cells": [1,0,1]}, "row2": {"shape": "square", "cells": [0,1,0]}, "row3": {"shape": "heart", "cells": [1,0,1]}}
+    ],
+    "pilihan": {
+      "a": {"row1": {"shape": "circle", "cells": [1,0,1]}, "row2": {"shape": "square", "cells": [0,1,0]}, "row3": {"shape": "heart", "cells": [1,0,1]}},
+      "b": {"row1": {"shape": "circle", "cells": [0,1,0]}, "row2": {"shape": "square", "cells": [1,0,1]}, "row3": {"shape": "heart", "cells": [0,1,0]}},
+      "c": {"row1": {"shape": "circle", "cells": [1,1,1]}, "row2": {"shape": "square", "cells": [1,1,1]}, "row3": {"shape": "heart", "cells": [1,1,1]}},
+      "d": {"row1": {"shape": "circle", "cells": [0,0,0]}, "row2": {"shape": "square", "cells": [0,0,0]}, "row3": {"shape": "heart", "cells": [0,0,0]}},
+      "e": {"row1": {"shape": "circle", "cells": [1,0,0]}, "row2": {"shape": "square", "cells": [0,1,1]}, "row3": {"shape": "heart", "cells": [1,0,0]}}
+    },
+    "kunci_jawaban": "b",
+    "pembahasan": "Pola berselang-seling (alternating) antara dua konfigurasi setiap kotak: ganjil = pola X, genap = pola Y. Kotak 1 dan 3 identik (pola X), maka kotak ke-4 (genap) harus sama dengan kotak 2 (pola Y). Jawaban: B.",
+    "difficulty": "sulit",
+    "shape_type": "circle"
+  },
+  {
+    "kode": "TIU-105",
+    "fraktal": "105",
+    "topik": "Figural - Pola Pengisian Simbol",
+    "narasi_soal": "Perhatikan pola tiga kotak figural berikut. Manakah kotak ke-4 yang melanjutkan pola tersebut?",
+    "frames": [
+      {"row1": {"shape": "star", "cells": [1,1,0]}, "row2": {"shape": "triangle", "cells": [0,0,0]}, "row3": {"shape": "arrow", "cells": [0,1,1]}},
+      {"row1": {"shape": "star", "cells": [1,0,0]}, "row2": {"shape": "triangle", "cells": [0,0,0]}, "row3": {"shape": "arrow", "cells": [0,0,1]}},
+      {"row1": {"shape": "star", "cells": [0,0,0]}, "row2": {"shape": "triangle", "cells": [0,0,0]}, "row3": {"shape": "arrow", "cells": [0,0,0]}}
+    ],
+    "pilihan": {
+      "a": {"row1": {"shape": "star", "cells": [1,1,1]}, "row2": {"shape": "triangle", "cells": [0,0,0]}, "row3": {"shape": "arrow", "cells": [1,1,1]}},
+      "b": {"row1": {"shape": "star", "cells": [0,0,0]}, "row2": {"shape": "triangle", "cells": [1,0,0]}, "row3": {"shape": "arrow", "cells": [0,0,0]}},
+      "c": {"row1": {"shape": "star", "cells": [0,0,0]}, "row2": {"shape": "triangle", "cells": [0,0,0]}, "row3": {"shape": "arrow", "cells": [0,0,0]}},
+      "d": {"row1": {"shape": "star", "cells": [1,1,1]}, "row2": {"shape": "triangle", "cells": [0,0,0]}, "row3": {"shape": "arrow", "cells": [0,0,0]}},
+      "e": {"row1": {"shape": "star", "cells": [0,0,1]}, "row2": {"shape": "triangle", "cells": [0,0,0]}, "row3": {"shape": "arrow", "cells": [0,0,0]}}
+    },
+    "kunci_jawaban": "c",
+    "pembahasan": "Baris bintang dan baris panah sama-sama berkurang 1 terisi tiap kotak, hingga kotak 3 sudah kosong semua. Baris segitiga selalu kosong. Karena sudah mencapai nol di kotak 3, kotak ke-4 tetap kosong semua. Jawaban: C.",
+    "difficulty": "mudah",
+    "shape_type": "star"
+  }
+]

@@ -1,0 +1,2418 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="csrf-token" content="oWl65NRbSSr208SuLNQOw5TmjM7yghwFWP2Xhpl7">
+        <title>Ujian - SOAL FIGURAL 5</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+        <link href="http://127.0.0.1:8000/css/bootstrap.min.css" rel="stylesheet">
+        <link href="http://127.0.0.1:8000/css/bootstrap-icons.css" rel="stylesheet">
+        <link href="http://127.0.0.1:8000/css/magnific-popup.css" rel="stylesheet">
+        <link href="http://127.0.0.1:8000/css/tooplate-waso-strategy.css" rel="stylesheet">
+        <link rel="stylesheet" href="http://127.0.0.1:8000/katex/katex.min.css">
+
+        <style>
+            /* ======== EXAM FULLSCREEN LAYOUT — LIGHT THEME ======== */
+            * { box-sizing: border-box; }
+
+            html, body {
+                margin: 0;
+                padding: 0;
+                height: 100%;
+                overflow: hidden;
+                font-family: 'DM Sans', sans-serif;
+                background: #f8f9fa;
+                color: #1e293b;
+            }
+
+            /* Exam wrapper — fills entire viewport */
+            .exam-wrapper {
+                display: flex;
+                flex-direction: column;
+                height: 100vh;
+                width: 100vw;
+                overflow: hidden;
+            }
+
+            /* Top bar — clean white with subtle shadow */
+            .exam-topbar {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                padding: 8px 24px;
+                background: #ffffff;
+                border-bottom: 1px solid #e2e8f0;
+                box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+                flex-shrink: 0;
+                min-height: 52px;
+                z-index: 100;
+            }
+
+            .exam-topbar .exam-title {
+                font-size: 0.95rem;
+                font-weight: 600;
+                color: #1e293b;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+            }
+
+            .exam-topbar .exam-title .exam-badge {
+                background: linear-gradient(135deg, #2563eb, #1d4ed8);
+                color: #ffffff;
+                font-size: 0.7rem;
+                font-weight: 700;
+                padding: 3px 10px;
+                border-radius: 20px;
+                text-transform: uppercase;
+                letter-spacing: 0.5px;
+            }
+
+            .exam-topbar .exam-timer {
+                font-size: 1.5rem;
+                font-weight: 700;
+                color: #dc2626;
+                font-variant-numeric: tabular-nums;
+                letter-spacing: 2px;
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                animation: pulse-glow 2s ease-in-out infinite;
+            }
+
+            .exam-topbar .exam-timer .timer-icon {
+                font-size: 1.2rem;
+            }
+
+            @keyframes pulse-glow {
+                0%, 100% { text-shadow: 0 0 6px rgba(220, 38, 38, 0.15); }
+                50% { text-shadow: 0 0 12px rgba(220, 38, 38, 0.3); }
+            }
+
+            .exam-topbar .exam-actions {
+                display: flex;
+                align-items: center;
+                gap: 12px;
+            }
+
+            .btn-fullscreen-toggle {
+                background: #f1f5f9;
+                border: 1px solid #cbd5e1;
+                color: #475569;
+                padding: 6px 12px;
+                border-radius: 8px;
+                font-size: 0.8rem;
+                cursor: pointer;
+                transition: all 0.2s;
+            }
+
+            .btn-fullscreen-toggle:hover {
+                background: #e2e8f0;
+                color: #1e293b;
+            }
+
+            .btn-selesai {
+                background: linear-gradient(135deg, #ef4444, #dc2626);
+                color: white;
+                border: none;
+                padding: 8px 20px;
+                border-radius: 8px;
+                font-size: 0.85rem;
+                font-weight: 600;
+                cursor: pointer;
+                transition: all 0.2s;
+                display: flex;
+                align-items: center;
+                gap: 6px;
+            }
+
+            .btn-selesai:hover {
+                background: linear-gradient(135deg, #dc2626, #b91c1c);
+                transform: translateY(-1px);
+                box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3);
+            }
+
+            /* Main exam body */
+            .exam-body {
+                flex: 1;
+                display: flex;
+                overflow: hidden;
+                min-height: 0;
+            }
+
+            /* Soal area — takes most space */
+            .exam-content {
+                flex: 1;
+                overflow-y: auto;
+                padding: 24px 32px;
+                min-height: 0;
+                background: #f8f9fa;
+            }
+
+            /* Scrollbar styling */
+            .exam-content::-webkit-scrollbar {
+                width: 6px;
+            }
+            .exam-content::-webkit-scrollbar-track {
+                background: transparent;
+            }
+            .exam-content::-webkit-scrollbar-thumb {
+                background: #cbd5e1;
+                border-radius: 3px;
+            }
+            .exam-content::-webkit-scrollbar-thumb:hover {
+                background: #94a3b8;
+            }
+
+            /* Sidebar navigasi soal */
+            .exam-sidebar {
+                width: 260px;
+                background: #ffffff;
+                border-left: 1px solid #e2e8f0;
+                padding: 20px 16px;
+                overflow-y: auto;
+                flex-shrink: 0;
+                display: flex;
+                flex-direction: column;
+            }
+
+            .exam-sidebar .sidebar-title {
+                font-size: 0.8rem;
+                font-weight: 600;
+                color: #64748b;
+                text-transform: uppercase;
+                letter-spacing: 1px;
+                margin-bottom: 16px;
+                padding-bottom: 10px;
+                border-bottom: 1px solid #e2e8f0;
+            }
+
+            .exam-sidebar .nav-soal-grid {
+                display: grid;
+                grid-template-columns: repeat(5, 1fr);
+                gap: 6px;
+                flex: 1;
+                align-content: start;
+            }
+
+            .exam-sidebar .nav-soal-grid .btn-nav-soal {
+                aspect-ratio: 1;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border-radius: 8px;
+                font-size: 0.8rem;
+                font-weight: 600;
+                cursor: pointer;
+                border: 2px solid transparent;
+                transition: all 0.15s;
+            }
+
+            .exam-sidebar .btn-nav-soal.unanswered {
+                background: #f1f5f9;
+                color: #94a3b8;
+                border-color: #e2e8f0;
+            }
+
+            .exam-sidebar .btn-nav-soal.answered {
+                background: #dcfce7;
+                color: #16a34a;
+                border-color: #86efac;
+            }
+
+            .exam-sidebar .btn-nav-soal.current {
+                background: #dbeafe;
+                color: #2563eb;
+                border-color: #2563eb;
+                box-shadow: 0 0 10px rgba(37, 99, 235, 0.2);
+                transform: scale(1.05);
+            }
+
+            .exam-sidebar .btn-nav-soal:hover {
+                transform: scale(1.08);
+                border-color: #94a3b8;
+            }
+
+            .exam-sidebar .sidebar-stats {
+                margin-top: auto;
+                padding-top: 16px;
+                border-top: 1px solid #e2e8f0;
+                font-size: 0.78rem;
+                color: #64748b;
+            }
+
+            .exam-sidebar .sidebar-stats .stat-row {
+                display: flex;
+                justify-content: space-between;
+                margin-bottom: 6px;
+            }
+
+            .exam-sidebar .sidebar-stats .stat-value {
+                color: #1e293b;
+                font-weight: 600;
+            }
+
+            /* Soal card — clean white */
+            .soal-card {
+                background: #ffffff;
+                border: 1px solid #e2e8f0;
+                padding: 28px;
+                border-radius: 16px;
+                margin-bottom: 20px;
+                color: #1e293b;
+                box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+            }
+
+            .soal-card h5 {
+                color: #2563eb;
+                font-weight: 700;
+                font-size: 0.85rem;
+                text-transform: uppercase;
+                letter-spacing: 1px;
+                margin-bottom: 16px;
+            }
+
+            .soal-card p,
+            .soal-card .pertanyaan-text {
+                font-size: 1rem;
+                line-height: 1.75;
+                color: #334155;
+            }
+
+            .soal-card img {
+                max-width: 100%;
+                border-radius: 8px;
+            }
+
+            .soal-card svg {
+                max-height: 120px;
+                max-width: 100%;
+                height: auto;
+                width: auto;
+            }
+
+            /* Option buttons — light theme */
+            .option-btn {
+                width: 100%;
+                text-align: left;
+                padding: 14px 18px;
+                margin: 6px 0;
+                border: 2px solid #e2e8f0;
+                border-radius: 12px;
+                background: #ffffff;
+                color: #334155;
+                font-size: 0.95rem;
+                transition: all 0.2s;
+                cursor: pointer;
+            }
+
+            .option-btn:hover {
+                background: #f1f5f9;
+                border-color: #2563eb;
+                color: #1e293b;
+                transform: translateX(4px);
+            }
+
+            .option-btn.selected {
+                background: #eff6ff;
+                border-color: #2563eb;
+                color: #1d4ed8;
+                box-shadow: 0 0 12px rgba(37, 99, 235, 0.1);
+            }
+
+            .option-btn.correct {
+                background: #f0fdf4;
+                border-color: #22c55e;
+                color: #16a34a;
+            }
+
+            .option-btn.wrong {
+                background: #fef2f2;
+                border-color: #ef4444;
+                color: #dc2626;
+            }
+
+            .option-row-figural {
+                display: grid;
+                grid-template-columns: repeat(5, minmax(0, 1fr));
+                gap: 10px;
+                align-items: stretch;
+            }
+
+            .option-btn-figural {
+                width: 100%;
+                min-width: 0;
+                margin: 0;
+                text-align: center;
+                padding: 10px 8px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+            }
+
+            .option-btn-figural svg {
+                display: block;
+                margin: 4px auto 0;
+                width: 100%;
+                max-width: 130px;
+                max-height: 110px;
+                height: auto;
+            }
+
+            .option-btn-figural:hover {
+                transform: translateY(-2px);
+            }
+
+            .figural-frame-box {
+                background: #f8f9fa;
+                border: 1px solid #dee2e6;
+                border-radius: 12px;
+                padding: 16px;
+            }
+
+            .figural-frame-box svg {
+                max-width: 280px;
+                width: 100%;
+                height: auto;
+                display: block;
+                margin: 0 auto;
+            }
+
+            /*
+             * Pertanyaan figural hasil CSV yang berisi lebih dari 6 SVG.
+             * Ukuran SVG normal dibatasi 120 x 120 px, sehingga matriks
+             * dengan lebih dari 6 objek menjadi 360 x 360 px (3x).
+             */
+            .figural-question-large {
+                width: min(100%, 360px);
+                min-height: 360px;
+                margin-left: auto;
+                margin-right: auto;
+                padding: 16px;
+                overflow: auto;
+                border: 1px solid #dee2e6;
+                border-radius: 12px;
+                background: #f8f9fa;
+            }
+
+            .figural-question-large > .figural-soal,
+            .figural-question-large > .figural-frame-box {
+                width: 100%;
+                min-height: 100%;
+            }
+
+            .soal-card .figural-question-large svg {
+                display: block;
+                width: 360px;
+                height: 360px;
+                max-width: 100%;
+                max-height: 360px;
+                margin: 0 auto;
+            }
+
+            /* Navigation buttons */
+            .exam-nav-buttons {
+                display: flex;
+                justify-content: space-between;
+                margin-top: 20px;
+                padding-top: 16px;
+                border-top: 1px solid #e2e8f0;
+            }
+
+            .btn-nav {
+                padding: 10px 24px;
+                border-radius: 10px;
+                font-size: 0.85rem;
+                font-weight: 600;
+                cursor: pointer;
+                border: 2px solid #e2e8f0;
+                background: #ffffff;
+                color: #64748b;
+                transition: all 0.2s;
+            }
+
+            .btn-nav:hover {
+                background: #f1f5f9;
+                border-color: #94a3b8;
+                color: #1e293b;
+            }
+
+            .btn-nav-next {
+                background: #2563eb;
+                border-color: #2563eb;
+                color: #ffffff;
+            }
+
+            .btn-nav-next:hover {
+                background: #1d4ed8;
+                border-color: #1d4ed8;
+                box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+            }
+
+            /* Fullscreen entry overlay */
+            .fullscreen-overlay {
+                position: fixed;
+                top: 0; left: 0;
+                width: 100%; height: 100%;
+                background: rgba(255, 255, 255, 0.96);
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                z-index: 9999;
+                backdrop-filter: blur(8px);
+            }
+
+            .fullscreen-overlay .overlay-icon {
+                font-size: 4rem;
+                color: #2563eb;
+                margin-bottom: 24px;
+                animation: bounce-icon 1.5s ease-in-out infinite;
+            }
+
+            @keyframes bounce-icon {
+                0%, 100% { transform: translateY(0); }
+                50% { transform: translateY(-10px); }
+            }
+
+            .fullscreen-overlay h2 {
+                color: #1e293b;
+                font-size: 1.5rem;
+                font-weight: 700;
+                margin-bottom: 8px;
+            }
+
+            .fullscreen-overlay p {
+                color: #64748b;
+                font-size: 0.95rem;
+                margin-bottom: 28px;
+            }
+
+            .btn-enter-fullscreen {
+                background: linear-gradient(135deg, #2563eb, #1d4ed8);
+                color: #ffffff;
+                border: none;
+                padding: 14px 40px;
+                border-radius: 12px;
+                font-size: 1rem;
+                font-weight: 700;
+                cursor: pointer;
+                transition: all 0.3s;
+            }
+
+            .btn-enter-fullscreen:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 8px 24px rgba(37, 99, 235, 0.35);
+            }
+
+            /* KaTeX */
+            .katex-display {
+                overflow-x: auto;
+                overflow-y: hidden;
+                padding-top: 2px;
+                padding-bottom: 2px;
+            }
+
+            /* Responsive */
+            @media (max-width: 768px) {
+                .exam-sidebar {
+                    display: none;
+                }
+                .exam-topbar {
+                    padding: 8px 12px;
+                    flex-wrap: wrap;
+                    gap: 8px;
+                }
+                .exam-topbar .exam-timer {
+                    font-size: 1.1rem;
+                }
+                .exam-content {
+                    padding: 16px;
+                }
+                .btn-fullscreen-toggle {
+                    display: none;
+                }
+                .option-row-figural {
+                    gap: 4px;
+                }
+                .option-btn-figural {
+                    padding: 6px 3px;
+                    border-radius: 8px;
+                    font-size: 0.75rem;
+                }
+                .option-btn-figural strong {
+                    margin-right: 0 !important;
+                }
+                .option-btn-figural svg {
+                    margin-top: 2px;
+                    max-height: 72px;
+                }
+            }
+        </style>
+
+            </head>
+
+    <body>
+        
+        <div class="fullscreen-overlay" id="fullscreenOverlay">
+            <div class="overlay-icon">
+                <i class="bi-display"></i>
+            </div>
+            <h2>Mode Ujian</h2>
+            <p>Klik tombol di bawah untuk masuk ke mode layar penuh</p>
+            <button class="btn-enter-fullscreen" onclick="enterFullscreen()">
+                <i class="bi-arrows-fullscreen me-2"></i> Masuk Mode Ujian
+            </button>
+        </div>
+
+        
+        <div class="exam-wrapper" id="examWrapper">
+                
+    <div class="exam-topbar">
+        <div class="exam-title">
+            <span class="exam-badge">UJIAN</span>
+            SOAL FIGURAL 5
+            <span style="color: #64748b; font-size: 0.8rem; font-weight: 400;">
+                &mdash; TIU | 20 Soal
+            </span>
+        </div>
+
+        <div class="exam-timer" id="timer">
+            <span class="timer-icon">⏱️</span>
+            <span id="timerText">13:00</span>
+        </div>
+
+        <div class="exam-actions">
+            <button class="btn-fullscreen-toggle" onclick="toggleFullscreen()" title="Toggle Fullscreen">
+                <i class="bi-arrows-fullscreen"></i> Layar Penuh
+            </button>
+            <button class="btn-selesai" onclick="selesaiTryout()">
+                <i class="bi-check-circle"></i> Selesai & Kirim
+            </button>
+        </div>
+    </div>
+
+    
+    <div class="exam-body">
+        
+        <div class="exam-content">
+            <div id="soal-container">
+                                                <div class="soal-card" id="soal-0" style="">
+                    <h5>Soal 1 <span style="color: #94a3b8; font-weight: 400;">dari 20</span></h5>
+                    <div
+                        class="pertanyaan-text mt-3 "
+                        data-svg-count="1"
+                        data-svg-object-count="3"
+                    >Perhatikan analogi figural berikut. A:B = C:? Tentukan pilihan yang tepat.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 400" width="100%" height="100%">
+<g transform="translate(0,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="200.0" cy="200.0" r="111.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="144.5,144.5 255.5,144.5 255.5,255.5 144.5,255.5" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">A</text>
+</g>
+<g transform="translate(470,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="200.0" cy="200.0" r="111.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="255.5,144.5 255.5,255.5 144.5,255.5 144.5,144.5" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">B</text>
+</g>
+<g transform="translate(940,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="107.5,107.5 292.5,107.5 292.5,292.5 107.5,292.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="200.0,153.75 246.25,246.25 153.75,246.25" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">C</text>
+</g>
+<text x="445" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">:</text>
+<text x="895" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">=</text>
+<text x="1350" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">?</text>
+</svg></div>
+                    <div class="mt-4 option-row-figural">
+                                                                                <button class="option-btn option-btn-figural" data-soal="1952" data-option="a" onclick="pilihJawaban(this, 1952, 'a', 'e')">
+                                <strong style="color: #2563eb; margin-right: 8px;">A.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="107.5,107.5 292.5,107.5 292.5,292.5 107.5,292.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="200.0,153.75 246.25,246.25 153.75,246.25" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1952" data-option="b" onclick="pilihJawaban(this, 1952, 'b', 'e')">
+                                <strong style="color: #2563eb; margin-right: 8px;">B.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="200.0,69.1852454804887 330.8147545195113,200.0 200.0,330.8147545195113 69.1852454804887,200.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="232.70368862987783,167.29631137012217 200.0,265.40737725975566 134.59262274024434,200.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1952" data-option="c" onclick="pilihJawaban(this, 1952, 'c', 'e')">
+                                <strong style="color: #2563eb; margin-right: 8px;">C.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="292.5,292.5 107.50000000000001,292.5 107.49999999999999,107.50000000000001 292.5,107.49999999999999" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="200.0,246.25 153.75,153.75 246.25,153.75" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1952" data-option="d" onclick="pilihJawaban(this, 1952, 'd', 'e')">
+                                <strong style="color: #2563eb; margin-right: 8px;">D.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="292.5,107.5 292.5,292.5 107.5,292.5 107.5,107.5" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="246.25,200.0 153.75,246.25 153.75,153.75" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1952" data-option="e" onclick="pilihJawaban(this, 1952, 'e', 'e')">
+                                <strong style="color: #2563eb; margin-right: 8px;">E.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="292.5,107.5 292.5,292.5 107.5,292.5 107.5,107.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="246.25,200.0 153.75,246.25 153.75,153.75" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                        </div>
+                </div>
+                                                <div class="soal-card" id="soal-1" style="display: none;">
+                    <h5>Soal 2 <span style="color: #94a3b8; font-weight: 400;">dari 20</span></h5>
+                    <div
+                        class="pertanyaan-text mt-3 "
+                        data-svg-count="1"
+                        data-svg-object-count="3"
+                    >Perhatikan analogi figural berikut. A:B = C:? Tentukan pilihan yang tepat.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 400" width="100%" height="100%">
+<g transform="translate(0,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="126.0" cy="126.0" r="64.75" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="274.0,218.5 329.5,274.0 274.0,329.5 218.5,274.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">A</text>
+</g>
+<g transform="translate(470,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="274.0" cy="126.0" r="64.75" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="126.00000000000001,218.5 181.5,274.0 126.00000000000001,329.5 70.50000000000001,274.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">B</text>
+</g>
+<g transform="translate(940,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="70.5,70.5 181.5,70.5 181.5,181.5 70.5,181.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="274.0" cy="274.0" r="46.25" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">C</text>
+</g>
+<text x="445" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">:</text>
+<text x="895" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">=</text>
+<text x="1350" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">?</text>
+</svg></div>
+                    <div class="mt-4 option-row-figural">
+                                                                                <button class="option-btn option-btn-figural" data-soal="1953" data-option="a" onclick="pilihJawaban(this, 1953, 'a', 'e')">
+                                <strong style="color: #2563eb; margin-right: 8px;">A.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="218.5,70.5 329.5,70.5 329.5,181.5 218.5,181.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="126.00000000000001" cy="274.0" r="46.25" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1953" data-option="b" onclick="pilihJawaban(this, 1953, 'b', 'e')">
+                                <strong style="color: #2563eb; margin-right: 8px;">B.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="218.5,70.5 329.5,70.5 329.5,181.5 218.5,181.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1953" data-option="c" onclick="pilihJawaban(this, 1953, 'c', 'e')">
+                                <strong style="color: #2563eb; margin-right: 8px;">C.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="218.5,70.5 329.5,70.5 329.5,181.5 218.5,181.5" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="126.00000000000001" cy="274.0" r="46.25" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1953" data-option="d" onclick="pilihJawaban(this, 1953, 'd', 'e')">
+                                <strong style="color: #2563eb; margin-right: 8px;">D.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="329.5,70.5 329.5,181.5 218.5,181.5 218.5,70.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="126.00000000000001" cy="274.0" r="46.25" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1953" data-option="e" onclick="pilihJawaban(this, 1953, 'e', 'e')">
+                                <strong style="color: #2563eb; margin-right: 8px;">E.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="218.5,70.5 329.5,70.5 329.5,181.5 218.5,181.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="126.00000000000001" cy="274.0" r="46.25" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                        </div>
+                </div>
+                                                <div class="soal-card" id="soal-2" style="display: none;">
+                    <h5>Soal 3 <span style="color: #94a3b8; font-weight: 400;">dari 20</span></h5>
+                    <div
+                        class="pertanyaan-text mt-3 "
+                        data-svg-count="1"
+                        data-svg-object-count="3"
+                    >Perhatikan analogi figural berikut. A:B = C:? Tentukan pilihan yang tepat.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 400" width="100%" height="100%">
+<g transform="translate(0,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="200.0" cy="200.0" r="101.75000000000001" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="126.0,89.0 163.0,163.0 89.0,163.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="240.7,240.7 307.3,240.7 307.3,307.3 240.7,307.3" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">A</text>
+</g>
+<g transform="translate(470,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="200.0" cy="200.0" r="101.75000000000001" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="89.0,274.0 163.0,237.0 163.0,311.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="240.7,159.3 240.7,92.7 307.3,92.7 307.3,159.3" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">B</text>
+</g>
+<g transform="translate(940,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="200.0,107.5 292.5,200.0 200.0,292.5 107.5,200.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="126.0" cy="126.0" r="33.3" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="274.0,240.7 307.3,307.3 240.7,307.3" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">C</text>
+</g>
+<text x="445" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">:</text>
+<text x="895" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">=</text>
+<text x="1350" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">?</text>
+</svg></div>
+                    <div class="mt-4 option-row-figural">
+                                                                                <button class="option-btn option-btn-figural" data-soal="1954" data-option="a" onclick="pilihJawaban(this, 1954, 'a', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">A.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="200.0,292.5 107.5,200.0 200.0,107.5 292.5,200.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="274.0" cy="274.0" r="33.3" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="126.00000000000001,159.3 92.70000000000002,92.70000000000002 159.3,92.70000000000002" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1954" data-option="b" onclick="pilihJawaban(this, 1954, 'b', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">B.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="107.5,200.0 200.0,107.5 292.5,200.0 200.0,292.5" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="126.0" cy="274.0" r="33.3" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="240.7,126.00000000000001 307.3,92.7 307.3,159.3" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1954" data-option="c" onclick="pilihJawaban(this, 1954, 'c', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">C.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="107.5,200.0 200.0,107.5 292.5,200.0 200.0,292.5" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="126.0" cy="274.0" r="33.3" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="240.7,126.00000000000001 307.3,92.7 307.3,159.3" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1954" data-option="d" onclick="pilihJawaban(this, 1954, 'd', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">D.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="292.5,200.0 200.0,292.5 107.5,200.0 200.0,107.5" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="274.0" cy="126.0" r="33.3" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="159.3,274.0 92.7,307.3 92.7,240.7" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1954" data-option="e" onclick="pilihJawaban(this, 1954, 'e', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">E.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="200.0,107.5 292.5,200.0 200.0,292.5 107.5,200.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="274.0" cy="126.0" r="33.3" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="126.00000000000001,240.7 159.3,307.3 92.70000000000002,307.3" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                        </div>
+                </div>
+                                                <div class="soal-card" id="soal-3" style="display: none;">
+                    <h5>Soal 4 <span style="color: #94a3b8; font-weight: 400;">dari 20</span></h5>
+                    <div
+                        class="pertanyaan-text mt-3 "
+                        data-svg-count="1"
+                        data-svg-object-count="3"
+                    >Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 400" width="100%" height="100%">
+<g transform="translate(0,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<mask id="crescent_mask_200000_200000"><rect x="102.5" y="102.5" width="195.0" height="195.0" fill="white"/><circle cx="246.25" cy="200.0" r="78.625" fill="black"/></mask><circle cx="200.0" cy="200.0" r="92.5" fill="#1a1a1a" stroke="#000000" stroke-width="2" mask="url(#crescent_mask_200000_200000)"/>
+<circle cx="200.0" cy="200.0" r="37.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">A</text>
+</g>
+<g transform="translate(470,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<mask id="crescent_mask_200000_200000"><rect x="102.5" y="102.5" width="195.0" height="195.0" fill="white"/><circle cx="246.25" cy="200.0" r="78.625" fill="black"/></mask><circle cx="200.0" cy="200.0" r="92.5" fill="#1a1a1a" stroke="#000000" stroke-width="2" mask="url(#crescent_mask_200000_200000)"/>
+<circle cx="200.0" cy="200.0" r="37.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">B</text>
+</g>
+<g transform="translate(940,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="200.0,116.75 279.17545498157153,174.27433521828561 248.9331222533484,267.3506647817144 151.0668777466516,267.3506647817144 120.82454501842847,174.27433521828564" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="163.0,163.0 237.0,163.0 237.0,237.0 163.0,237.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">C</text>
+</g>
+<text x="445" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">:</text>
+<text x="895" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">=</text>
+<text x="1350" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">?</text>
+</svg></div>
+                    <div class="mt-4 option-row-figural">
+                                                                                <button class="option-btn option-btn-figural" data-soal="1955" data-option="a" onclick="pilihJawaban(this, 1955, 'a', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">A.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="200.0,116.75 279.17545498157153,174.27433521828561 248.9331222533484,267.3506647817144 151.0668777466516,267.3506647817144 120.82454501842847,174.27433521828564" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="163.0,163.0 237.0,163.0 237.0,237.0 163.0,237.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1955" data-option="b" onclick="pilihJawaban(this, 1955, 'b', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">B.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="200.0,116.75 279.17545498157153,174.27433521828561 248.9331222533484,267.3506647817144 151.0668777466516,267.3506647817144 120.82454501842847,174.27433521828564" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="163.0,163.0 237.0,163.0 237.0,237.0 163.0,237.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1955" data-option="c" onclick="pilihJawaban(this, 1955, 'c', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">C.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="200.0,116.75 279.17545498157153,174.27433521828561 248.9331222533484,267.3506647817144 151.0668777466516,267.3506647817144 120.82454501842847,174.27433521828564" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="163.0,163.0 237.0,163.0 237.0,237.0 163.0,237.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1955" data-option="d" onclick="pilihJawaban(this, 1955, 'd', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">D.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="163.0,163.0 237.0,163.0 237.0,237.0 163.0,237.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1955" data-option="e" onclick="pilihJawaban(this, 1955, 'e', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">E.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="200.0,283.25 120.82454501842847,225.72566478171439 151.0668777466516,132.64933521828561 248.9331222533484,132.64933521828561 279.17545498157153,225.72566478171436" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="237.0,237.0 163.0,237.0 163.0,163.0 237.0,163.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                        </div>
+                </div>
+                                                <div class="soal-card" id="soal-4" style="display: none;">
+                    <h5>Soal 5 <span style="color: #94a3b8; font-weight: 400;">dari 20</span></h5>
+                    <div
+                        class="pertanyaan-text mt-3 "
+                        data-svg-count="1"
+                        data-svg-object-count="3"
+                    >Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 400" width="100%" height="100%">
+<g transform="translate(0,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="107.5,107.5 218.5,107.5 218.5,218.5 107.5,218.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="237.0,190.75 283.25,283.25 190.75,283.25" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">A</text>
+</g>
+<g transform="translate(470,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="292.5,292.5 181.5,292.5 181.5,181.5 292.5,181.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="163.0,209.25 116.75,116.75 209.25,116.75" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">B</text>
+</g>
+<g transform="translate(940,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="126.0,74.19999999999999 177.8,126.0 126.0,177.8 74.19999999999999,126.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="274.0" cy="274.0" r="40.7" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">C</text>
+</g>
+<text x="445" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">:</text>
+<text x="895" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">=</text>
+<text x="1350" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">?</text>
+</svg></div>
+                    <div class="mt-4 option-row-figural">
+                                                                                <button class="option-btn option-btn-figural" data-soal="1956" data-option="a" onclick="pilihJawaban(this, 1956, 'a', 'e')">
+                                <strong style="color: #2563eb; margin-right: 8px;">A.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="274.0,325.8 222.2,274.0 274.0,222.2 325.8,274.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="126.00000000000001" cy="126.00000000000001" r="40.7" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1956" data-option="b" onclick="pilihJawaban(this, 1956, 'b', 'e')">
+                                <strong style="color: #2563eb; margin-right: 8px;">B.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="274.0,325.8 222.2,274.0 274.0,222.2 325.8,274.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="126.00000000000001" cy="126.00000000000001" r="20.35" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1956" data-option="c" onclick="pilihJawaban(this, 1956, 'c', 'e')">
+                                <strong style="color: #2563eb; margin-right: 8px;">C.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="274.0,74.19999999999999 325.8,126.0 274.0,177.8 222.2,126.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="126.00000000000001" cy="274.0" r="40.7" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1956" data-option="d" onclick="pilihJawaban(this, 1956, 'd', 'e')">
+                                <strong style="color: #2563eb; margin-right: 8px;">D.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="325.8,126.0 274.0,177.8 222.2,126.0 274.0,74.19999999999999" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="126.00000000000001" cy="274.0" r="40.7" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1956" data-option="e" onclick="pilihJawaban(this, 1956, 'e', 'e')">
+                                <strong style="color: #2563eb; margin-right: 8px;">E.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="274.0,325.8 222.2,274.0 274.0,222.2 325.8,274.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="126.00000000000001" cy="126.00000000000001" r="40.7" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                        </div>
+                </div>
+                                                <div class="soal-card" id="soal-5" style="display: none;">
+                    <h5>Soal 6 <span style="color: #94a3b8; font-weight: 400;">dari 20</span></h5>
+                    <div
+                        class="pertanyaan-text mt-3 "
+                        data-svg-count="1"
+                        data-svg-object-count="3"
+                    >Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 400" width="100%" height="100%">
+<g transform="translate(0,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="200.0" cy="126.0" r="55.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="200.0,227.75 246.25,274.0 200.0,320.25 153.75,274.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="172.25,190.01 205.55,190.01 205.55,180.02 227.75,200.0 205.55,219.98 205.55,209.99 172.25,209.99" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">A</text>
+</g>
+<g transform="translate(470,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="274.0" cy="200.0" r="55.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="172.25,200.0 126.00000000000001,246.25 79.75000000000001,200.0 126.00000000000001,153.75" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="209.99,172.25 209.99,205.55 219.98,205.55 200.0,227.75 180.02,205.55 190.01,205.55 190.01,172.25" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">B</text>
+</g>
+<g transform="translate(940,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="200.0,74.19999999999999 251.8,177.8 148.2,177.8" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="153.75,227.75 246.25,227.75 246.25,320.25 153.75,320.25" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="200.0" cy="200.0" r="27.75" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">C</text>
+</g>
+<text x="445" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">:</text>
+<text x="895" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">=</text>
+<text x="1350" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">?</text>
+</svg></div>
+                    <div class="mt-4 option-row-figural">
+                                                                                <button class="option-btn option-btn-figural" data-soal="1957" data-option="a" onclick="pilihJawaban(this, 1957, 'a', 'c')">
+                                <strong style="color: #2563eb; margin-right: 8px;">A.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="172.25,153.75 172.25,246.25 79.75000000000001,246.25 79.75000000000001,153.75" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="200.0" cy="200.0" r="27.75" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1957" data-option="b" onclick="pilihJawaban(this, 1957, 'b', 'c')">
+                                <strong style="color: #2563eb; margin-right: 8px;">B.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="74.19999999999999,200.0 177.8,148.2 177.8,251.8" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="227.75,246.25 227.75,153.75 320.25,153.75 320.25,246.25" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="200.0" cy="200.0" r="27.75" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1957" data-option="c" onclick="pilihJawaban(this, 1957, 'c', 'c')">
+                                <strong style="color: #2563eb; margin-right: 8px;">C.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="325.8,200.0 222.2,251.8 222.2,148.2" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="172.25,153.75 172.25,246.25 79.75000000000001,246.25 79.75000000000001,153.75" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="200.0" cy="200.0" r="27.75" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1957" data-option="d" onclick="pilihJawaban(this, 1957, 'd', 'c')">
+                                <strong style="color: #2563eb; margin-right: 8px;">D.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="288.95403307326774,111.04596692673229 252.32590180780454,220.9303607231218 179.0696392768782,147.67409819219546" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="147.67409819219552,186.91852454804882 213.08147545195118,252.32590180780448 147.67409819219552,317.73327906756015 82.26672093243987,252.32590180780448" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="200.0" cy="200.0" r="27.75" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1957" data-option="e" onclick="pilihJawaban(this, 1957, 'e', 'c')">
+                                <strong style="color: #2563eb; margin-right: 8px;">E.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="325.8,200.0 222.2,251.8 222.2,148.2" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="172.25,153.75 172.25,246.25 79.75000000000001,246.25 79.75000000000001,153.75" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="200.0" cy="200.0" r="27.75" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                        </div>
+                </div>
+                                                <div class="soal-card" id="soal-6" style="display: none;">
+                    <h5>Soal 7 <span style="color: #94a3b8; font-weight: 400;">dari 20</span></h5>
+                    <div
+                        class="pertanyaan-text mt-3 "
+                        data-svg-count="1"
+                        data-svg-object-count="3"
+                    >Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 400" width="100%" height="100%">
+<g transform="translate(0,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="274.0,126.0 344.37818220584137,177.1327424162539 317.49610866964304,259.8672575837461 230.503891330357,259.8672575837461 203.62181779415863,177.1327424162539" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="126.0" cy="200.0" r="55.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">A</text>
+</g>
+<g transform="translate(470,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="126.00000000000001,126.0 196.37818220584137,177.1327424162539 169.49610866964304,259.8672575837461 82.503891330357,259.8672575837461 55.621817794158645,177.1327424162539" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="274.0" cy="200.0" r="55.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">B</text>
+</g>
+<g transform="translate(940,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="274.0,135.25 338.75,200.0 274.0,264.75 209.25,200.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="70.5,144.5 181.5,144.5 181.5,255.5 70.5,255.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">C</text>
+</g>
+<text x="445" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">:</text>
+<text x="895" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">=</text>
+<text x="1350" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">?</text>
+</svg></div>
+                    <div class="mt-4 option-row-figural">
+                                                                                <button class="option-btn option-btn-figural" data-soal="1958" data-option="a" onclick="pilihJawaban(this, 1958, 'a', 'e')">
+                                <strong style="color: #2563eb; margin-right: 8px;">A.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="126.00000000000001,135.25 190.75,200.0 126.00000000000001,264.75 61.250000000000014,200.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="218.5,144.5 329.5,144.5 329.5,255.5 218.5,255.5" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1958" data-option="b" onclick="pilihJawaban(this, 1958, 'b', 'e')">
+                                <strong style="color: #2563eb; margin-right: 8px;">B.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="126.00000000000001,102.87500000000001 223.125,200.0 126.00000000000001,297.125 28.87500000000003,200.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="218.5,144.5 329.5,144.5 329.5,255.5 218.5,255.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1958" data-option="c" onclick="pilihJawaban(this, 1958, 'c', 'e')">
+                                <strong style="color: #2563eb; margin-right: 8px;">C.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="126.00000000000001,135.25 190.75,200.0 126.00000000000001,264.75 61.250000000000014,200.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="218.5,144.5 329.5,144.5 329.5,255.5 218.5,255.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1958" data-option="d" onclick="pilihJawaban(this, 1958, 'd', 'e')">
+                                <strong style="color: #2563eb; margin-right: 8px;">D.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="126.00000000000003,264.75 61.25000000000003,200.0 126.0,135.25 190.75,200.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="329.5,255.5 218.5,255.5 218.5,144.5 329.5,144.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1958" data-option="e" onclick="pilihJawaban(this, 1958, 'e', 'e')">
+                                <strong style="color: #2563eb; margin-right: 8px;">E.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="126.00000000000001,135.25 190.75,200.0 126.00000000000001,264.75 61.250000000000014,200.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="218.5,144.5 329.5,144.5 329.5,255.5 218.5,255.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                        </div>
+                </div>
+                                                <div class="soal-card" id="soal-7" style="display: none;">
+                    <h5>Soal 8 <span style="color: #94a3b8; font-weight: 400;">dari 20</span></h5>
+                    <div
+                        class="pertanyaan-text mt-3 "
+                        data-svg-count="1"
+                        data-svg-object-count="3"
+                    >Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 400" width="100%" height="100%">
+<g transform="translate(0,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="126.0,70.5 181.5,181.5 70.5,181.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="227.75,153.75 320.25,153.75 320.25,246.25 227.75,246.25" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="200.0" cy="274.0" r="37.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">A</text>
+</g>
+<g transform="translate(470,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="70.5,274.0 181.5,218.5 181.5,329.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="153.75,172.25 153.75,79.75000000000001 246.25,79.75000000000001 246.25,172.25" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="274.0" cy="200.0" r="37.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">B</text>
+</g>
+<g transform="translate(940,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="126.0,74.19999999999999 177.8,126.0 126.0,177.8 74.19999999999999,126.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="274.0" cy="200.0" r="40.7" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="200.0,237.0 237.0,311.0 163.0,311.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">C</text>
+</g>
+<text x="445" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">:</text>
+<text x="895" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">=</text>
+<text x="1350" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">?</text>
+</svg></div>
+                    <div class="mt-4 option-row-figural">
+                                                                                <button class="option-btn option-btn-figural" data-soal="1959" data-option="a" onclick="pilihJawaban(this, 1959, 'a', 'c')">
+                                <strong style="color: #2563eb; margin-right: 8px;">A.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="74.19999999999999,274.0 126.0,222.2 177.8,274.0 126.0,325.8" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="200.0" cy="126.00000000000001" r="40.7" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="237.0,200.0 311.0,163.0 311.0,237.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1959" data-option="b" onclick="pilihJawaban(this, 1959, 'b', 'c')">
+                                <strong style="color: #2563eb; margin-right: 8px;">B.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="325.8,126.0 274.0,177.8 222.2,126.0 274.0,74.19999999999999" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="200.0" cy="274.0" r="40.7" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="163.0,200.0 89.00000000000001,237.0 89.00000000000001,163.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1959" data-option="c" onclick="pilihJawaban(this, 1959, 'c', 'c')">
+                                <strong style="color: #2563eb; margin-right: 8px;">C.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="74.19999999999999,274.0 126.0,222.2 177.8,274.0 126.0,325.8" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="200.0" cy="126.00000000000001" r="40.7" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="237.0,200.0 311.0,163.0 311.0,237.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1959" data-option="d" onclick="pilihJawaban(this, 1959, 'd', 'c')">
+                                <strong style="color: #2563eb; margin-right: 8px;">D.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="58.72006511892776,163.37186873453683 131.97632764985408,163.37186873453683 131.9763276498541,236.62813126546317 58.720065118927764,236.62813126546317" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="252.32590180780448" cy="147.67409819219552" r="40.7" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="226.1629509039022,226.1629509039022 304.651803615609,252.32590180780448 252.32590180780448,304.651803615609" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1959" data-option="e" onclick="pilihJawaban(this, 1959, 'e', 'c')">
+                                <strong style="color: #2563eb; margin-right: 8px;">E.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="74.19999999999999,274.0 126.0,222.2 177.8,274.0 126.0,325.8" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="200.0" cy="126.00000000000001" r="40.7" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                        </div>
+                </div>
+                                                <div class="soal-card" id="soal-8" style="display: none;">
+                    <h5>Soal 9 <span style="color: #94a3b8; font-weight: 400;">dari 20</span></h5>
+                    <div
+                        class="pertanyaan-text mt-3 "
+                        data-svg-count="1"
+                        data-svg-object-count="3"
+                    >Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 400" width="100%" height="100%">
+<g transform="translate(0,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="126.0,144.5 181.5,200.0 126.0,255.5 70.5,200.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<mask id="crescent_mask_274000_200000"><rect x="222.75" y="148.75" width="102.5" height="102.5" fill="white"/><circle cx="297.125" cy="200.0" r="39.3125" fill="black"/></mask><circle cx="274.0" cy="200.0" r="46.25" fill="#FFFFFF" stroke="#000000" stroke-width="2" mask="url(#crescent_mask_274000_200000)"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">A</text>
+</g>
+<g transform="translate(470,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="126.0,144.5 181.5,200.0 126.0,255.5 70.5,200.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<mask id="crescent_mask_274000_200000"><rect x="222.75" y="148.75" width="102.5" height="102.5" fill="white"/><circle cx="297.125" cy="200.0" r="39.3125" fill="black"/></mask><circle cx="274.0" cy="200.0" r="46.25" fill="#FFFFFF" stroke="#000000" stroke-width="2" mask="url(#crescent_mask_274000_200000)"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">B</text>
+</g>
+<g transform="translate(940,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="126.0" cy="200.0" r="51.800000000000004" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="274.0,159.3 312.70800021321276,187.42300832893963 297.9228597683037,232.92699167106036 250.07714023169635,232.92699167106036 235.29199978678724,187.42300832893966" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">C</text>
+</g>
+<text x="445" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">:</text>
+<text x="895" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">=</text>
+<text x="1350" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">?</text>
+</svg></div>
+                    <div class="mt-4 option-row-figural">
+                                                                                <button class="option-btn option-btn-figural" data-soal="1960" data-option="a" onclick="pilihJawaban(this, 1960, 'a', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">A.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="200.0" cy="126.0" r="51.800000000000004" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="240.7,274.0 212.57699167106034,312.70800021321276 167.07300832893964,297.9228597683037 167.07300832893964,250.07714023169635 212.57699167106034,235.29199978678724" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1960" data-option="b" onclick="pilihJawaban(this, 1960, 'b', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">B.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="126.0" cy="200.0" r="51.800000000000004" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="274.0,159.3 312.70800021321276,187.42300832893963 297.9228597683037,232.92699167106036 250.07714023169635,232.92699167106036 235.29199978678724,187.42300832893966" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1960" data-option="c" onclick="pilihJawaban(this, 1960, 'c', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">C.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="126.0" cy="200.0" r="15.540000000000001" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="274.0,159.3 312.70800021321276,187.42300832893963 297.9228597683037,232.92699167106036 250.07714023169635,232.92699167106036 235.29199978678724,187.42300832893966" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1960" data-option="d" onclick="pilihJawaban(this, 1960, 'd', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">D.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="126.0" cy="200.0" r="51.800000000000004" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="274.0,159.3 312.70800021321276,187.42300832893963 297.9228597683037,232.92699167106036 250.07714023169635,232.92699167106036 235.29199978678724,187.42300832893966" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1960" data-option="e" onclick="pilihJawaban(this, 1960, 'e', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">E.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="274.0" cy="200.0" r="51.800000000000004" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="126.00000000000001,159.3 164.70800021321276,187.42300832893963 149.92285976830368,232.92699167106036 102.07714023169636,232.92699167106036 87.29199978678726,187.42300832893966" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                        </div>
+                </div>
+                                                <div class="soal-card" id="soal-9" style="display: none;">
+                    <h5>Soal 10 <span style="color: #94a3b8; font-weight: 400;">dari 20</span></h5>
+                    <div
+                        class="pertanyaan-text mt-3 "
+                        data-svg-count="1"
+                        data-svg-object-count="3"
+                    >Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 400" width="100%" height="100%">
+<g transform="translate(0,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="126.0,173.36 214.8,173.36 214.8,146.72 274.0,200.0 214.8,253.28 214.8,226.64 126.0,226.64" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="126.0" cy="126.0" r="33.3" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="244.4,244.4 303.6,244.4 303.6,303.6 244.4,303.6" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">A</text>
+</g>
+<g transform="translate(470,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="274.0,226.64 185.2,226.64 185.2,253.28 126.0,200.0 185.2,146.72 185.2,173.36 274.0,173.36" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="274.0" cy="274.0" r="33.3" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="155.60000000000002,155.60000000000002 96.4,155.60000000000002 96.4,96.4 155.60000000000002,96.4" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">B</text>
+</g>
+<g transform="translate(940,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="200.0,135.25 264.75,264.75 135.25,264.75" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="126.0,96.4 155.6,126.0 126.0,155.6 96.4,126.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="274.0" cy="274.0" r="29.6" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">C</text>
+</g>
+<text x="445" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">:</text>
+<text x="895" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">=</text>
+<text x="1350" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">?</text>
+</svg></div>
+                    <div class="mt-4 option-row-figural">
+                                                                                <button class="option-btn option-btn-figural" data-soal="1961" data-option="a" onclick="pilihJawaban(this, 1961, 'a', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">A.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="200.0,135.25 264.75,264.75 135.25,264.75" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="274.0,96.4 303.6,126.0 274.0,155.6 244.4,126.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="126.00000000000001" cy="274.0" r="29.6" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1961" data-option="b" onclick="pilihJawaban(this, 1961, 'b', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">B.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="200.0,264.75 135.25,135.25 264.75,135.25" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="274.0,303.6 244.39999999999998,274.0 274.0,244.39999999999998 303.6,274.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="126.00000000000001" cy="126.00000000000001" r="29.6" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1961" data-option="c" onclick="pilihJawaban(this, 1961, 'c', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">C.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="264.75,200.0 135.25,264.75 135.25,135.25" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="303.6,126.0 274.0,155.60000000000002 244.4,126.0 274.0,96.4" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="126.00000000000001" cy="274.0" r="29.6" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1961" data-option="d" onclick="pilihJawaban(this, 1961, 'd', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">D.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="200.0,264.75 135.25,135.25 264.75,135.25" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="126.00000000000001" cy="126.00000000000001" r="29.6" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1961" data-option="e" onclick="pilihJawaban(this, 1961, 'e', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">E.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="200.0,264.75 135.25,135.25 264.75,135.25" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="274.0,303.6 244.39999999999998,274.0 274.0,244.39999999999998 303.6,274.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="126.00000000000001" cy="126.00000000000001" r="29.6" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                        </div>
+                </div>
+                                                <div class="soal-card" id="soal-10" style="display: none;">
+                    <h5>Soal 11 <span style="color: #94a3b8; font-weight: 400;">dari 20</span></h5>
+                    <div
+                        class="pertanyaan-text mt-3 "
+                        data-svg-count="1"
+                        data-svg-object-count="3"
+                    >Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 400" width="100%" height="100%">
+<g transform="translate(0,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="42.75,42.75 135.25,42.75 135.25,135.25 42.75,135.25" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="264.75,42.75 357.25,42.75 357.25,135.25 264.75,135.25" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="144.5,181.5 255.5,181.5 255.5,292.5 144.5,292.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">A</text>
+</g>
+<g transform="translate(470,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="357.25,42.75 357.25,135.25 264.75,135.25 264.75,42.75" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="357.25,264.75 357.25,357.25 264.75,357.25 264.75,264.75" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="218.5,144.5 218.5,255.5 107.5,255.5 107.5,144.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">B</text>
+</g>
+<g transform="translate(940,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="89.0,42.75 135.25,135.25 42.75,135.25" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="311.0,42.75 357.25,135.25 264.75,135.25" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="200.0,181.5 255.5,292.5 144.5,292.5" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">C</text>
+</g>
+<text x="445" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">:</text>
+<text x="895" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">=</text>
+<text x="1350" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">?</text>
+</svg></div>
+                    <div class="mt-4 option-row-figural">
+                                                                                <button class="option-btn option-btn-figural" data-soal="1962" data-option="a" onclick="pilihJawaban(this, 1962, 'a', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">A.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="357.25,89.0 264.75,135.25 264.75,42.75" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="357.25,311.0 264.75,357.25 264.75,264.75" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="218.5,200.0 107.5,255.5 107.5,144.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1962" data-option="b" onclick="pilihJawaban(this, 1962, 'b', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">B.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="357.25,89.0 264.75,135.25 264.75,42.75" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="357.25,311.0 264.75,357.25 264.75,264.75" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="218.5,200.0 107.5,255.5 107.5,144.5" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1962" data-option="c" onclick="pilihJawaban(this, 1962, 'c', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">C.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="42.75,311.0 135.25,264.75 135.25,357.25" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="42.75,88.99999999999997 135.25,42.74999999999997 135.25,135.24999999999997" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="181.5,200.0 292.5,144.5 292.5,255.5" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1962" data-option="d" onclick="pilihJawaban(this, 1962, 'd', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">D.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="311.0,357.25 264.75,264.75 357.25,264.75" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="89.0,357.25 42.74999999999999,264.75 135.25,264.75" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="200.0,218.5 144.5,107.5 255.5,107.5" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1962" data-option="e" onclick="pilihJawaban(this, 1962, 'e', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">E.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="311.0,42.75 357.25,135.25 264.75,135.25" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="88.99999999999999,42.75 135.25,135.25 42.749999999999986,135.25" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="200.0,181.5 255.5,292.5 144.5,292.5" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                        </div>
+                </div>
+                                                <div class="soal-card" id="soal-11" style="display: none;">
+                    <h5>Soal 12 <span style="color: #94a3b8; font-weight: 400;">dari 20</span></h5>
+                    <div
+                        class="pertanyaan-text mt-3 "
+                        data-svg-count="1"
+                        data-svg-object-count="3"
+                    >Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 400" width="100%" height="100%">
+<g transform="translate(0,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="200.0" cy="89.0" r="55.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="200.0,255.5 255.5,311.0 200.0,366.5 144.5,311.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">A</text>
+</g>
+<g transform="translate(470,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="200.0" cy="89.0" r="55.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="200.0,255.5 255.5,311.0 200.0,366.5 144.5,311.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">B</text>
+</g>
+<g transform="translate(940,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="200.0,37.199999999999996 251.8,89.0 200.0,140.8 148.2,89.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="200.0" cy="311.0" r="51.800000000000004" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">C</text>
+</g>
+<text x="445" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">:</text>
+<text x="895" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">=</text>
+<text x="1350" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">?</text>
+</svg></div>
+                    <div class="mt-4 option-row-figural">
+                                                                                <button class="option-btn option-btn-figural" data-soal="1963" data-option="a" onclick="pilihJawaban(this, 1963, 'a', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">A.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="200.0,37.199999999999996 251.8,89.0 200.0,140.8 148.2,89.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="200.0" cy="311.0" r="51.800000000000004" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1963" data-option="b" onclick="pilihJawaban(this, 1963, 'b', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">B.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="200.0,37.199999999999996 251.8,89.0 200.0,140.8 148.2,89.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="200.0" cy="311.0" r="51.800000000000004" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1963" data-option="c" onclick="pilihJawaban(this, 1963, 'c', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">C.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="200.0,362.8 148.2,311.0 200.0,259.2 251.8,311.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="199.99999999999997" cy="88.99999999999999" r="51.800000000000004" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1963" data-option="d" onclick="pilihJawaban(this, 1963, 'd', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">D.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="200.0,37.199999999999996 251.8,89.0 200.0,140.8 148.2,89.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="200.0" cy="311.0" r="51.800000000000004" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1963" data-option="e" onclick="pilihJawaban(this, 1963, 'e', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">E.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="200.0,37.199999999999996 251.8,89.0 200.0,140.8 148.2,89.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="200.0" cy="311.0" r="51.800000000000004" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                        </div>
+                </div>
+                                                <div class="soal-card" id="soal-12" style="display: none;">
+                    <h5>Soal 13 <span style="color: #94a3b8; font-weight: 400;">dari 20</span></h5>
+                    <div
+                        class="pertanyaan-text mt-3 "
+                        data-svg-count="1"
+                        data-svg-object-count="3"
+                    >Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 400" width="100%" height="100%">
+<g transform="translate(0,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="126.0" cy="200.0" r="64.75" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="200.0,89.0 237.0,163.0 163.0,163.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="240.7,166.7 307.3,166.7 307.3,233.3 240.7,233.3" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">A</text>
+</g>
+<g transform="translate(470,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="274.0" cy="200.0" r="64.75" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="200.0,311.0 163.0,237.0 237.0,237.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="159.3,233.3 92.70000000000002,233.3 92.70000000000002,166.7 159.3,166.7" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">B</text>
+</g>
+<g transform="translate(940,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="126.0,140.8 185.2,200.0 126.0,259.2 66.8,200.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="166.7,92.7 233.3,92.7 233.3,159.3 166.7,159.3" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="274.0,166.7 307.3,233.3 240.7,233.3" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">C</text>
+</g>
+<text x="445" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">:</text>
+<text x="895" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">=</text>
+<text x="1350" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">?</text>
+</svg></div>
+                    <div class="mt-4 option-row-figural">
+                                                                                <button class="option-btn option-btn-figural" data-soal="1964" data-option="a" onclick="pilihJawaban(this, 1964, 'a', 'e')">
+                                <strong style="color: #2563eb; margin-right: 8px;">A.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="274.0,259.2 214.8,200.0 274.0,140.8 333.2,200.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="233.3,307.3 166.7,307.3 166.7,240.7 233.3,240.7" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1964" data-option="b" onclick="pilihJawaban(this, 1964, 'b', 'e')">
+                                <strong style="color: #2563eb; margin-right: 8px;">B.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="274.0,140.8 333.2,200.0 274.0,259.2 214.8,200.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="166.7,92.7 233.3,92.7 233.3,159.3 166.7,159.3" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="126.00000000000001,166.7 159.3,233.3 92.70000000000002,233.3" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1964" data-option="c" onclick="pilihJawaban(this, 1964, 'c', 'e')">
+                                <strong style="color: #2563eb; margin-right: 8px;">C.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="274.0,259.2 214.8,200.0 274.0,140.8 333.2,200.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="233.3,307.3 166.7,307.3 166.7,240.7 233.3,240.7" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="126.00000000000001,233.3 92.70000000000002,166.7 159.3,166.7" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1964" data-option="d" onclick="pilihJawaban(this, 1964, 'd', 'e')">
+                                <strong style="color: #2563eb; margin-right: 8px;">D.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="140.8,274.0 200.0,214.8 259.2,274.0 200.0,333.2" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="92.69999999999999,233.3 92.69999999999999,166.7 159.3,166.7 159.3,233.3" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="166.7,126.00000000000001 233.3,92.7 233.3,159.3" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1964" data-option="e" onclick="pilihJawaban(this, 1964, 'e', 'e')">
+                                <strong style="color: #2563eb; margin-right: 8px;">E.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="274.0,259.2 214.8,200.0 274.0,140.8 333.2,200.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="233.3,307.3 166.7,307.3 166.7,240.7 233.3,240.7" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="126.00000000000001,233.3 92.70000000000002,166.7 159.3,166.7" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                        </div>
+                </div>
+                                                <div class="soal-card" id="soal-13" style="display: none;">
+                    <h5>Soal 14 <span style="color: #94a3b8; font-weight: 400;">dari 20</span></h5>
+                    <div
+                        class="pertanyaan-text mt-3 "
+                        data-svg-count="1"
+                        data-svg-object-count="3"
+                    >Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 400" width="100%" height="100%">
+<g transform="translate(0,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<mask id="crescent_mask_200000_200000"><rect x="111.75" y="111.75" width="176.5" height="176.5" fill="white"/><circle cx="241.625" cy="200.0" r="70.7625" fill="black"/></mask><circle cx="200.0" cy="200.0" r="83.25" fill="#1a1a1a" stroke="#000000" stroke-width="2" mask="url(#crescent_mask_200000_200000)"/>
+<polygon points="163.0,129.7 194.6701819926286,152.70973408731425 182.57324890133935,189.94026591268576 143.42675109866065,189.94026591268576 131.3298180073714,152.70973408731425" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="237.0,203.7 268.6701819926286,226.70973408731425 256.57324890133935,263.94026591268573 217.42675109866065,263.94026591268573 205.3298180073714,226.70973408731425" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">A</text>
+</g>
+<g transform="translate(470,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<mask id="crescent_mask_200000_200000"><rect x="111.75" y="111.75" width="176.5" height="176.5" fill="white"/><circle cx="241.625" cy="200.0" r="70.7625" fill="black"/></mask><circle cx="200.0" cy="200.0" r="83.25" fill="#1a1a1a" stroke="#000000" stroke-width="2" mask="url(#crescent_mask_200000_200000)"/>
+<polygon points="129.7,237.0 152.70973408731425,205.3298180073714 189.94026591268573,217.42675109866065 189.94026591268573,256.57324890133935 152.70973408731425,268.6701819926286" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="203.7,163.0 226.70973408731425,131.3298180073714 263.94026591268573,143.42675109866065 263.94026591268573,182.57324890133935 226.70973408731425,194.6701819926286" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">B</text>
+</g>
+<g transform="translate(940,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="126.0,126.0 274.0,126.0 274.0,274.0 126.0,274.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="163.0" cy="163.0" r="29.6" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="237.0" cy="237.0" r="29.6" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">C</text>
+</g>
+<text x="445" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">:</text>
+<text x="895" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">=</text>
+<text x="1350" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">?</text>
+</svg></div>
+                    <div class="mt-4 option-row-figural">
+                                                                                <button class="option-btn option-btn-figural" data-soal="1965" data-option="a" onclick="pilihJawaban(this, 1965, 'a', 'd')">
+                                <strong style="color: #2563eb; margin-right: 8px;">A.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="126.0,126.0 274.0,126.0 274.0,274.0 126.0,274.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="237.0" cy="163.0" r="29.6" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="163.0" cy="237.0" r="29.6" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1965" data-option="b" onclick="pilihJawaban(this, 1965, 'b', 'd')">
+                                <strong style="color: #2563eb; margin-right: 8px;">B.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="163.0" cy="237.0" r="29.6" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="237.0" cy="163.0" r="29.6" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1965" data-option="c" onclick="pilihJawaban(this, 1965, 'c', 'd')">
+                                <strong style="color: #2563eb; margin-right: 8px;">C.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="274.0,274.0 126.00000000000001,274.0 125.99999999999999,126.00000000000001 274.0,125.99999999999999" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="237.0" cy="237.0" r="29.6" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="163.0" cy="163.0" r="29.6" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1965" data-option="d" onclick="pilihJawaban(this, 1965, 'd', 'd')">
+                                <strong style="color: #2563eb; margin-right: 8px;">D.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="126.0,274.0 126.0,126.0 274.0,126.0 274.0,274.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="163.0" cy="237.0" r="29.6" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="237.0" cy="163.0" r="29.6" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1965" data-option="e" onclick="pilihJawaban(this, 1965, 'e', 'd')">
+                                <strong style="color: #2563eb; margin-right: 8px;">E.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="274.0,126.0 274.0,274.0 126.0,274.0 126.0,126.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="237.0" cy="163.0" r="29.6" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="163.0" cy="237.0" r="29.6" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                        </div>
+                </div>
+                                                <div class="soal-card" id="soal-14" style="display: none;">
+                    <h5>Soal 15 <span style="color: #94a3b8; font-weight: 400;">dari 20</span></h5>
+                    <div
+                        class="pertanyaan-text mt-3 "
+                        data-svg-count="1"
+                        data-svg-object-count="3"
+                    >Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 400" width="100%" height="100%">
+<g transform="translate(0,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="33.5,144.5 144.5,144.5 144.5,255.5 33.5,255.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="311.0" cy="200.0" r="55.5" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">A</text>
+</g>
+<g transform="translate(470,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="255.5,144.5 366.5,144.5 366.5,255.5 255.5,255.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="88.99999999999999" cy="200.0" r="55.5" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">B</text>
+</g>
+<g transform="translate(940,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="89.0" cy="200.0" r="55.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="311.0,148.2 362.8,200.0 311.0,251.8 259.2,200.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">C</text>
+</g>
+<text x="445" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">:</text>
+<text x="895" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">=</text>
+<text x="1350" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">?</text>
+</svg></div>
+                    <div class="mt-4 option-row-figural">
+                                                                                <button class="option-btn option-btn-figural" data-soal="1966" data-option="a" onclick="pilihJawaban(this, 1966, 'a', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">A.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="200.0" cy="89.0" r="55.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="251.8,311.0 200.0,362.8 148.2,311.0 200.0,259.2" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1966" data-option="b" onclick="pilihJawaban(this, 1966, 'b', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">B.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="311.0" cy="200.0" r="55.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="88.99999999999999,148.2 140.79999999999998,200.0 88.99999999999999,251.8 37.19999999999998,200.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1966" data-option="c" onclick="pilihJawaban(this, 1966, 'c', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">C.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="311.0" cy="200.0" r="55.5" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="88.99999999999999,148.2 140.79999999999998,200.0 88.99999999999999,251.8 37.19999999999998,200.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1966" data-option="d" onclick="pilihJawaban(this, 1966, 'd', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">D.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="311.0" cy="200.0" r="55.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="88.99999999999999,148.2 140.79999999999998,200.0 88.99999999999999,251.8 37.19999999999998,200.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1966" data-option="e" onclick="pilihJawaban(this, 1966, 'e', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">E.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="311.0" cy="200.0" r="55.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="88.99999999999999,96.39999999999999 192.6,200.0 88.99999999999999,303.6 -14.600000000000023,200.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                        </div>
+                </div>
+                                                <div class="soal-card" id="soal-15" style="display: none;">
+                    <h5>Soal 16 <span style="color: #94a3b8; font-weight: 400;">dari 20</span></h5>
+                    <div
+                        class="pertanyaan-text mt-3 "
+                        data-svg-count="1"
+                        data-svg-object-count="3"
+                    >Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 400" width="100%" height="100%">
+<g transform="translate(0,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="200.0,33.5 255.5,144.5 144.5,144.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="126.0,264.75 172.25,311.0 126.0,357.25 79.75,311.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="274.0" cy="311.0" r="37.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">A</text>
+</g>
+<g transform="translate(470,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="366.5,200.0 255.5,255.5 255.5,144.5" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="135.25,126.0 88.99999999999999,172.25 42.749999999999986,126.0 88.99999999999999,79.75" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="88.99999999999999" cy="274.0" r="37.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">B</text>
+</g>
+<g transform="translate(940,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="148.2,37.199999999999996 251.8,37.199999999999996 251.8,140.8 148.2,140.8" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="126.0,270.3 166.7,351.7 85.3,351.7" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="274.0,274.0 311.0,311.0 274.0,348.0 237.0,311.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">C</text>
+</g>
+<text x="445" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">:</text>
+<text x="895" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">=</text>
+<text x="1350" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">?</text>
+</svg></div>
+                    <div class="mt-4 option-row-figural">
+                                                                                <button class="option-btn option-btn-figural" data-soal="1967" data-option="a" onclick="pilihJawaban(this, 1967, 'a', 'd')">
+                                <strong style="color: #2563eb; margin-right: 8px;">A.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="362.8,148.2 362.8,251.8 259.2,251.8 259.2,148.2" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="129.7,126.0 48.3,166.7 48.3,85.3" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="125.99999999999999,274.0 88.99999999999999,311.0 51.999999999999986,274.0 88.99999999999999,237.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1967" data-option="b" onclick="pilihJawaban(this, 1967, 'b', 'd')">
+                                <strong style="color: #2563eb; margin-right: 8px;">B.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="251.8,362.8 148.2,362.8 148.2,259.2 251.8,259.2" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="274.0,129.7 233.3,48.29999999999999 314.7,48.299999999999976" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="126.0,125.99999999999999 89.0,88.99999999999999 126.0,51.999999999999986 163.0,88.99999999999999" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1967" data-option="c" onclick="pilihJawaban(this, 1967, 'c', 'd')">
+                                <strong style="color: #2563eb; margin-right: 8px;">C.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="37.19999999999999,251.8 37.19999999999999,148.2 140.8,148.2 140.8,251.8" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="270.3,274.0 351.7,233.3 351.7,314.7" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="274.0,126.00000000000001 311.0,89.00000000000001 348.0,126.00000000000001 311.0,163.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1967" data-option="d" onclick="pilihJawaban(this, 1967, 'd', 'd')">
+                                <strong style="color: #2563eb; margin-right: 8px;">D.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="362.8,148.2 362.8,251.8 259.2,251.8 259.2,148.2" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="129.7,126.0 48.3,166.7 48.3,85.3" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="125.99999999999999,274.0 88.99999999999999,311.0 51.999999999999986,274.0 88.99999999999999,237.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1967" data-option="e" onclick="pilihJawaban(this, 1967, 'e', 'd')">
+                                <strong style="color: #2563eb; margin-right: 8px;">E.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="362.8,148.2 362.8,251.8 259.2,251.8 259.2,148.2" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="129.7,126.0 48.3,166.7 48.3,85.3" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                        </div>
+                </div>
+                                                <div class="soal-card" id="soal-16" style="display: none;">
+                    <h5>Soal 17 <span style="color: #94a3b8; font-weight: 400;">dari 20</span></h5>
+                    <div
+                        class="pertanyaan-text mt-3 "
+                        data-svg-count="1"
+                        data-svg-object-count="3"
+                    >Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 400" width="100%" height="100%">
+<g transform="translate(0,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="107.5,166.7 218.5,166.7 218.5,133.4 292.5,200.0 218.5,266.6 218.5,233.3 107.5,233.3" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="200.0,163.0 237.0,237.0 163.0,237.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">A</text>
+</g>
+<g transform="translate(470,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="292.5,233.3 181.5,233.3 181.5,266.6 107.5,200.0 181.5,133.39999999999998 181.5,166.7 292.5,166.7" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="200.0,237.0 163.0,163.0 237.0,163.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">B</text>
+</g>
+<g transform="translate(940,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="200.0" cy="200.0" r="83.25" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="163.0,163.0 237.0,163.0 237.0,237.0 163.0,237.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">C</text>
+</g>
+<text x="445" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">:</text>
+<text x="895" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">=</text>
+<text x="1350" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">?</text>
+</svg></div>
+                    <div class="mt-4 option-row-figural">
+                                                                                <button class="option-btn option-btn-figural" data-soal="1968" data-option="a" onclick="pilihJawaban(this, 1968, 'a', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">A.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="200.0" cy="200.0" r="24.975" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="237.0,237.0 163.0,237.0 163.0,163.0 237.0,163.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1968" data-option="b" onclick="pilihJawaban(this, 1968, 'b', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">B.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="200.0" cy="200.0" r="83.25" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="237.0,237.0 163.0,237.0 163.0,163.0 237.0,163.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1968" data-option="c" onclick="pilihJawaban(this, 1968, 'c', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">C.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="200.0" cy="200.0" r="83.25" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="163.0,163.0 237.0,163.0 237.0,237.0 163.0,237.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1968" data-option="d" onclick="pilihJawaban(this, 1968, 'd', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">D.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="200.0" cy="200.0" r="83.25" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="237.0,163.0 237.0,237.0 163.0,237.0 163.0,163.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1968" data-option="e" onclick="pilihJawaban(this, 1968, 'e', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">E.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="200.0" cy="200.0" r="83.25" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="237.0,237.0 163.0,237.0 163.0,163.0 237.0,163.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                        </div>
+                </div>
+                                                <div class="soal-card" id="soal-17" style="display: none;">
+                    <h5>Soal 18 <span style="color: #94a3b8; font-weight: 400;">dari 20</span></h5>
+                    <div
+                        class="pertanyaan-text mt-3 "
+                        data-svg-count="1"
+                        data-svg-object-count="3"
+                    >Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 400" width="100%" height="100%">
+<g transform="translate(0,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="126.0,70.5 178.783636654381,108.84955681219041 158.62208150223228,170.90044318780957 93.37791849776775,170.90044318780957 73.21636334561897,108.84955681219043" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="274.0,218.5 326.78363665438104,256.84955681219043 306.6220815022323,318.90044318780957 241.37791849776775,318.90044318780957 221.21636334561896,256.84955681219043" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">A</text>
+</g>
+<g transform="translate(470,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="126.0,218.5 178.783636654381,256.84955681219043 158.62208150223228,318.90044318780957 93.37791849776775,318.90044318780957 73.21636334561897,256.84955681219043" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="274.0,70.50000000000001 326.78363665438104,108.84955681219043 306.6220815022323,170.9004431878096 241.37791849776775,170.9004431878096 221.21636334561896,108.84955681219044" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">B</text>
+</g>
+<g transform="translate(940,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="126.0" cy="126.0" r="51.800000000000004" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="222.2,222.2 325.8,222.2 325.8,325.8 222.2,325.8" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">C</text>
+</g>
+<text x="445" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">:</text>
+<text x="895" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">=</text>
+<text x="1350" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">?</text>
+</svg></div>
+                    <div class="mt-4 option-row-figural">
+                                                                                <button class="option-btn option-btn-figural" data-soal="1969" data-option="a" onclick="pilihJawaban(this, 1969, 'a', 'd')">
+                                <strong style="color: #2563eb; margin-right: 8px;">A.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="126.0" cy="274.0" r="51.800000000000004" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="222.2,177.8 222.2,74.2 325.8,74.2 325.8,177.8" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1969" data-option="b" onclick="pilihJawaban(this, 1969, 'b', 'd')">
+                                <strong style="color: #2563eb; margin-right: 8px;">B.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="274.0" cy="126.0" r="51.800000000000004" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="74.20000000000002,222.2 177.8,222.2 177.8,325.8 74.20000000000002,325.8" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1969" data-option="c" onclick="pilihJawaban(this, 1969, 'c', 'd')">
+                                <strong style="color: #2563eb; margin-right: 8px;">C.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="126.0" cy="274.0" r="51.800000000000004" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1969" data-option="d" onclick="pilihJawaban(this, 1969, 'd', 'd')">
+                                <strong style="color: #2563eb; margin-right: 8px;">D.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="126.0" cy="274.0" r="51.800000000000004" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="222.2,74.20000000000002 325.8,74.20000000000002 325.8,177.8 222.2,177.8" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1969" data-option="e" onclick="pilihJawaban(this, 1969, 'e', 'd')">
+                                <strong style="color: #2563eb; margin-right: 8px;">E.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="126.0" cy="274.0" r="51.800000000000004" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="222.2,74.20000000000002 325.8,74.20000000000002 325.8,177.8 222.2,177.8" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                        </div>
+                </div>
+                                                <div class="soal-card" id="soal-18" style="display: none;">
+                    <h5>Soal 19 <span style="color: #94a3b8; font-weight: 400;">dari 20</span></h5>
+                    <div
+                        class="pertanyaan-text mt-3 "
+                        data-svg-count="1"
+                        data-svg-object-count="3"
+                    >Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 400" width="100%" height="100%">
+<g transform="translate(0,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="89.0" cy="200.0" r="37.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="200.0" cy="200.0" r="64.75" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="311.0" cy="200.0" r="37.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">A</text>
+</g>
+<g transform="translate(470,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<circle cx="311.0" cy="200.0" r="37.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<circle cx="200.0" cy="200.0" r="64.75" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="88.99999999999999" cy="200.0" r="37.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">B</text>
+</g>
+<g transform="translate(940,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="52.0,163.0 126.0,163.0 126.0,237.0 52.0,237.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="135.25,135.25 264.75,135.25 264.75,264.75 135.25,264.75" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="274.0,163.0 348.0,163.0 348.0,237.0 274.0,237.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">C</text>
+</g>
+<text x="445" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">:</text>
+<text x="895" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">=</text>
+<text x="1350" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">?</text>
+</svg></div>
+                    <div class="mt-4 option-row-figural">
+                                                                                <button class="option-btn option-btn-figural" data-soal="1970" data-option="a" onclick="pilihJawaban(this, 1970, 'a', 'c')">
+                                <strong style="color: #2563eb; margin-right: 8px;">A.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="274.0,163.0 348.0,163.0 348.0,237.0 274.0,237.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="135.25,135.25 264.75,135.25 264.75,264.75 135.25,264.75" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="51.999999999999986,163.0 125.99999999999999,163.0 125.99999999999999,237.0 51.999999999999986,237.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1970" data-option="b" onclick="pilihJawaban(this, 1970, 'b', 'c')">
+                                <strong style="color: #2563eb; margin-right: 8px;">B.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="348.0,236.99999999999997 274.0,236.99999999999997 274.0,162.99999999999997 348.0,162.99999999999997" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="264.75,264.75 135.25,264.75 135.25,135.25 264.75,135.25" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="126.0,237.0 51.99999999999999,237.0 51.99999999999998,163.0 125.99999999999997,163.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1970" data-option="c" onclick="pilihJawaban(this, 1970, 'c', 'c')">
+                                <strong style="color: #2563eb; margin-right: 8px;">C.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="274.0,163.0 348.0,163.0 348.0,237.0 274.0,237.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="135.25,135.25 264.75,135.25 264.75,264.75 135.25,264.75" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="51.999999999999986,163.0 125.99999999999999,163.0 125.99999999999999,237.0 51.999999999999986,237.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1970" data-option="d" onclick="pilihJawaban(this, 1970, 'd', 'c')">
+                                <strong style="color: #2563eb; margin-right: 8px;">D.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="299.9,188.9 322.1,188.9 322.1,211.1 299.9,211.1" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="135.25,135.25 264.75,135.25 264.75,264.75 135.25,264.75" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="51.999999999999986,163.0 125.99999999999999,163.0 125.99999999999999,237.0 51.999999999999986,237.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1970" data-option="e" onclick="pilihJawaban(this, 1970, 'e', 'c')">
+                                <strong style="color: #2563eb; margin-right: 8px;">E.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="274.0,163.0 348.0,163.0 348.0,237.0 274.0,237.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="135.25,135.25 264.75,135.25 264.75,264.75 135.25,264.75" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="51.999999999999986,163.0 125.99999999999999,163.0 125.99999999999999,237.0 51.999999999999986,237.0" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                        </div>
+                </div>
+                                                <div class="soal-card" id="soal-19" style="display: none;">
+                    <h5>Soal 20 <span style="color: #94a3b8; font-weight: 400;">dari 20</span></h5>
+                    <div
+                        class="pertanyaan-text mt-3 "
+                        data-svg-count="1"
+                        data-svg-object-count="3"
+                    >Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 400" width="100%" height="100%">
+<g transform="translate(0,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="126.0,79.75 172.25,126.0 126.0,172.25 79.75,126.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="274.0,85.3 314.7,166.7 233.3,166.7" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<mask id="crescent_mask_200000_274000"><rect x="139.5" y="213.5" width="121.0" height="121.0" fill="white"/><circle cx="227.75" cy="274.0" r="47.175" fill="black"/></mask><circle cx="200.0" cy="274.0" r="55.5" fill="#1a1a1a" stroke="#000000" stroke-width="2" mask="url(#crescent_mask_200000_274000)"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">A</text>
+</g>
+<g transform="translate(470,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="79.75,274.0 126.0,227.75 172.25,274.0 126.0,320.25" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="85.3,126.00000000000001 166.7,85.30000000000003 166.7,166.70000000000002" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<mask id="crescent_mask_274000_200000"><rect x="213.5" y="139.5" width="121.0" height="121.0" fill="white"/><circle cx="301.75" cy="200.0" r="47.175" fill="black"/></mask><circle cx="274.0" cy="200.0" r="55.5" fill="#1a1a1a" stroke="#000000" stroke-width="2" mask="url(#crescent_mask_274000_200000)"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">B</text>
+</g>
+<g transform="translate(940,0)">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="85.3,85.3 166.7,85.3 166.7,166.7 85.3,166.7" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="274.0" cy="126.0" r="37.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="200.0,222.2 249.26472754408894,257.9929196913777 230.4472760687501,315.9070803086223 169.5527239312499,315.9070803086223 150.73527245591103,257.9929196913777" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">C</text>
+</g>
+<text x="445" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">:</text>
+<text x="895" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">=</text>
+<text x="1350" y="200" font-size="36" text-anchor="middle" fill="#000" font-weight="bold" font-family="serif">?</text>
+</svg></div>
+                    <div class="mt-4 option-row-figural">
+                                                                                <button class="option-btn option-btn-figural" data-soal="1971" data-option="a" onclick="pilihJawaban(this, 1971, 'a', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">A.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="85.30000000000001,314.7 85.30000000000001,233.3 166.7,233.3 166.7,314.7" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="126.0" cy="126.00000000000001" r="37.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="222.2,200.0 257.9929196913777,150.73527245591106 315.9070803086223,169.5527239312499 315.9070803086223,230.4472760687501 257.9929196913777,249.26472754408897" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1971" data-option="b" onclick="pilihJawaban(this, 1971, 'b', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">B.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="85.30000000000001,314.7 85.30000000000001,233.3 166.7,233.3 166.7,314.7" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="126.0" cy="126.00000000000001" r="37.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="222.2,200.0 257.9929196913777,150.73527245591106 315.9070803086223,169.5527239312499 315.9070803086223,230.4472760687501 257.9929196913777,249.26472754408897" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1971" data-option="c" onclick="pilihJawaban(this, 1971, 'c', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">C.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="233.3,85.3 314.7,85.3 314.7,166.7 233.3,166.7" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="126.00000000000001" cy="126.0" r="37.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="200.0,222.2 249.26472754408894,257.9929196913777 230.4472760687501,315.9070803086223 169.5527239312499,315.9070803086223 150.73527245591103,257.9929196913777" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1971" data-option="d" onclick="pilihJawaban(this, 1971, 'd', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">D.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="314.7,85.30000000000001 314.7,166.7 233.3,166.7 233.3,85.30000000000001" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="274.0" cy="274.0" r="37.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="177.8,200.0 142.0070803086223,249.26472754408894 84.09291969137773,230.4472760687501 84.09291969137773,169.55272393124991 142.00708030862228,150.73527245591106" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                                                            <button class="option-btn option-btn-figural" data-soal="1971" data-option="e" onclick="pilihJawaban(this, 1971, 'e', 'b')">
+                                <strong style="color: #2563eb; margin-right: 8px;">E.</strong> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+<rect x="7" y="7" width="385" height="385" fill="none" stroke="#888" stroke-width="2"/>
+<polygon points="37.78970439580597,200.0 95.34819638439095,142.44150801141504 152.9066883729759,200.0 95.34819638439092,257.55849198858493" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<circle cx="199.99999999999997" cy="95.34819638439097" r="37.0" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<polygon points="215.69777054234132,215.69777054234132 275.842609694313,206.17176385484703 303.48815785063266,260.4292070968885 260.4292070968885,303.48815785063266 206.17176385484703,275.842609694313" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="200.0" y="396" font-size="14" text-anchor="middle" fill="#888">D?</text>
+</svg>
+                            </button>
+                                                                        </div>
+                </div>
+                            </div>
+
+            
+            <div class="exam-nav-buttons">
+                <button class="btn-nav" onclick="navigateSoal(-1)">
+                    <i class="bi-chevron-left"></i> Sebelumnya
+                </button>
+                <button class="btn-nav btn-nav-next" onclick="navigateSoal(1)">
+                    Selanjutnya <i class="bi-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+
+        
+        <div class="exam-sidebar">
+            <div class="sidebar-title">
+                <i class="bi-grid-3x3-gap me-2"></i> Navigasi Soal
+            </div>
+            <div class="nav-soal-grid">
+                                <button class="btn-nav-soal unanswered" id="nav-0" onclick="goToSoal(0)">
+                    1
+                </button>
+                                <button class="btn-nav-soal unanswered" id="nav-1" onclick="goToSoal(1)">
+                    2
+                </button>
+                                <button class="btn-nav-soal unanswered" id="nav-2" onclick="goToSoal(2)">
+                    3
+                </button>
+                                <button class="btn-nav-soal unanswered" id="nav-3" onclick="goToSoal(3)">
+                    4
+                </button>
+                                <button class="btn-nav-soal unanswered" id="nav-4" onclick="goToSoal(4)">
+                    5
+                </button>
+                                <button class="btn-nav-soal unanswered" id="nav-5" onclick="goToSoal(5)">
+                    6
+                </button>
+                                <button class="btn-nav-soal unanswered" id="nav-6" onclick="goToSoal(6)">
+                    7
+                </button>
+                                <button class="btn-nav-soal unanswered" id="nav-7" onclick="goToSoal(7)">
+                    8
+                </button>
+                                <button class="btn-nav-soal unanswered" id="nav-8" onclick="goToSoal(8)">
+                    9
+                </button>
+                                <button class="btn-nav-soal unanswered" id="nav-9" onclick="goToSoal(9)">
+                    10
+                </button>
+                                <button class="btn-nav-soal unanswered" id="nav-10" onclick="goToSoal(10)">
+                    11
+                </button>
+                                <button class="btn-nav-soal unanswered" id="nav-11" onclick="goToSoal(11)">
+                    12
+                </button>
+                                <button class="btn-nav-soal unanswered" id="nav-12" onclick="goToSoal(12)">
+                    13
+                </button>
+                                <button class="btn-nav-soal unanswered" id="nav-13" onclick="goToSoal(13)">
+                    14
+                </button>
+                                <button class="btn-nav-soal unanswered" id="nav-14" onclick="goToSoal(14)">
+                    15
+                </button>
+                                <button class="btn-nav-soal unanswered" id="nav-15" onclick="goToSoal(15)">
+                    16
+                </button>
+                                <button class="btn-nav-soal unanswered" id="nav-16" onclick="goToSoal(16)">
+                    17
+                </button>
+                                <button class="btn-nav-soal unanswered" id="nav-17" onclick="goToSoal(17)">
+                    18
+                </button>
+                                <button class="btn-nav-soal unanswered" id="nav-18" onclick="goToSoal(18)">
+                    19
+                </button>
+                                <button class="btn-nav-soal unanswered" id="nav-19" onclick="goToSoal(19)">
+                    20
+                </button>
+                            </div>
+
+            <div class="sidebar-stats">
+                <div class="stat-row">
+                    <span>Terjawab</span>
+                    <span class="stat-value" id="statAnswered">0</span>
+                </div>
+                <div class="stat-row">
+                    <span>Belum dijawab</span>
+                    <span class="stat-value" id="statUnanswered">20</span>
+                </div>
+                <div class="stat-row" style="margin-top: 8px; padding-top: 8px; border-top: 1px solid rgba(255,255,255,0.06);">
+                    <span>Total Soal</span>
+                    <span class="stat-value">20</span>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+
+        <script src="http://127.0.0.1:8000/js/jquery.min.js"></script>
+        <script src="http://127.0.0.1:8000/js/bootstrap.min.js"></script>
+        <script src="http://127.0.0.1:8000/js/jquery.sticky.js"></script>
+        <script src="http://127.0.0.1:8000/js/jquery.magnific-popup.min.js"></script>
+        <script src="http://127.0.0.1:8000/js/magnific-popup-options.js"></script>
+        <script src="http://127.0.0.1:8000/js/click-scroll.js"></script>
+        <script src="http://127.0.0.1:8000/js/custom.js"></script>
+        <script src="http://127.0.0.1:8000/katex/katex.min.js"></script>
+        <script src="http://127.0.0.1:8000/katex/auto-render.min.js"></script>
+        <script>
+            document.addEventListener('DOMContentLoaded', function() {
+                if (typeof renderMathInElement === 'function') {
+                    renderMathInElement(document.body, {
+                        delimiters: [
+                            {left: '$$', right: '$$', display: true},
+                            {left: '$', right: '$', display: false},
+                            {left: '\\(', right: '\\)', display: false},
+                            {left: '\\[', right: '\\]', display: true}
+                        ],
+                        throwOnError: false
+                    });
+                }
+            });
+
+            // Fullscreen management
+            function enterFullscreen() {
+                const elem = document.documentElement;
+                if (elem.requestFullscreen) {
+                    elem.requestFullscreen();
+                } else if (elem.webkitRequestFullscreen) {
+                    elem.webkitRequestFullscreen();
+                } else if (elem.msRequestFullscreen) {
+                    elem.msRequestFullscreen();
+                }
+                document.getElementById('fullscreenOverlay').style.display = 'none';
+            }
+
+            function toggleFullscreen() {
+                if (!document.fullscreenElement) {
+                    document.documentElement.requestFullscreen();
+                } else {
+                    document.exitFullscreen();
+                }
+            }
+
+            // When user exits fullscreen (e.g. press ESC), show gentle reminder
+            document.addEventListener('fullscreenchange', function() {
+                if (!document.fullscreenElement) {
+                    document.getElementById('fullscreenOverlay').style.display = 'flex';
+                } else {
+                    document.getElementById('fullscreenOverlay').style.display = 'none';
+                }
+            });
+        </script>
+
+        <script>
+    let currentSoal = 0;
+    const totalSoal = 20;
+    let jawabanTerjawab = new Array(totalSoal).fill(false);
+    let timer = 13 * 60;
+    let tryoutId = 286;
+
+    function updateTimer() {
+        const minutes = Math.floor(timer / 60);
+        const seconds = timer % 60;
+        document.getElementById('timerText').textContent = `${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`;
+
+        // Change color when time is running low (< 5 minutes)
+        if (timer <= 300) {
+            document.getElementById('timer').style.color = '#ef4444';
+            document.getElementById('timer').style.animationDuration = '0.5s';
+        }
+
+        if (timer <= 0) {
+            fetch('/tryout/selesai', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').content
+                }
+            }).then(() => {
+                window.location.href = `/tryout/hasil/${tryoutId}`;
+            });
+        } else {
+            timer--;
+            setTimeout(updateTimer, 1000);
+        }
+    }
+    setTimeout(updateTimer, 1000);
+
+    function goToSoal(index) {
+        document.querySelectorAll('.soal-card').forEach(el => el.style.display = 'none');
+        const el = document.getElementById(`soal-${index}`);
+        el.style.display = 'block';
+        currentSoal = index;
+        updateNavButtons();
+
+        // Re-render KaTeX for the new soal
+        if (typeof renderMathInElement === 'function') {
+            renderMathInElement(el, {
+                delimiters: [
+                    {left: '$$', right: '$$', display: true},
+                    {left: '$', right: '$', display: false},
+                    {left: '\\(', right: '\\)', display: false},
+                    {left: '\\[', right: '\\]', display: true}
+                ],
+                throwOnError: false
+            });
+        }
+
+        // Scroll content area to top
+        document.querySelector('.exam-content').scrollTop = 0;
+    }
+
+    function navigateSoal(direction) {
+        const newIndex = currentSoal + direction;
+        if (newIndex >= 0 && newIndex < totalSoal) {
+            goToSoal(newIndex);
+        }
+    }
+
+    function updateNavButtons() {
+        let answeredCount = jawabanTerjawab.filter(Boolean).length;
+        document.getElementById('statAnswered').textContent = answeredCount;
+        document.getElementById('statUnanswered').textContent = totalSoal - answeredCount;
+
+        document.querySelectorAll('.nav-soal-grid .btn-nav-soal').forEach((btn, index) => {
+            btn.classList.remove('current', 'answered', 'unanswered');
+            if (index === currentSoal) {
+                btn.classList.add('current');
+            } else if (jawabanTerjawab[index]) {
+                btn.classList.add('answered');
+            } else {
+                btn.classList.add('unanswered');
+            }
+        });
+    }
+
+    function pilihJawaban(element, soalId, jawaban, kunciJawaban) {
+        const parentDiv = element.closest('.soal-card');
+        parentDiv.querySelectorAll('.option-btn').forEach(btn => {
+            btn.classList.remove('selected', 'correct', 'wrong');
+        });
+        element.classList.add('selected');
+
+        const index = Array.from(document.querySelectorAll('.soal-card')).indexOf(parentDiv);
+        jawabanTerjawab[index] = true;
+        updateNavButtons();
+
+        const isBenar = (jawaban === kunciJawaban);
+        fetch('/tryout/jawab', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').content
+            },
+            body: JSON.stringify({ soal_id: soalId, jawaban: jawaban, is_benar: isBenar })
+        });
+    }
+
+    function selesaiTryout() {
+        if (confirm('Apakah Anda yakin ingin mengakhiri ujian?')) {
+            // Exit fullscreen first
+            if (document.fullscreenElement) {
+                document.exitFullscreen();
+            }
+            fetch('/tryout/selesai', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').content
+                }
+            }).then(() => {
+                window.location.href = `/tryout/hasil/${tryoutId}`;
+            });
+        }
+    }
+
+    // Initialize
+    updateNavButtons();
+</script>
+    </body>
+</html>

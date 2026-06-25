@@ -1,0 +1,1052 @@
+kode,fraktal,topik,pertanyaan,pilihan_a,pilihan_b,pilihan_c,pilihan_d,pilihan_e,kunci_jawaban,pembahasan,pattern_atas,pattern_kanan,pattern_bawah,pattern_kiri,difficulty,shape_type
+TIU-201,201,Figural - Analogi Komposisi,"Perhatikan analogi figural berikut. A:B = C:? Tentukan pilihan yang tepat.
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 1340 400"" width=""100%"" height=""100%"">
+<g transform=""translate(0,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""200.0"" r=""111.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""144.5,144.5 255.5,144.5 255.5,255.5 144.5,255.5"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">A</text>
+</g>
+<g transform=""translate(470,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""200.0"" r=""111.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""255.5,144.5 255.5,255.5 144.5,255.5 144.5,144.5"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">B</text>
+</g>
+<g transform=""translate(940,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""107.5,107.5 292.5,107.5 292.5,292.5 107.5,292.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""200.0,153.75 246.25,246.25 153.75,246.25"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">C</text>
+</g>
+<text x=""445"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">:</text>
+<text x=""895"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">=</text>
+<text x=""1350"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""107.5,107.5 292.5,107.5 292.5,292.5 107.5,292.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""200.0,153.75 246.25,246.25 153.75,246.25"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""200.0,69.1852454804887 330.8147545195113,200.0 200.0,330.8147545195113 69.1852454804887,200.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""232.70368862987783,167.29631137012217 200.0,265.40737725975566 134.59262274024434,200.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""292.5,292.5 107.50000000000001,292.5 107.49999999999999,107.50000000000001 292.5,107.49999999999999"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""200.0,246.25 153.75,153.75 246.25,153.75"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""292.5,107.5 292.5,292.5 107.5,292.5 107.5,107.5"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""246.25,200.0 153.75,246.25 153.75,153.75"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""292.5,107.5 292.5,292.5 107.5,292.5 107.5,107.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""246.25,200.0 153.75,246.25 153.75,153.75"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>",e,Aturan: komposisi berotasi 90 derajat CW. A (lingkaran hitam + kotak outline) -> rotasi 90 = B. C (kotak hitam + segitiga outline) -> rotasi 90 = D. Cari opsi yang menunjukkan hasil rotasi 90 derajat dari C.,,,,,sedang,composite-analogy
+TIU-202,202,Figural - Analogi Komposisi,"Perhatikan analogi figural berikut. A:B = C:? Tentukan pilihan yang tepat.
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 1340 400"" width=""100%"" height=""100%"">
+<g transform=""translate(0,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""126.0"" cy=""126.0"" r=""64.75"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""274.0,218.5 329.5,274.0 274.0,329.5 218.5,274.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">A</text>
+</g>
+<g transform=""translate(470,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""274.0"" cy=""126.0"" r=""64.75"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""126.00000000000001,218.5 181.5,274.0 126.00000000000001,329.5 70.50000000000001,274.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">B</text>
+</g>
+<g transform=""translate(940,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""70.5,70.5 181.5,70.5 181.5,181.5 70.5,181.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""274.0"" cy=""274.0"" r=""46.25"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">C</text>
+</g>
+<text x=""445"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">:</text>
+<text x=""895"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">=</text>
+<text x=""1350"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""218.5,70.5 329.5,70.5 329.5,181.5 218.5,181.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""126.00000000000001"" cy=""274.0"" r=""46.25"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""218.5,70.5 329.5,70.5 329.5,181.5 218.5,181.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""218.5,70.5 329.5,70.5 329.5,181.5 218.5,181.5"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""126.00000000000001"" cy=""274.0"" r=""46.25"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""329.5,70.5 329.5,181.5 218.5,181.5 218.5,70.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""126.00000000000001"" cy=""274.0"" r=""46.25"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""218.5,70.5 329.5,70.5 329.5,181.5 218.5,181.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""126.00000000000001"" cy=""274.0"" r=""46.25"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>",e,Aturan: mirror horizontal (kiri<->kanan). A: circle hitam kiri-atas + diamond outline kanan-bawah -> mirror = B: circle di kanan + diamond di kiri. C -> D dengan aturan sama.,,,,,sedang,composite-analogy
+TIU-203,203,Figural - Analogi Komposisi,"Perhatikan analogi figural berikut. A:B = C:? Tentukan pilihan yang tepat.
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 1340 400"" width=""100%"" height=""100%"">
+<g transform=""translate(0,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""200.0"" r=""101.75000000000001"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""126.0,89.0 163.0,163.0 89.0,163.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""240.7,240.7 307.3,240.7 307.3,307.3 240.7,307.3"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">A</text>
+</g>
+<g transform=""translate(470,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""200.0"" r=""101.75000000000001"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""89.0,274.0 163.0,237.0 163.0,311.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""240.7,159.3 240.7,92.7 307.3,92.7 307.3,159.3"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">B</text>
+</g>
+<g transform=""translate(940,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""200.0,107.5 292.5,200.0 200.0,292.5 107.5,200.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""126.0"" cy=""126.0"" r=""33.3"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""274.0,240.7 307.3,307.3 240.7,307.3"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">C</text>
+</g>
+<text x=""445"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">:</text>
+<text x=""895"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">=</text>
+<text x=""1350"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""200.0,292.5 107.5,200.0 200.0,107.5 292.5,200.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""274.0"" cy=""274.0"" r=""33.3"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""126.00000000000001,159.3 92.70000000000002,92.70000000000002 159.3,92.70000000000002"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""107.5,200.0 200.0,107.5 292.5,200.0 200.0,292.5"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""126.0"" cy=""274.0"" r=""33.3"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""240.7,126.00000000000001 307.3,92.7 307.3,159.3"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""107.5,200.0 200.0,107.5 292.5,200.0 200.0,292.5"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""126.0"" cy=""274.0"" r=""33.3"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""240.7,126.00000000000001 307.3,92.7 307.3,159.3"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""292.5,200.0 200.0,292.5 107.5,200.0 200.0,107.5"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""274.0"" cy=""126.0"" r=""33.3"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""159.3,274.0 92.7,307.3 92.7,240.7"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""200.0,107.5 292.5,200.0 200.0,292.5 107.5,200.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""274.0"" cy=""126.0"" r=""33.3"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""126.00000000000001,240.7 159.3,307.3 92.70000000000002,307.3"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>",b,Aturan: rotasi -90 derajat (CCW). Tiga layer berotasi bersama. A -> rotasi -90 = B. C -> rotasi -90 = D. Perhatikan perubahan posisi setiap elemen.,,,,,sulit,composite-analogy
+TIU-204,204,Figural - Analogi Komposisi,"Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 1340 400"" width=""100%"" height=""100%"">
+<g transform=""translate(0,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<mask id=""crescent_mask_200000_200000""><rect x=""102.5"" y=""102.5"" width=""195.0"" height=""195.0"" fill=""white""/><circle cx=""246.25"" cy=""200.0"" r=""78.625"" fill=""black""/></mask><circle cx=""200.0"" cy=""200.0"" r=""92.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2"" mask=""url(#crescent_mask_200000_200000)""/>
+<circle cx=""200.0"" cy=""200.0"" r=""37.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">A</text>
+</g>
+<g transform=""translate(470,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<mask id=""crescent_mask_200000_200000""><rect x=""102.5"" y=""102.5"" width=""195.0"" height=""195.0"" fill=""white""/><circle cx=""246.25"" cy=""200.0"" r=""78.625"" fill=""black""/></mask><circle cx=""200.0"" cy=""200.0"" r=""92.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2"" mask=""url(#crescent_mask_200000_200000)""/>
+<circle cx=""200.0"" cy=""200.0"" r=""37.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">B</text>
+</g>
+<g transform=""translate(940,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""200.0,116.75 279.17545498157153,174.27433521828561 248.9331222533484,267.3506647817144 151.0668777466516,267.3506647817144 120.82454501842847,174.27433521828564"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""163.0,163.0 237.0,163.0 237.0,237.0 163.0,237.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">C</text>
+</g>
+<text x=""445"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">:</text>
+<text x=""895"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">=</text>
+<text x=""1350"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""200.0,116.75 279.17545498157153,174.27433521828561 248.9331222533484,267.3506647817144 151.0668777466516,267.3506647817144 120.82454501842847,174.27433521828564"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""163.0,163.0 237.0,163.0 237.0,237.0 163.0,237.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""200.0,116.75 279.17545498157153,174.27433521828561 248.9331222533484,267.3506647817144 151.0668777466516,267.3506647817144 120.82454501842847,174.27433521828564"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""163.0,163.0 237.0,163.0 237.0,237.0 163.0,237.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""200.0,116.75 279.17545498157153,174.27433521828561 248.9331222533484,267.3506647817144 151.0668777466516,267.3506647817144 120.82454501842847,174.27433521828564"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""163.0,163.0 237.0,163.0 237.0,237.0 163.0,237.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""163.0,163.0 237.0,163.0 237.0,237.0 163.0,237.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""200.0,283.25 120.82454501842847,225.72566478171439 151.0668777466516,132.64933521828561 248.9331222533484,132.64933521828561 279.17545498157153,225.72566478171436"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""237.0,237.0 163.0,237.0 163.0,163.0 237.0,163.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>",b,"Aturan: mirror vertikal (atas<->bawah). Dua layer bertumpuk di pusat. Karena posisi di pusat, efek mirror vertikal adalah membalik orientasi shape. Terapkan aturan sama dari C ke D.",,,,,sedang,composite-analogy
+TIU-205,205,Figural - Analogi Komposisi,"Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 1340 400"" width=""100%"" height=""100%"">
+<g transform=""translate(0,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""107.5,107.5 218.5,107.5 218.5,218.5 107.5,218.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""237.0,190.75 283.25,283.25 190.75,283.25"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">A</text>
+</g>
+<g transform=""translate(470,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""292.5,292.5 181.5,292.5 181.5,181.5 292.5,181.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""163.0,209.25 116.75,116.75 209.25,116.75"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">B</text>
+</g>
+<g transform=""translate(940,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""126.0,74.19999999999999 177.8,126.0 126.0,177.8 74.19999999999999,126.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""274.0"" cy=""274.0"" r=""40.7"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">C</text>
+</g>
+<text x=""445"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">:</text>
+<text x=""895"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">=</text>
+<text x=""1350"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""274.0,325.8 222.2,274.0 274.0,222.2 325.8,274.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""126.00000000000001"" cy=""126.00000000000001"" r=""40.7"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""274.0,325.8 222.2,274.0 274.0,222.2 325.8,274.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""126.00000000000001"" cy=""126.00000000000001"" r=""20.35"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""274.0,74.19999999999999 325.8,126.0 274.0,177.8 222.2,126.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""126.00000000000001"" cy=""274.0"" r=""40.7"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""325.8,126.0 274.0,177.8 222.2,126.0 274.0,74.19999999999999"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""126.00000000000001"" cy=""274.0"" r=""40.7"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""274.0,325.8 222.2,274.0 274.0,222.2 325.8,274.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""126.00000000000001"" cy=""126.00000000000001"" r=""40.7"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>",e,Aturan: rotasi 180 derajat. Semua elemen berputar 180 mengelilingi pusat. A (kotak kiri-atas + segitiga kanan-bawah) -> 180 = B (kotak kanan-bawah + segitiga kiri-atas). C -> D dengan aturan sama.,,,,,sedang,composite-analogy
+TIU-206,206,Figural - Analogi Komposisi,"Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 1340 400"" width=""100%"" height=""100%"">
+<g transform=""translate(0,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""126.0"" r=""55.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""200.0,227.75 246.25,274.0 200.0,320.25 153.75,274.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""172.25,190.01 205.55,190.01 205.55,180.02 227.75,200.0 205.55,219.98 205.55,209.99 172.25,209.99"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">A</text>
+</g>
+<g transform=""translate(470,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""274.0"" cy=""200.0"" r=""55.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""172.25,200.0 126.00000000000001,246.25 79.75000000000001,200.0 126.00000000000001,153.75"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""209.99,172.25 209.99,205.55 219.98,205.55 200.0,227.75 180.02,205.55 190.01,205.55 190.01,172.25"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">B</text>
+</g>
+<g transform=""translate(940,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""200.0,74.19999999999999 251.8,177.8 148.2,177.8"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""153.75,227.75 246.25,227.75 246.25,320.25 153.75,320.25"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""200.0"" r=""27.75"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">C</text>
+</g>
+<text x=""445"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">:</text>
+<text x=""895"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">=</text>
+<text x=""1350"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""172.25,153.75 172.25,246.25 79.75000000000001,246.25 79.75000000000001,153.75"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""200.0"" r=""27.75"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""74.19999999999999,200.0 177.8,148.2 177.8,251.8"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""227.75,246.25 227.75,153.75 320.25,153.75 320.25,246.25"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""200.0"" r=""27.75"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""325.8,200.0 222.2,251.8 222.2,148.2"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""172.25,153.75 172.25,246.25 79.75000000000001,246.25 79.75000000000001,153.75"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""200.0"" r=""27.75"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""288.95403307326774,111.04596692673229 252.32590180780454,220.9303607231218 179.0696392768782,147.67409819219546"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""147.67409819219552,186.91852454804882 213.08147545195118,252.32590180780448 147.67409819219552,317.73327906756015 82.26672093243987,252.32590180780448"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""200.0"" r=""27.75"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""325.8,200.0 222.2,251.8 222.2,148.2"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""172.25,153.75 172.25,246.25 79.75000000000001,246.25 79.75000000000001,153.75"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""200.0"" r=""27.75"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>",c,"Aturan: rotasi 90 CW. Tiga layer vertikal berotasi: circle atas, diamond bawah, arrow tengah. C (triangle outline atas, square hitam bawah, circle hitam tengah) -> rotasi 90 = D.",,,,,sulit,composite-analogy
+TIU-207,207,Figural - Analogi Komposisi,"Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 1340 400"" width=""100%"" height=""100%"">
+<g transform=""translate(0,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""274.0,126.0 344.37818220584137,177.1327424162539 317.49610866964304,259.8672575837461 230.503891330357,259.8672575837461 203.62181779415863,177.1327424162539"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""126.0"" cy=""200.0"" r=""55.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">A</text>
+</g>
+<g transform=""translate(470,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""126.00000000000001,126.0 196.37818220584137,177.1327424162539 169.49610866964304,259.8672575837461 82.503891330357,259.8672575837461 55.621817794158645,177.1327424162539"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""274.0"" cy=""200.0"" r=""55.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">B</text>
+</g>
+<g transform=""translate(940,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""274.0,135.25 338.75,200.0 274.0,264.75 209.25,200.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""70.5,144.5 181.5,144.5 181.5,255.5 70.5,255.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">C</text>
+</g>
+<text x=""445"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">:</text>
+<text x=""895"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">=</text>
+<text x=""1350"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""126.00000000000001,135.25 190.75,200.0 126.00000000000001,264.75 61.250000000000014,200.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""218.5,144.5 329.5,144.5 329.5,255.5 218.5,255.5"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""126.00000000000001,102.87500000000001 223.125,200.0 126.00000000000001,297.125 28.87500000000003,200.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""218.5,144.5 329.5,144.5 329.5,255.5 218.5,255.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""126.00000000000001,135.25 190.75,200.0 126.00000000000001,264.75 61.250000000000014,200.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""218.5,144.5 329.5,144.5 329.5,255.5 218.5,255.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""126.00000000000003,264.75 61.25000000000003,200.0 126.0,135.25 190.75,200.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""329.5,255.5 218.5,255.5 218.5,144.5 329.5,144.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""126.00000000000001,135.25 190.75,200.0 126.00000000000001,264.75 61.250000000000014,200.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""218.5,144.5 329.5,144.5 329.5,255.5 218.5,255.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>",e,Aturan: mirror horizontal. Elemen di kiri pindah ke kanan dan sebaliknya. A (pentagon outline kanan + circle hitam kiri) -> mirror = B. C (diamond outline kanan + kotak hitam kiri) -> mirror = D.,,,,,mudah,composite-analogy
+TIU-208,208,Figural - Analogi Komposisi,"Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 1340 400"" width=""100%"" height=""100%"">
+<g transform=""translate(0,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""126.0,70.5 181.5,181.5 70.5,181.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""227.75,153.75 320.25,153.75 320.25,246.25 227.75,246.25"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""274.0"" r=""37.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">A</text>
+</g>
+<g transform=""translate(470,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""70.5,274.0 181.5,218.5 181.5,329.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""153.75,172.25 153.75,79.75000000000001 246.25,79.75000000000001 246.25,172.25"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""274.0"" cy=""200.0"" r=""37.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">B</text>
+</g>
+<g transform=""translate(940,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""126.0,74.19999999999999 177.8,126.0 126.0,177.8 74.19999999999999,126.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""274.0"" cy=""200.0"" r=""40.7"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""200.0,237.0 237.0,311.0 163.0,311.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">C</text>
+</g>
+<text x=""445"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">:</text>
+<text x=""895"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">=</text>
+<text x=""1350"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""74.19999999999999,274.0 126.0,222.2 177.8,274.0 126.0,325.8"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""126.00000000000001"" r=""40.7"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""237.0,200.0 311.0,163.0 311.0,237.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""325.8,126.0 274.0,177.8 222.2,126.0 274.0,74.19999999999999"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""274.0"" r=""40.7"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""163.0,200.0 89.00000000000001,237.0 89.00000000000001,163.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""74.19999999999999,274.0 126.0,222.2 177.8,274.0 126.0,325.8"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""126.00000000000001"" r=""40.7"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""237.0,200.0 311.0,163.0 311.0,237.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""58.72006511892776,163.37186873453683 131.97632764985408,163.37186873453683 131.9763276498541,236.62813126546317 58.720065118927764,236.62813126546317"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""252.32590180780448"" cy=""147.67409819219552"" r=""40.7"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""226.1629509039022,226.1629509039022 304.651803615609,252.32590180780448 252.32590180780448,304.651803615609"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""74.19999999999999,274.0 126.0,222.2 177.8,274.0 126.0,325.8"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""126.00000000000001"" r=""40.7"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>",c,"Aturan: rotasi -90 derajat (CCW). Tiga layer dengan posisi berbeda berotasi bersama. C (diamond hitam kiri-atas, circle outline kanan-tengah, triangle outline tengah-bawah) -> rotasi -90 = D.",,,,,sulit,composite-analogy
+TIU-209,209,Figural - Analogi Komposisi,"Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 1340 400"" width=""100%"" height=""100%"">
+<g transform=""translate(0,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""126.0,144.5 181.5,200.0 126.0,255.5 70.5,200.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<mask id=""crescent_mask_274000_200000""><rect x=""222.75"" y=""148.75"" width=""102.5"" height=""102.5"" fill=""white""/><circle cx=""297.125"" cy=""200.0"" r=""39.3125"" fill=""black""/></mask><circle cx=""274.0"" cy=""200.0"" r=""46.25"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2"" mask=""url(#crescent_mask_274000_200000)""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">A</text>
+</g>
+<g transform=""translate(470,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""126.0,144.5 181.5,200.0 126.0,255.5 70.5,200.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<mask id=""crescent_mask_274000_200000""><rect x=""222.75"" y=""148.75"" width=""102.5"" height=""102.5"" fill=""white""/><circle cx=""297.125"" cy=""200.0"" r=""39.3125"" fill=""black""/></mask><circle cx=""274.0"" cy=""200.0"" r=""46.25"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2"" mask=""url(#crescent_mask_274000_200000)""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">B</text>
+</g>
+<g transform=""translate(940,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""126.0"" cy=""200.0"" r=""51.800000000000004"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""274.0,159.3 312.70800021321276,187.42300832893963 297.9228597683037,232.92699167106036 250.07714023169635,232.92699167106036 235.29199978678724,187.42300832893966"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">C</text>
+</g>
+<text x=""445"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">:</text>
+<text x=""895"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">=</text>
+<text x=""1350"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""126.0"" r=""51.800000000000004"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""240.7,274.0 212.57699167106034,312.70800021321276 167.07300832893964,297.9228597683037 167.07300832893964,250.07714023169635 212.57699167106034,235.29199978678724"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""126.0"" cy=""200.0"" r=""51.800000000000004"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""274.0,159.3 312.70800021321276,187.42300832893963 297.9228597683037,232.92699167106036 250.07714023169635,232.92699167106036 235.29199978678724,187.42300832893966"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""126.0"" cy=""200.0"" r=""15.540000000000001"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""274.0,159.3 312.70800021321276,187.42300832893963 297.9228597683037,232.92699167106036 250.07714023169635,232.92699167106036 235.29199978678724,187.42300832893966"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""126.0"" cy=""200.0"" r=""51.800000000000004"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""274.0,159.3 312.70800021321276,187.42300832893963 297.9228597683037,232.92699167106036 250.07714023169635,232.92699167106036 235.29199978678724,187.42300832893966"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""274.0"" cy=""200.0"" r=""51.800000000000004"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""126.00000000000001,159.3 164.70800021321276,187.42300832893963 149.92285976830368,232.92699167106036 102.07714023169636,232.92699167106036 87.29199978678726,187.42300832893966"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>",b,Aturan: mirror vertikal. Posisi Y berubah (atas<->bawah). A (diamond hitam kiri + crescent outline kanan) -> mirror vertikal = B. C -> D = mirror vertikal dari C.,,,,,mudah,composite-analogy
+TIU-210,210,Figural - Analogi Komposisi,"Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 1340 400"" width=""100%"" height=""100%"">
+<g transform=""translate(0,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""126.0,173.36 214.8,173.36 214.8,146.72 274.0,200.0 214.8,253.28 214.8,226.64 126.0,226.64"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""126.0"" cy=""126.0"" r=""33.3"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""244.4,244.4 303.6,244.4 303.6,303.6 244.4,303.6"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">A</text>
+</g>
+<g transform=""translate(470,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""274.0,226.64 185.2,226.64 185.2,253.28 126.0,200.0 185.2,146.72 185.2,173.36 274.0,173.36"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""274.0"" cy=""274.0"" r=""33.3"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""155.60000000000002,155.60000000000002 96.4,155.60000000000002 96.4,96.4 155.60000000000002,96.4"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">B</text>
+</g>
+<g transform=""translate(940,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""200.0,135.25 264.75,264.75 135.25,264.75"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""126.0,96.4 155.6,126.0 126.0,155.6 96.4,126.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""274.0"" cy=""274.0"" r=""29.6"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">C</text>
+</g>
+<text x=""445"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">:</text>
+<text x=""895"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">=</text>
+<text x=""1350"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""200.0,135.25 264.75,264.75 135.25,264.75"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""274.0,96.4 303.6,126.0 274.0,155.6 244.4,126.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""126.00000000000001"" cy=""274.0"" r=""29.6"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""200.0,264.75 135.25,135.25 264.75,135.25"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""274.0,303.6 244.39999999999998,274.0 274.0,244.39999999999998 303.6,274.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""126.00000000000001"" cy=""126.00000000000001"" r=""29.6"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""264.75,200.0 135.25,264.75 135.25,135.25"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""303.6,126.0 274.0,155.60000000000002 244.4,126.0 274.0,96.4"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""126.00000000000001"" cy=""274.0"" r=""29.6"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""200.0,264.75 135.25,135.25 264.75,135.25"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""126.00000000000001"" cy=""126.00000000000001"" r=""29.6"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""200.0,264.75 135.25,135.25 264.75,135.25"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""274.0,303.6 244.39999999999998,274.0 274.0,244.39999999999998 303.6,274.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""126.00000000000001"" cy=""126.00000000000001"" r=""29.6"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>",b,Aturan: rotasi 180. A (arrow tengah + circle kiri-atas + square outline kanan-bawah) -> 180 = B. C (triangle tengah + diamond kiri-atas + circle outline kanan-bawah) -> 180 = D.,,,,,sulit,composite-analogy
+TIU-211,211,Figural - Analogi Komposisi,"Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 1340 400"" width=""100%"" height=""100%"">
+<g transform=""translate(0,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""42.75,42.75 135.25,42.75 135.25,135.25 42.75,135.25"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""264.75,42.75 357.25,42.75 357.25,135.25 264.75,135.25"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""144.5,181.5 255.5,181.5 255.5,292.5 144.5,292.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">A</text>
+</g>
+<g transform=""translate(470,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""357.25,42.75 357.25,135.25 264.75,135.25 264.75,42.75"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""357.25,264.75 357.25,357.25 264.75,357.25 264.75,264.75"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""218.5,144.5 218.5,255.5 107.5,255.5 107.5,144.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">B</text>
+</g>
+<g transform=""translate(940,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""89.0,42.75 135.25,135.25 42.75,135.25"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""311.0,42.75 357.25,135.25 264.75,135.25"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""200.0,181.5 255.5,292.5 144.5,292.5"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">C</text>
+</g>
+<text x=""445"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">:</text>
+<text x=""895"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">=</text>
+<text x=""1350"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""357.25,89.0 264.75,135.25 264.75,42.75"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""357.25,311.0 264.75,357.25 264.75,264.75"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""218.5,200.0 107.5,255.5 107.5,144.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""357.25,89.0 264.75,135.25 264.75,42.75"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""357.25,311.0 264.75,357.25 264.75,264.75"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""218.5,200.0 107.5,255.5 107.5,144.5"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""42.75,311.0 135.25,264.75 135.25,357.25"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""42.75,88.99999999999997 135.25,42.74999999999997 135.25,135.24999999999997"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""181.5,200.0 292.5,144.5 292.5,255.5"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""311.0,357.25 264.75,264.75 357.25,264.75"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""89.0,357.25 42.74999999999999,264.75 135.25,264.75"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""200.0,218.5 144.5,107.5 255.5,107.5"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""311.0,42.75 357.25,135.25 264.75,135.25"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""88.99999999999999,42.75 135.25,135.25 42.749999999999986,135.25"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""200.0,181.5 255.5,292.5 144.5,292.5"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>",b,Aturan: rotasi 90 CW. A (2 kotak outline di atas + 1 kotak hitam di bawah) -> rotasi 90 = B. C (2 segitiga hitam di atas + 1 segitiga outline di bawah) -> rotasi 90 = D.,,,,,sedang,composite-analogy
+TIU-212,212,Figural - Analogi Komposisi,"Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 1340 400"" width=""100%"" height=""100%"">
+<g transform=""translate(0,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""89.0"" r=""55.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""200.0,255.5 255.5,311.0 200.0,366.5 144.5,311.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">A</text>
+</g>
+<g transform=""translate(470,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""89.0"" r=""55.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""200.0,255.5 255.5,311.0 200.0,366.5 144.5,311.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">B</text>
+</g>
+<g transform=""translate(940,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""200.0,37.199999999999996 251.8,89.0 200.0,140.8 148.2,89.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""311.0"" r=""51.800000000000004"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">C</text>
+</g>
+<text x=""445"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">:</text>
+<text x=""895"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">=</text>
+<text x=""1350"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""200.0,37.199999999999996 251.8,89.0 200.0,140.8 148.2,89.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""311.0"" r=""51.800000000000004"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""200.0,37.199999999999996 251.8,89.0 200.0,140.8 148.2,89.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""311.0"" r=""51.800000000000004"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""200.0,362.8 148.2,311.0 200.0,259.2 251.8,311.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""199.99999999999997"" cy=""88.99999999999999"" r=""51.800000000000004"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""200.0,37.199999999999996 251.8,89.0 200.0,140.8 148.2,89.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""311.0"" r=""51.800000000000004"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""200.0,37.199999999999996 251.8,89.0 200.0,140.8 148.2,89.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""311.0"" r=""51.800000000000004"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>",b,Aturan: mirror horizontal. A (circle hitam atas + diamond hitam bawah) -> mirror horizontal = B. C (diamond outline atas + circle outline bawah) -> D = mirror horizontal dari C.,,,,,sedang,composite-analogy
+TIU-213,213,Figural - Analogi Komposisi,"Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 1340 400"" width=""100%"" height=""100%"">
+<g transform=""translate(0,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""126.0"" cy=""200.0"" r=""64.75"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""200.0,89.0 237.0,163.0 163.0,163.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""240.7,166.7 307.3,166.7 307.3,233.3 240.7,233.3"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">A</text>
+</g>
+<g transform=""translate(470,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""274.0"" cy=""200.0"" r=""64.75"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""200.0,311.0 163.0,237.0 237.0,237.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""159.3,233.3 92.70000000000002,233.3 92.70000000000002,166.7 159.3,166.7"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">B</text>
+</g>
+<g transform=""translate(940,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""126.0,140.8 185.2,200.0 126.0,259.2 66.8,200.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""166.7,92.7 233.3,92.7 233.3,159.3 166.7,159.3"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""274.0,166.7 307.3,233.3 240.7,233.3"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">C</text>
+</g>
+<text x=""445"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">:</text>
+<text x=""895"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">=</text>
+<text x=""1350"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""274.0,259.2 214.8,200.0 274.0,140.8 333.2,200.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""233.3,307.3 166.7,307.3 166.7,240.7 233.3,240.7"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""274.0,140.8 333.2,200.0 274.0,259.2 214.8,200.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""166.7,92.7 233.3,92.7 233.3,159.3 166.7,159.3"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""126.00000000000001,166.7 159.3,233.3 92.70000000000002,233.3"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""274.0,259.2 214.8,200.0 274.0,140.8 333.2,200.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""233.3,307.3 166.7,307.3 166.7,240.7 233.3,240.7"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""126.00000000000001,233.3 92.70000000000002,166.7 159.3,166.7"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""140.8,274.0 200.0,214.8 259.2,274.0 200.0,333.2"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""92.69999999999999,233.3 92.69999999999999,166.7 159.3,166.7 159.3,233.3"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""166.7,126.00000000000001 233.3,92.7 233.3,159.3"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""274.0,259.2 214.8,200.0 274.0,140.8 333.2,200.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""233.3,307.3 166.7,307.3 166.7,240.7 233.3,240.7"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""126.00000000000001,233.3 92.70000000000002,166.7 159.3,166.7"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>",e,Aturan: rotasi 180. A (circle kiri + triangle atas + square kanan) -> 180 = B. C (diamond kiri + square hitam atas + triangle kanan) -> 180 = D.,,,,,sedang,composite-analogy
+TIU-214,214,Figural - Analogi Komposisi,"Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 1340 400"" width=""100%"" height=""100%"">
+<g transform=""translate(0,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<mask id=""crescent_mask_200000_200000""><rect x=""111.75"" y=""111.75"" width=""176.5"" height=""176.5"" fill=""white""/><circle cx=""241.625"" cy=""200.0"" r=""70.7625"" fill=""black""/></mask><circle cx=""200.0"" cy=""200.0"" r=""83.25"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2"" mask=""url(#crescent_mask_200000_200000)""/>
+<polygon points=""163.0,129.7 194.6701819926286,152.70973408731425 182.57324890133935,189.94026591268576 143.42675109866065,189.94026591268576 131.3298180073714,152.70973408731425"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""237.0,203.7 268.6701819926286,226.70973408731425 256.57324890133935,263.94026591268573 217.42675109866065,263.94026591268573 205.3298180073714,226.70973408731425"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">A</text>
+</g>
+<g transform=""translate(470,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<mask id=""crescent_mask_200000_200000""><rect x=""111.75"" y=""111.75"" width=""176.5"" height=""176.5"" fill=""white""/><circle cx=""241.625"" cy=""200.0"" r=""70.7625"" fill=""black""/></mask><circle cx=""200.0"" cy=""200.0"" r=""83.25"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2"" mask=""url(#crescent_mask_200000_200000)""/>
+<polygon points=""129.7,237.0 152.70973408731425,205.3298180073714 189.94026591268573,217.42675109866065 189.94026591268573,256.57324890133935 152.70973408731425,268.6701819926286"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""203.7,163.0 226.70973408731425,131.3298180073714 263.94026591268573,143.42675109866065 263.94026591268573,182.57324890133935 226.70973408731425,194.6701819926286"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">B</text>
+</g>
+<g transform=""translate(940,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""126.0,126.0 274.0,126.0 274.0,274.0 126.0,274.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""163.0"" cy=""163.0"" r=""29.6"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""237.0"" cy=""237.0"" r=""29.6"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">C</text>
+</g>
+<text x=""445"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">:</text>
+<text x=""895"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">=</text>
+<text x=""1350"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""126.0,126.0 274.0,126.0 274.0,274.0 126.0,274.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""237.0"" cy=""163.0"" r=""29.6"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""163.0"" cy=""237.0"" r=""29.6"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""163.0"" cy=""237.0"" r=""29.6"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""237.0"" cy=""163.0"" r=""29.6"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""274.0,274.0 126.00000000000001,274.0 125.99999999999999,126.00000000000001 274.0,125.99999999999999"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""237.0"" cy=""237.0"" r=""29.6"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""163.0"" cy=""163.0"" r=""29.6"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""126.0,274.0 126.0,126.0 274.0,126.0 274.0,274.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""163.0"" cy=""237.0"" r=""29.6"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""237.0"" cy=""163.0"" r=""29.6"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""274.0,126.0 274.0,274.0 126.0,274.0 126.0,126.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""237.0"" cy=""163.0"" r=""29.6"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""163.0"" cy=""237.0"" r=""29.6"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>",d,Aturan: rotasi -90 derajat (CCW). A (crescent hitam tengah + 2 pentagon outline pojok) -> rotasi -90 = B. C (square outline tengah + 2 circle hitam pojok) -> rotasi -90 = D.,,,,,sulit,composite-analogy
+TIU-215,215,Figural - Analogi Komposisi,"Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 1340 400"" width=""100%"" height=""100%"">
+<g transform=""translate(0,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""33.5,144.5 144.5,144.5 144.5,255.5 33.5,255.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""311.0"" cy=""200.0"" r=""55.5"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">A</text>
+</g>
+<g transform=""translate(470,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""255.5,144.5 366.5,144.5 366.5,255.5 255.5,255.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""88.99999999999999"" cy=""200.0"" r=""55.5"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">B</text>
+</g>
+<g transform=""translate(940,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""89.0"" cy=""200.0"" r=""55.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""311.0,148.2 362.8,200.0 311.0,251.8 259.2,200.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">C</text>
+</g>
+<text x=""445"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">:</text>
+<text x=""895"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">=</text>
+<text x=""1350"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""89.0"" r=""55.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""251.8,311.0 200.0,362.8 148.2,311.0 200.0,259.2"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""311.0"" cy=""200.0"" r=""55.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""88.99999999999999,148.2 140.79999999999998,200.0 88.99999999999999,251.8 37.19999999999998,200.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""311.0"" cy=""200.0"" r=""55.5"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""88.99999999999999,148.2 140.79999999999998,200.0 88.99999999999999,251.8 37.19999999999998,200.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""311.0"" cy=""200.0"" r=""55.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""88.99999999999999,148.2 140.79999999999998,200.0 88.99999999999999,251.8 37.19999999999998,200.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""311.0"" cy=""200.0"" r=""55.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""88.99999999999999,96.39999999999999 192.6,200.0 88.99999999999999,303.6 -14.600000000000023,200.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>",b,Aturan: mirror horizontal. A (kotak hitam kiri + lingkaran outline kanan) -> mirror = B (kotak hitam kanan + lingkaran outline kiri). C (lingkaran hitam kiri + diamond outline kanan) -> mirror = D.,,,,,mudah,composite-analogy
+TIU-216,216,Figural - Analogi Komposisi,"Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 1340 400"" width=""100%"" height=""100%"">
+<g transform=""translate(0,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""200.0,33.5 255.5,144.5 144.5,144.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""126.0,264.75 172.25,311.0 126.0,357.25 79.75,311.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""274.0"" cy=""311.0"" r=""37.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">A</text>
+</g>
+<g transform=""translate(470,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""366.5,200.0 255.5,255.5 255.5,144.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""135.25,126.0 88.99999999999999,172.25 42.749999999999986,126.0 88.99999999999999,79.75"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""88.99999999999999"" cy=""274.0"" r=""37.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">B</text>
+</g>
+<g transform=""translate(940,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""148.2,37.199999999999996 251.8,37.199999999999996 251.8,140.8 148.2,140.8"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""126.0,270.3 166.7,351.7 85.3,351.7"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""274.0,274.0 311.0,311.0 274.0,348.0 237.0,311.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">C</text>
+</g>
+<text x=""445"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">:</text>
+<text x=""895"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">=</text>
+<text x=""1350"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""362.8,148.2 362.8,251.8 259.2,251.8 259.2,148.2"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""129.7,126.0 48.3,166.7 48.3,85.3"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""125.99999999999999,274.0 88.99999999999999,311.0 51.999999999999986,274.0 88.99999999999999,237.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""251.8,362.8 148.2,362.8 148.2,259.2 251.8,259.2"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""274.0,129.7 233.3,48.29999999999999 314.7,48.299999999999976"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""126.0,125.99999999999999 89.0,88.99999999999999 126.0,51.999999999999986 163.0,88.99999999999999"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""37.19999999999999,251.8 37.19999999999999,148.2 140.8,148.2 140.8,251.8"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""270.3,274.0 351.7,233.3 351.7,314.7"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""274.0,126.00000000000001 311.0,89.00000000000001 348.0,126.00000000000001 311.0,163.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""362.8,148.2 362.8,251.8 259.2,251.8 259.2,148.2"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""129.7,126.0 48.3,166.7 48.3,85.3"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""125.99999999999999,274.0 88.99999999999999,311.0 51.999999999999986,274.0 88.99999999999999,237.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""362.8,148.2 362.8,251.8 259.2,251.8 259.2,148.2"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""129.7,126.0 48.3,166.7 48.3,85.3"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>",d,Aturan: rotasi 90 CW. A (triangle hitam atas + diamond outline kiri-bawah + circle outline kanan-bawah) -> rotasi 90 = B. C -> rotasi 90 = D.,,,,,sulit,composite-analogy
+TIU-217,217,Figural - Analogi Komposisi,"Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 1340 400"" width=""100%"" height=""100%"">
+<g transform=""translate(0,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""107.5,166.7 218.5,166.7 218.5,133.4 292.5,200.0 218.5,266.6 218.5,233.3 107.5,233.3"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""200.0,163.0 237.0,237.0 163.0,237.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">A</text>
+</g>
+<g transform=""translate(470,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""292.5,233.3 181.5,233.3 181.5,266.6 107.5,200.0 181.5,133.39999999999998 181.5,166.7 292.5,166.7"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""200.0,237.0 163.0,163.0 237.0,163.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">B</text>
+</g>
+<g transform=""translate(940,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""200.0"" r=""83.25"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""163.0,163.0 237.0,163.0 237.0,237.0 163.0,237.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">C</text>
+</g>
+<text x=""445"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">:</text>
+<text x=""895"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">=</text>
+<text x=""1350"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""200.0"" r=""24.975"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""237.0,237.0 163.0,237.0 163.0,163.0 237.0,163.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""200.0"" r=""83.25"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""237.0,237.0 163.0,237.0 163.0,163.0 237.0,163.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""200.0"" r=""83.25"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""163.0,163.0 237.0,163.0 237.0,237.0 163.0,237.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""200.0"" r=""83.25"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""237.0,163.0 237.0,237.0 163.0,237.0 163.0,163.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""200.0"" r=""83.25"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""237.0,237.0 163.0,237.0 163.0,163.0 237.0,163.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>",b,Aturan: rotasi 180. Dua layer bertumpuk di pusat. A (arrow hitam + triangle outline) -> 180 = B (arrow terbalik). C (circle hitam + square outline) -> 180 = D.,,,,,mudah,composite-analogy
+TIU-218,218,Figural - Analogi Komposisi,"Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 1340 400"" width=""100%"" height=""100%"">
+<g transform=""translate(0,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""126.0,70.5 178.783636654381,108.84955681219041 158.62208150223228,170.90044318780957 93.37791849776775,170.90044318780957 73.21636334561897,108.84955681219043"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""274.0,218.5 326.78363665438104,256.84955681219043 306.6220815022323,318.90044318780957 241.37791849776775,318.90044318780957 221.21636334561896,256.84955681219043"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">A</text>
+</g>
+<g transform=""translate(470,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""126.0,218.5 178.783636654381,256.84955681219043 158.62208150223228,318.90044318780957 93.37791849776775,318.90044318780957 73.21636334561897,256.84955681219043"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""274.0,70.50000000000001 326.78363665438104,108.84955681219043 306.6220815022323,170.9004431878096 241.37791849776775,170.9004431878096 221.21636334561896,108.84955681219044"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">B</text>
+</g>
+<g transform=""translate(940,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""126.0"" cy=""126.0"" r=""51.800000000000004"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""222.2,222.2 325.8,222.2 325.8,325.8 222.2,325.8"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">C</text>
+</g>
+<text x=""445"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">:</text>
+<text x=""895"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">=</text>
+<text x=""1350"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""126.0"" cy=""274.0"" r=""51.800000000000004"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""222.2,177.8 222.2,74.2 325.8,74.2 325.8,177.8"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""274.0"" cy=""126.0"" r=""51.800000000000004"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""74.20000000000002,222.2 177.8,222.2 177.8,325.8 74.20000000000002,325.8"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""126.0"" cy=""274.0"" r=""51.800000000000004"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""126.0"" cy=""274.0"" r=""51.800000000000004"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""222.2,74.20000000000002 325.8,74.20000000000002 325.8,177.8 222.2,177.8"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""126.0"" cy=""274.0"" r=""51.800000000000004"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""222.2,74.20000000000002 325.8,74.20000000000002 325.8,177.8 222.2,177.8"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>",d,Aturan: mirror vertikal. A (pentagon hitam kiri-atas + pentagon outline kanan-bawah) -> mirror vertikal = B (pentagon hitam kiri-bawah + pentagon outline kanan-atas). C -> mirror = D.,,,,,sedang,composite-analogy
+TIU-219,219,Figural - Analogi Komposisi,"Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 1340 400"" width=""100%"" height=""100%"">
+<g transform=""translate(0,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""89.0"" cy=""200.0"" r=""37.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""200.0"" r=""64.75"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""311.0"" cy=""200.0"" r=""37.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">A</text>
+</g>
+<g transform=""translate(470,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<circle cx=""311.0"" cy=""200.0"" r=""37.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""200.0"" cy=""200.0"" r=""64.75"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""88.99999999999999"" cy=""200.0"" r=""37.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">B</text>
+</g>
+<g transform=""translate(940,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""52.0,163.0 126.0,163.0 126.0,237.0 52.0,237.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""135.25,135.25 264.75,135.25 264.75,264.75 135.25,264.75"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""274.0,163.0 348.0,163.0 348.0,237.0 274.0,237.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">C</text>
+</g>
+<text x=""445"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">:</text>
+<text x=""895"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">=</text>
+<text x=""1350"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""274.0,163.0 348.0,163.0 348.0,237.0 274.0,237.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""135.25,135.25 264.75,135.25 264.75,264.75 135.25,264.75"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""51.999999999999986,163.0 125.99999999999999,163.0 125.99999999999999,237.0 51.999999999999986,237.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""348.0,236.99999999999997 274.0,236.99999999999997 274.0,162.99999999999997 348.0,162.99999999999997"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""264.75,264.75 135.25,264.75 135.25,135.25 264.75,135.25"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""126.0,237.0 51.99999999999999,237.0 51.99999999999998,163.0 125.99999999999997,163.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""274.0,163.0 348.0,163.0 348.0,237.0 274.0,237.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""135.25,135.25 264.75,135.25 264.75,264.75 135.25,264.75"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""51.999999999999986,163.0 125.99999999999999,163.0 125.99999999999999,237.0 51.999999999999986,237.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""299.9,188.9 322.1,188.9 322.1,211.1 299.9,211.1"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""135.25,135.25 264.75,135.25 264.75,264.75 135.25,264.75"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""51.999999999999986,163.0 125.99999999999999,163.0 125.99999999999999,237.0 51.999999999999986,237.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""274.0,163.0 348.0,163.0 348.0,237.0 274.0,237.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""135.25,135.25 264.75,135.25 264.75,264.75 135.25,264.75"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""51.999999999999986,163.0 125.99999999999999,163.0 125.99999999999999,237.0 51.999999999999986,237.0"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>",c,"Aturan: mirror horizontal. Tiga shape sejajar: hitam kiri + outline tengah + hitam kanan. Setelah mirror: kiri<->kanan bertukar. C (tiga kotak: outline kiri, hitam tengah, outline kanan) -> mirror = D (outline kanan, hitam tengah, outline kiri).",,,,,mudah,composite-analogy
+TIU-220,220,Figural - Analogi Komposisi,"Perhatikan analogi figural berikut. A:B = C:?
+<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 1340 400"" width=""100%"" height=""100%"">
+<g transform=""translate(0,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""126.0,79.75 172.25,126.0 126.0,172.25 79.75,126.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""274.0,85.3 314.7,166.7 233.3,166.7"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<mask id=""crescent_mask_200000_274000""><rect x=""139.5"" y=""213.5"" width=""121.0"" height=""121.0"" fill=""white""/><circle cx=""227.75"" cy=""274.0"" r=""47.175"" fill=""black""/></mask><circle cx=""200.0"" cy=""274.0"" r=""55.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2"" mask=""url(#crescent_mask_200000_274000)""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">A</text>
+</g>
+<g transform=""translate(470,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""79.75,274.0 126.0,227.75 172.25,274.0 126.0,320.25"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""85.3,126.00000000000001 166.7,85.30000000000003 166.7,166.70000000000002"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<mask id=""crescent_mask_274000_200000""><rect x=""213.5"" y=""139.5"" width=""121.0"" height=""121.0"" fill=""white""/><circle cx=""301.75"" cy=""200.0"" r=""47.175"" fill=""black""/></mask><circle cx=""274.0"" cy=""200.0"" r=""55.5"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2"" mask=""url(#crescent_mask_274000_200000)""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">B</text>
+</g>
+<g transform=""translate(940,0)"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""85.3,85.3 166.7,85.3 166.7,166.7 85.3,166.7"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""274.0"" cy=""126.0"" r=""37.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""200.0,222.2 249.26472754408894,257.9929196913777 230.4472760687501,315.9070803086223 169.5527239312499,315.9070803086223 150.73527245591103,257.9929196913777"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">C</text>
+</g>
+<text x=""445"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">:</text>
+<text x=""895"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">=</text>
+<text x=""1350"" y=""200"" font-size=""36"" text-anchor=""middle"" fill=""#000"" font-weight=""bold"" font-family=""serif"">?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""85.30000000000001,314.7 85.30000000000001,233.3 166.7,233.3 166.7,314.7"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""126.0"" cy=""126.00000000000001"" r=""37.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""222.2,200.0 257.9929196913777,150.73527245591106 315.9070803086223,169.5527239312499 315.9070803086223,230.4472760687501 257.9929196913777,249.26472754408897"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""85.30000000000001,314.7 85.30000000000001,233.3 166.7,233.3 166.7,314.7"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""126.0"" cy=""126.00000000000001"" r=""37.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""222.2,200.0 257.9929196913777,150.73527245591106 315.9070803086223,169.5527239312499 315.9070803086223,230.4472760687501 257.9929196913777,249.26472754408897"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""233.3,85.3 314.7,85.3 314.7,166.7 233.3,166.7"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""126.00000000000001"" cy=""126.0"" r=""37.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""200.0,222.2 249.26472754408894,257.9929196913777 230.4472760687501,315.9070803086223 169.5527239312499,315.9070803086223 150.73527245591103,257.9929196913777"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""314.7,85.30000000000001 314.7,166.7 233.3,166.7 233.3,85.30000000000001"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""274.0"" cy=""274.0"" r=""37.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""177.8,200.0 142.0070803086223,249.26472754408894 84.09291969137773,230.4472760687501 84.09291969137773,169.55272393124991 142.00708030862228,150.73527245591106"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 400 400"" width=""100%"" height=""100%"">
+<rect x=""7"" y=""7"" width=""385"" height=""385"" fill=""none"" stroke=""#888"" stroke-width=""2""/>
+<polygon points=""37.78970439580597,200.0 95.34819638439095,142.44150801141504 152.9066883729759,200.0 95.34819638439092,257.55849198858493"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<circle cx=""199.99999999999997"" cy=""95.34819638439097"" r=""37.0"" fill=""#1a1a1a"" stroke=""#000000"" stroke-width=""2""/>
+<polygon points=""215.69777054234132,215.69777054234132 275.842609694313,206.17176385484703 303.48815785063266,260.4292070968885 260.4292070968885,303.48815785063266 206.17176385484703,275.842609694313"" fill=""#FFFFFF"" stroke=""#000000"" stroke-width=""2""/>
+<text x=""200.0"" y=""396"" font-size=""14"" text-anchor=""middle"" fill=""#888"">D?</text>
+</svg>",b,"Aturan: rotasi -90 derajat (CCW). A (diamond hitam kiri-atas, triangle outline kanan-atas, crescent hitam tengah-bawah) -> rotasi -90 = B. C -> rotasi -90 = D.",,,,,sulit,composite-analogy

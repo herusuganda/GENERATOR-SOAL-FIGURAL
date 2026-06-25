@@ -1,0 +1,1304 @@
+kode,fraktal,topik,pertanyaan,pilihan_a,pilihan_b,pilihan_c,pilihan_d,pilihan_e,kunci_jawaban,pembahasan,pattern_atas,pattern_kanan,pattern_bawah,pattern_kiri,difficulty,shape_type
+TIU-701,701,Figural - Overlay Shape Sederhana,"Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi gambar yang ditandai tanda tanya (?), sesuai pola yang berlaku pada baris-baris lainnya!
+<div class=""matriks"">
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg viewBox=""0 0 120 120""><text x=""60"" y=""74"" font-size=""44"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+</div>
+<div class=""opsi""> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">A</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">B</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">C</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">D</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">E</span></div> </div>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>",c,"Pada setiap baris, gambar kolom ketiga merupakan hasil penggabungan (superimpose) dari gambar kolom pertama dan kolom kedua. Baris target: pentagon + square digabung. Opsi-opsi lain salah karena merupakan kombinasi shape yang berbeda. Jawaban yang benar adalah opsi C.",0,0,0,0,sedang,overlay-simple
+TIU-702,702,Figural - Overlay Shape Sederhana,"Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi gambar yang ditandai tanda tanya (?), sesuai pola yang berlaku pada baris-baris lainnya!
+<div class=""matriks"">
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg viewBox=""0 0 120 120""><text x=""60"" y=""74"" font-size=""44"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+</div>
+<div class=""opsi""> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">A</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">B</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">C</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">D</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">E</span></div> </div>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>",b,"Pada setiap baris, gambar kolom ketiga merupakan hasil penggabungan (superimpose) dari gambar kolom pertama dan kolom kedua. Baris target: circle + triangle digabung. Opsi-opsi lain salah karena merupakan kombinasi shape yang berbeda. Jawaban yang benar adalah opsi B.",0,0,0,0,sedang,overlay-simple
+TIU-703,703,Figural - Overlay Shape Sederhana,"Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi gambar yang ditandai tanda tanya (?), sesuai pola yang berlaku pada baris-baris lainnya!
+<div class=""matriks"">
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg viewBox=""0 0 120 120""><text x=""60"" y=""74"" font-size=""44"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+</div>
+<div class=""opsi""> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">A</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">B</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">C</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">D</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">E</span></div> </div>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>",a,"Pada setiap baris, gambar kolom ketiga merupakan hasil penggabungan (superimpose) dari gambar kolom pertama dan kolom kedua. Baris target: circle + diamond digabung. Opsi-opsi lain salah karena merupakan kombinasi shape yang berbeda. Jawaban yang benar adalah opsi A.",0,0,0,0,sedang,overlay-simple
+TIU-704,704,Figural - Overlay Shape Sederhana,"Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi gambar yang ditandai tanda tanya (?), sesuai pola yang berlaku pada baris-baris lainnya!
+<div class=""matriks"">
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg viewBox=""0 0 120 120""><text x=""60"" y=""74"" font-size=""44"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+</div>
+<div class=""opsi""> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">A</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">B</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">C</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">D</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">E</span></div> </div>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>",d,"Pada setiap baris, gambar kolom ketiga merupakan hasil penggabungan (superimpose) dari gambar kolom pertama dan kolom kedua. Baris target: circle + lines_v digabung. Opsi-opsi lain salah karena merupakan kombinasi shape yang berbeda. Jawaban yang benar adalah opsi D.",0,0,0,0,sedang,overlay-simple
+TIU-705,705,Figural - Overlay Shape Sederhana,"Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi gambar yang ditandai tanda tanya (?), sesuai pola yang berlaku pada baris-baris lainnya!
+<div class=""matriks"">
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg viewBox=""0 0 120 120""><text x=""60"" y=""74"" font-size=""44"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+</div>
+<div class=""opsi""> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">A</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">B</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">C</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">D</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">E</span></div> </div>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>",c,"Pada setiap baris, gambar kolom ketiga merupakan hasil penggabungan (superimpose) dari gambar kolom pertama dan kolom kedua. Baris target: triangle + line_h digabung. Opsi-opsi lain salah karena merupakan kombinasi shape yang berbeda. Jawaban yang benar adalah opsi C.",0,0,0,0,sedang,overlay-simple
+TIU-706,706,Figural - Overlay Shape Sederhana,"Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi gambar yang ditandai tanda tanya (?), sesuai pola yang berlaku pada baris-baris lainnya!
+<div class=""matriks"">
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg viewBox=""0 0 120 120""><text x=""60"" y=""74"" font-size=""44"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+</div>
+<div class=""opsi""> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">A</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">B</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">C</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">D</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">E</span></div> </div>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>",b,"Pada setiap baris, gambar kolom ketiga merupakan hasil penggabungan (superimpose) dari gambar kolom pertama dan kolom kedua. Baris target: triangle + ellipse digabung. Opsi-opsi lain salah karena merupakan kombinasi shape yang berbeda. Jawaban yang benar adalah opsi B.",0,0,0,0,sedang,overlay-simple
+TIU-707,707,Figural - Overlay Shape Sederhana,"Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi gambar yang ditandai tanda tanya (?), sesuai pola yang berlaku pada baris-baris lainnya!
+<div class=""matriks"">
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg viewBox=""0 0 120 120""><text x=""60"" y=""74"" font-size=""44"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+</div>
+<div class=""opsi""> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">A</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">B</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">C</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">D</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">E</span></div> </div>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>",e,"Pada setiap baris, gambar kolom ketiga merupakan hasil penggabungan (superimpose) dari gambar kolom pertama dan kolom kedua. Baris target: circle + pentagon digabung. Opsi-opsi lain salah karena merupakan kombinasi shape yang berbeda. Jawaban yang benar adalah opsi E.",0,0,0,0,sedang,overlay-simple
+TIU-708,708,Figural - Overlay Shape Sederhana,"Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi gambar yang ditandai tanda tanya (?), sesuai pola yang berlaku pada baris-baris lainnya!
+<div class=""matriks"">
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg viewBox=""0 0 120 120""><text x=""60"" y=""74"" font-size=""44"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></div>
+</div>
+<div class=""opsi""> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">A</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">B</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">C</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">D</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">E</span></div> </div>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>",d,"Pada setiap baris, gambar kolom ketiga merupakan hasil penggabungan (superimpose) dari gambar kolom pertama dan kolom kedua. Baris target: line_h + x_cross digabung. Opsi-opsi lain salah karena merupakan kombinasi shape yang berbeda. Jawaban yang benar adalah opsi D.",0,0,0,0,sedang,overlay-simple
+TIU-709,709,Figural - Overlay Shape Sederhana,"Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi gambar yang ditandai tanda tanya (?), sesuai pola yang berlaku pada baris-baris lainnya!
+<div class=""matriks"">
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg viewBox=""0 0 120 120""><text x=""60"" y=""74"" font-size=""44"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></div>
+</div>
+<div class=""opsi""> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">A</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">B</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">C</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">D</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">E</span></div> </div>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>",a,"Pada setiap baris, gambar kolom ketiga merupakan hasil penggabungan (superimpose) dari gambar kolom pertama dan kolom kedua. Baris target: x_cross + cross digabung. Opsi-opsi lain salah karena merupakan kombinasi shape yang berbeda. Jawaban yang benar adalah opsi A.",0,0,0,0,sedang,overlay-simple
+TIU-710,710,Figural - Overlay Shape Sederhana,"Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi gambar yang ditandai tanda tanya (?), sesuai pola yang berlaku pada baris-baris lainnya!
+<div class=""matriks"">
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg viewBox=""0 0 120 120""><text x=""60"" y=""74"" font-size=""44"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+</div>
+<div class=""opsi""> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">A</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">B</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">C</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">D</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">E</span></div> </div>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>",e,"Pada setiap baris, gambar kolom ketiga merupakan hasil penggabungan (superimpose) dari gambar kolom pertama dan kolom kedua. Baris target: x_cross + square digabung. Opsi-opsi lain salah karena merupakan kombinasi shape yang berbeda. Jawaban yang benar adalah opsi E.",0,0,0,0,sedang,overlay-simple
+TIU-711,711,Figural - Overlay Shape Sederhana,"Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi gambar yang ditandai tanda tanya (?), sesuai pola yang berlaku pada baris-baris lainnya!
+<div class=""matriks"">
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg viewBox=""0 0 120 120""><text x=""60"" y=""74"" font-size=""44"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+</div>
+<div class=""opsi""> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">A</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">B</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">C</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">D</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">E</span></div> </div>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>",b,"Pada setiap baris, gambar kolom ketiga merupakan hasil penggabungan (superimpose) dari gambar kolom pertama dan kolom kedua. Baris target: circle + line_v digabung. Opsi-opsi lain salah karena merupakan kombinasi shape yang berbeda. Jawaban yang benar adalah opsi B.",0,0,0,0,sedang,overlay-simple
+TIU-712,712,Figural - Overlay Shape Sederhana,"Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi gambar yang ditandai tanda tanya (?), sesuai pola yang berlaku pada baris-baris lainnya!
+<div class=""matriks"">
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg viewBox=""0 0 120 120""><text x=""60"" y=""74"" font-size=""44"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+</div>
+<div class=""opsi""> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">A</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">B</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">C</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">D</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">E</span></div> </div>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>",d,"Pada setiap baris, gambar kolom ketiga merupakan hasil penggabungan (superimpose) dari gambar kolom pertama dan kolom kedua. Baris target: square + lines_v digabung. Opsi-opsi lain salah karena merupakan kombinasi shape yang berbeda. Jawaban yang benar adalah opsi D.",0,0,0,0,sedang,overlay-simple
+TIU-713,713,Figural - Overlay Shape Sederhana,"Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi gambar yang ditandai tanda tanya (?), sesuai pola yang berlaku pada baris-baris lainnya!
+<div class=""matriks"">
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg viewBox=""0 0 120 120""><text x=""60"" y=""74"" font-size=""44"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+</div>
+<div class=""opsi""> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">A</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">B</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">C</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">D</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">E</span></div> </div>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>",b,"Pada setiap baris, gambar kolom ketiga merupakan hasil penggabungan (superimpose) dari gambar kolom pertama dan kolom kedua. Baris target: triangle + x_cross digabung. Opsi-opsi lain salah karena merupakan kombinasi shape yang berbeda. Jawaban yang benar adalah opsi B.",0,0,0,0,sedang,overlay-simple
+TIU-714,714,Figural - Overlay Shape Sederhana,"Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi gambar yang ditandai tanda tanya (?), sesuai pola yang berlaku pada baris-baris lainnya!
+<div class=""matriks"">
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg viewBox=""0 0 120 120""><text x=""60"" y=""74"" font-size=""44"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></div>
+</div>
+<div class=""opsi""> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">A</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">B</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">C</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">D</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">E</span></div> </div>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>",a,"Pada setiap baris, gambar kolom ketiga merupakan hasil penggabungan (superimpose) dari gambar kolom pertama dan kolom kedua. Baris target: circle + lines_v digabung. Opsi-opsi lain salah karena merupakan kombinasi shape yang berbeda. Jawaban yang benar adalah opsi A.",0,0,0,0,sedang,overlay-simple
+TIU-715,715,Figural - Overlay Shape Sederhana,"Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi gambar yang ditandai tanda tanya (?), sesuai pola yang berlaku pada baris-baris lainnya!
+<div class=""matriks"">
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg viewBox=""0 0 120 120""><text x=""60"" y=""74"" font-size=""44"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></div>
+</div>
+<div class=""opsi""> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">A</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">B</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">C</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">D</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">E</span></div> </div>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>",c,"Pada setiap baris, gambar kolom ketiga merupakan hasil penggabungan (superimpose) dari gambar kolom pertama dan kolom kedua. Baris target: square + ellipse digabung. Opsi-opsi lain salah karena merupakan kombinasi shape yang berbeda. Jawaban yang benar adalah opsi C.",0,0,0,0,sedang,overlay-simple
+TIU-716,716,Figural - Overlay Shape Sederhana,"Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi gambar yang ditandai tanda tanya (?), sesuai pola yang berlaku pada baris-baris lainnya!
+<div class=""matriks"">
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg viewBox=""0 0 120 120""><text x=""60"" y=""74"" font-size=""44"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+</div>
+<div class=""opsi""> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">A</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">B</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">C</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">D</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">E</span></div> </div>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>",b,"Pada setiap baris, gambar kolom ketiga merupakan hasil penggabungan (superimpose) dari gambar kolom pertama dan kolom kedua. Baris target: square + line_h digabung. Opsi-opsi lain salah karena merupakan kombinasi shape yang berbeda. Jawaban yang benar adalah opsi B.",0,0,0,0,sedang,overlay-simple
+TIU-717,717,Figural - Overlay Shape Sederhana,"Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi gambar yang ditandai tanda tanya (?), sesuai pola yang berlaku pada baris-baris lainnya!
+<div class=""matriks"">
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg viewBox=""0 0 120 120""><text x=""60"" y=""74"" font-size=""44"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+</div>
+<div class=""opsi""> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">A</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">B</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">C</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">D</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">E</span></div> </div>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>",d,"Pada setiap baris, gambar kolom ketiga merupakan hasil penggabungan (superimpose) dari gambar kolom pertama dan kolom kedua. Baris target: square + triangle digabung. Opsi-opsi lain salah karena merupakan kombinasi shape yang berbeda. Jawaban yang benar adalah opsi D.",0,0,0,0,sedang,overlay-simple
+TIU-718,718,Figural - Overlay Shape Sederhana,"Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi gambar yang ditandai tanda tanya (?), sesuai pola yang berlaku pada baris-baris lainnya!
+<div class=""matriks"">
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg viewBox=""0 0 120 120""><text x=""60"" y=""74"" font-size=""44"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></div>
+</div>
+<div class=""opsi""> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">A</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">B</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">C</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">D</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">E</span></div> </div>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>",a,"Pada setiap baris, gambar kolom ketiga merupakan hasil penggabungan (superimpose) dari gambar kolom pertama dan kolom kedua. Baris target: diamond + lines_v digabung. Opsi-opsi lain salah karena merupakan kombinasi shape yang berbeda. Jawaban yang benar adalah opsi A.",0,0,0,0,sedang,overlay-simple
+TIU-719,719,Figural - Overlay Shape Sederhana,"Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi gambar yang ditandai tanda tanya (?), sesuai pola yang berlaku pada baris-baris lainnya!
+<div class=""matriks"">
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg viewBox=""0 0 120 120""><text x=""60"" y=""74"" font-size=""44"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></div>
+</div>
+<div class=""opsi""> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">A</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">B</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">C</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">D</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">E</span></div> </div>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,24.9 99.0,95.1 21.0,95.1"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>",a,"Pada setiap baris, gambar kolom ketiga merupakan hasil penggabungan (superimpose) dari gambar kolom pertama dan kolom kedua. Baris target: x_cross + cross digabung. Opsi-opsi lain salah karena merupakan kombinasi shape yang berbeda. Jawaban yang benar adalah opsi A.",0,0,0,0,sedang,overlay-simple
+TIU-720,720,Figural - Overlay Shape Sederhana,"Carilah dari lima pilihan jawaban di bawah ini untuk melengkapi gambar yang ditandai tanda tanya (?), sesuai pola yang berlaku pada baris-baris lainnya!
+<div class=""matriks"">
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 97.09120413551099,47.94833721937705 82.92362483940646,91.55166278062295 37.07637516059356,91.55166278062295 22.908795864489008,47.94833721937705"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg viewBox=""0 0 120 120""><text x=""60"" y=""74"" font-size=""44"" text-anchor=""middle"" fill=""#aaa"" font-weight=""bold"">?</text></svg></div>
+<div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><div class=""cell""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div>
+</div>
+<div class=""opsi""> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">A</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">B</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">C</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">D</span></div> <div class=""opsi-item""><div class=""box""><svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 80 80"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg></div><span class=""label-opsi"">E</span></div> </div>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<ellipse cx=""60.0"" cy=""60.0"" rx=""39.0"" ry=""27.299999999999997"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<line x1=""40.5"" y1=""21.0"" x2=""40.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""60.0"" y1=""21.0"" x2=""60.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""79.5"" y1=""21.0"" x2=""79.5"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""21.0"" x2=""99.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""99.0"" y1=""21.0"" x2=""21.0"" y2=""99.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<polygon points=""60.0,21.0 99.0,60.0 60.0,99.0 21.0,60.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<circle cx=""60.0"" cy=""60.0"" r=""39.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>","<svg xmlns=""http://www.w3.org/2000/svg"" viewBox=""0 0 120 120"" width=""100%"" height=""100%"">
+<rect x=""21.0"" y=""21.0"" width=""78.0"" height=""78.0"" fill=""none"" stroke=""#000000"" stroke-width=""2.2""/>
+<line x1=""21.0"" y1=""60.0"" x2=""99.0"" y2=""60.0"" stroke=""#000000"" stroke-width=""2.2""/>
+</svg>",e,"Pada setiap baris, gambar kolom ketiga merupakan hasil penggabungan (superimpose) dari gambar kolom pertama dan kolom kedua. Baris target: square + line_h digabung. Opsi-opsi lain salah karena merupakan kombinasi shape yang berbeda. Jawaban yang benar adalah opsi E.",0,0,0,0,sedang,overlay-simple

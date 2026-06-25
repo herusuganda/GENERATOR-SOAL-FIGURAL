@@ -1,0 +1,3930 @@
+[
+  {
+    "kode": "TIU-141",
+    "fraktal": "141",
+    "topik": "Figural - Pola Pengisian Simbol",
+    "narasi_soal": "Perhatikan pola tiga kotak figural berikut. Manakah kotak ke-4 yang melanjutkan pola tersebut?",
+    "frames": [
+      {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "circle",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "circle",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "circle",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "pilihan": {
+      "a": {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "circle",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "b": {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "circle",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "c": {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "circle",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "d": {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "circle",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "e": {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        }
+      }
+    },
+    "kunci_jawaban": "c",
+    "pembahasan": "Pola: baris 1 mengisi dari tengah lalu melebar (0->1->3). Baris 2 langsung penuh di frame 2 lalu tetap. Baris 3 selalu kosong. Kotak ke-4: baris 1 penuh, baris 2 penuh, baris 3 kosong.",
+    "difficulty": "sedang",
+    "shape_type": "circle"
+  },
+  {
+    "kode": "TIU-142",
+    "fraktal": "142",
+    "topik": "Figural - Pola Pengisian Simbol",
+    "narasi_soal": "Perhatikan pola tiga kotak figural berikut. Manakah kotak ke-4 yang melanjutkan pola tersebut?",
+    "frames": [
+      {
+        "row1": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "diamond",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "diamond",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "diamond",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        }
+      }
+    ],
+    "pilihan": {
+      "a": {
+        "row1": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        }
+      },
+      "b": {
+        "row1": {
+          "shape": "diamond",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        }
+      },
+      "c": {
+        "row1": {
+          "shape": "diamond",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        }
+      },
+      "d": {
+        "row1": {
+          "shape": "diamond",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        }
+      },
+      "e": {
+        "row1": {
+          "shape": "diamond",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "diamond",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "kunci_jawaban": "b",
+    "pembahasan": "Pola: baris 1 bergantian [1,0,0] dan [0,0,1]. Baris 2 selalu penuh. Baris 3 bergantian [0,1,0] dan [1,0,1]. Kotak ke-4 (genap): baris 1=[0,0,1], baris 2 penuh, baris 3=[1,0,1].",
+    "difficulty": "sulit",
+    "shape_type": "diamond"
+  },
+  {
+    "kode": "TIU-143",
+    "fraktal": "143",
+    "topik": "Figural - Pola Pengisian Simbol",
+    "narasi_soal": "Perhatikan pola tiga kotak figural berikut. Manakah kotak ke-4 yang melanjutkan pola tersebut?",
+    "frames": [
+      {
+        "row1": {
+          "shape": "square",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "square",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "square",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "square",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "square",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "square",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        }
+      }
+    ],
+    "pilihan": {
+      "a": {
+        "row1": {
+          "shape": "square",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "square",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "b": {
+        "row1": {
+          "shape": "square",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "square",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "c": {
+        "row1": {
+          "shape": "square",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "square",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "d": {
+        "row1": {
+          "shape": "square",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "square",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        }
+      },
+      "e": {
+        "row1": {
+          "shape": "square",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "square",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        }
+      }
+    },
+    "kunci_jawaban": "a",
+    "pembahasan": "Pola: baris 1 (square) mengisi dari kedua ujung (0->kedua ujung->penuh). Baris 2 (square) menyusut dari kiri (penuh->3,2->1 kanan). Kotak ke-4: baris 1 penuh, baris 2 habis.",
+    "difficulty": "sedang",
+    "shape_type": "square"
+  },
+  {
+    "kode": "TIU-144",
+    "fraktal": "144",
+    "topik": "Figural - Pola Pengisian Simbol",
+    "narasi_soal": "Perhatikan pola tiga kotak figural berikut. Manakah kotak ke-4 yang melanjutkan pola tersebut?",
+    "frames": [
+      {
+        "row1": {
+          "shape": "star",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "star",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "star",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "star",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "star",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "star",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "pilihan": {
+      "a": {
+        "row1": {
+          "shape": "star",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "star",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "b": {
+        "row1": {
+          "shape": "star",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "star",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "c": {
+        "row1": {
+          "shape": "star",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "star",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "d": {
+        "row1": {
+          "shape": "star",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "star",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        }
+      },
+      "e": {
+        "row1": {
+          "shape": "star",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "star",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "kunci_jawaban": "c",
+    "pembahasan": "Pola: baris 1 shift kanan (kiri->tengah->kanan). Baris 2 shift kiri (kanan->tengah->kiri). Keduanya sirkuler 3 langkah. Kotak ke-4: baris 1 kembali ke kiri, baris 2 kembali ke kanan.",
+    "difficulty": "sedang",
+    "shape_type": "star"
+  },
+  {
+    "kode": "TIU-145",
+    "fraktal": "145",
+    "topik": "Figural - Pola Pengisian Simbol",
+    "narasi_soal": "Perhatikan pola tiga kotak figural berikut. Manakah kotak ke-4 yang melanjutkan pola tersebut?",
+    "frames": [
+      {
+        "row1": {
+          "shape": "triangle",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "pilihan": {
+      "a": {
+        "row1": {
+          "shape": "triangle",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "triangle",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        }
+      },
+      "b": {
+        "row1": {
+          "shape": "triangle",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "c": {
+        "row1": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "d": {
+        "row1": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "triangle",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        }
+      },
+      "e": {
+        "row1": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "kunci_jawaban": "c",
+    "pembahasan": "Pola: baris 1 menyusut dari tengah (penuh->tengah saja->habis). Baris 2 selalu kosong. Kotak ke-4: kedua baris kosong.",
+    "difficulty": "mudah",
+    "shape_type": "triangle"
+  },
+  {
+    "kode": "TIU-146",
+    "fraktal": "146",
+    "topik": "Figural - Pola Pengisian Simbol",
+    "narasi_soal": "Perhatikan pola tiga kotak figural berikut. Manakah kotak ke-4 yang melanjutkan pola tersebut?",
+    "frames": [
+      {
+        "row1": {
+          "shape": "arrow",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "arrow",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "arrow",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "arrow",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "arrow",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "arrow",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "arrow",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "arrow",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "arrow",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "pilihan": {
+      "a": {
+        "row1": {
+          "shape": "arrow",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "arrow",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "arrow",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        }
+      },
+      "b": {
+        "row1": {
+          "shape": "arrow",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "arrow",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "arrow",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        }
+      },
+      "c": {
+        "row1": {
+          "shape": "arrow",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "arrow",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "arrow",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "d": {
+        "row1": {
+          "shape": "arrow",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "arrow",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "arrow",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "e": {
+        "row1": {
+          "shape": "arrow",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "arrow",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "arrow",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "kunci_jawaban": "d",
+    "pembahasan": "Pola: baris 1 mengisi dari kanan (1->2->3). Baris 2 menyusut dari kiri (3->2->1). Baris 3 melompat 2 langkah (kiri->kanan->kiri). Kotak ke-4: baris 1 penuh, baris 2 habis, baris 3 di kanan.",
+    "difficulty": "sulit",
+    "shape_type": "arrow"
+  },
+  {
+    "kode": "TIU-147",
+    "fraktal": "147",
+    "topik": "Figural - Pola Pengisian Simbol",
+    "narasi_soal": "Perhatikan pola tiga kotak figural berikut. Manakah kotak ke-4 yang melanjutkan pola tersebut?",
+    "frames": [
+      {
+        "row1": {
+          "shape": "cross",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "cross",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "cross",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "cross",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "cross",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "cross",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        }
+      }
+    ],
+    "pilihan": {
+      "a": {
+        "row1": {
+          "shape": "cross",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "cross",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        }
+      },
+      "b": {
+        "row1": {
+          "shape": "cross",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "cross",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        }
+      },
+      "c": {
+        "row1": {
+          "shape": "cross",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "cross",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        }
+      },
+      "d": {
+        "row1": {
+          "shape": "cross",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "cross",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "e": {
+        "row1": {
+          "shape": "cross",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "cross",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "kunci_jawaban": "b",
+    "pembahasan": "Pola: baris 1 bergantian [1,0,0] dan [0,1,0]. Baris 2 bergantian [0,0,1] dan [0,1,0]. Keduanya sinkron: frame genap sama-sama [0,1,0]. Kotak ke-4 (genap): keduanya [0,1,0].",
+    "difficulty": "sedang",
+    "shape_type": "cross"
+  },
+  {
+    "kode": "TIU-148",
+    "fraktal": "148",
+    "topik": "Figural - Pola Pengisian Simbol",
+    "narasi_soal": "Perhatikan pola tiga kotak figural berikut. Manakah kotak ke-4 yang melanjutkan pola tersebut?",
+    "frames": [
+      {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        }
+      }
+    ],
+    "pilihan": {
+      "a": {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        }
+      },
+      "b": {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "c": {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        }
+      },
+      "d": {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        }
+      },
+      "e": {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "kunci_jawaban": "a",
+    "pembahasan": "Pola: baris 1 mengisi dari kiri (1->2->3). Baris 2 blok 2 bergeser (kiri->kanan->kiri). Kotak ke-4: baris 1 penuh, baris 2 blok di kanan.",
+    "difficulty": "sedang",
+    "shape_type": "circle"
+  },
+  {
+    "kode": "TIU-149",
+    "fraktal": "149",
+    "topik": "Figural - Pola Pengisian Simbol",
+    "narasi_soal": "Perhatikan pola tiga kotak figural berikut. Manakah kotak ke-4 yang melanjutkan pola tersebut?",
+    "frames": [
+      {
+        "row1": {
+          "shape": "star",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "star",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "star",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "star",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "star",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "star",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "star",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "star",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "star",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "pilihan": {
+      "a": {
+        "row1": {
+          "shape": "star",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "star",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "star",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "b": {
+        "row1": {
+          "shape": "star",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "star",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "star",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "c": {
+        "row1": {
+          "shape": "star",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "star",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "star",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "d": {
+        "row1": {
+          "shape": "star",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "star",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "star",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        }
+      },
+      "e": {
+        "row1": {
+          "shape": "star",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "star",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "star",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "kunci_jawaban": "b",
+    "pembahasan": "Pola: baris 1 mengisi dari kanan (1->2->3). Baris 2 alternating [1,0,1] dan [0,1,0]. Baris 3 selalu kosong. Kotak ke-4: baris 1 penuh, baris 2=[0,1,0] (genap), baris 3 kosong.",
+    "difficulty": "sedang",
+    "shape_type": "star"
+  },
+  {
+    "kode": "TIU-150",
+    "fraktal": "150",
+    "topik": "Figural - Pola Pengisian Simbol",
+    "narasi_soal": "Perhatikan pola tiga kotak figural berikut. Manakah kotak ke-4 yang melanjutkan pola tersebut?",
+    "frames": [
+      {
+        "row1": {
+          "shape": "heart",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "heart",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "heart",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "heart",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "heart",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "heart",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "heart",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "heart",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "heart",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "pilihan": {
+      "a": {
+        "row1": {
+          "shape": "heart",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "heart",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "heart",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        }
+      },
+      "b": {
+        "row1": {
+          "shape": "heart",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "heart",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "heart",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "c": {
+        "row1": {
+          "shape": "heart",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "heart",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "heart",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "d": {
+        "row1": {
+          "shape": "heart",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "heart",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "heart",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        }
+      },
+      "e": {
+        "row1": {
+          "shape": "heart",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "heart",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "heart",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "kunci_jawaban": "c",
+    "pembahasan": "Pola: baris 1 bertambah dari kiri (0->1->2->3). Baris 2 selalu penuh. Baris 3 selalu kosong. Kotak ke-4: baris 1 penuh, baris 2 penuh, baris 3 kosong.",
+    "difficulty": "mudah",
+    "shape_type": "heart"
+  },
+  {
+    "kode": "TIU-151",
+    "fraktal": "151",
+    "topik": "Figural - Pola Pengisian Simbol",
+    "narasi_soal": "Perhatikan pola tiga kotak figural berikut. Manakah kotak ke-4 yang melanjutkan pola tersebut?",
+    "frames": [
+      {
+        "row1": {
+          "shape": "square",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "square",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "square",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "square",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "square",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "square",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    ],
+    "pilihan": {
+      "a": {
+        "row1": {
+          "shape": "square",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "square",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "b": {
+        "row1": {
+          "shape": "square",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "square",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "c": {
+        "row1": {
+          "shape": "square",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "square",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "d": {
+        "row1": {
+          "shape": "square",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "square",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "e": {
+        "row1": {
+          "shape": "square",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "square",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "kunci_jawaban": "a",
+    "pembahasan": "Pola: baris 1 mengisi dari kiri, baris 2 mengisi dari kanan. Keduanya penuh di kotak ke-3. Kotak ke-4: kedua baris tetap penuh.",
+    "difficulty": "mudah",
+    "shape_type": "square"
+  },
+  {
+    "kode": "TIU-152",
+    "fraktal": "152",
+    "topik": "Figural - Pola Pengisian Simbol",
+    "narasi_soal": "Perhatikan pola tiga kotak figural berikut. Manakah kotak ke-4 yang melanjutkan pola tersebut?",
+    "frames": [
+      {
+        "row1": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "diamond",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    ],
+    "pilihan": {
+      "a": {
+        "row1": {
+          "shape": "diamond",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "diamond",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "b": {
+        "row1": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "diamond",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "c": {
+        "row1": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "d": {
+        "row1": {
+          "shape": "diamond",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "e": {
+        "row1": {
+          "shape": "diamond",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "diamond",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "diamond",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        }
+      }
+    },
+    "kunci_jawaban": "c",
+    "pembahasan": "Pola: baris 1 selalu penuh. Baris 2 mengisi dari kiri (0->1->2->3). Baris 3 mengisi dari kiri (1->2->3->penuh). Kotak ke-4: semua baris penuh.",
+    "difficulty": "sedang",
+    "shape_type": "diamond"
+  },
+  {
+    "kode": "TIU-153",
+    "fraktal": "153",
+    "topik": "Figural - Pola Pengisian Simbol",
+    "narasi_soal": "Perhatikan pola tiga kotak figural berikut. Manakah kotak ke-4 yang melanjutkan pola tersebut?",
+    "frames": [
+      {
+        "row1": {
+          "shape": "cross",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "cross",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "cross",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "cross",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "cross",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "cross",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "cross",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "cross",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "cross",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        }
+      }
+    ],
+    "pilihan": {
+      "a": {
+        "row1": {
+          "shape": "cross",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "cross",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "cross",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        }
+      },
+      "b": {
+        "row1": {
+          "shape": "cross",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "cross",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "cross",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "c": {
+        "row1": {
+          "shape": "cross",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "cross",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "cross",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        }
+      },
+      "d": {
+        "row1": {
+          "shape": "cross",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "cross",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "cross",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "e": {
+        "row1": {
+          "shape": "cross",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "cross",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "cross",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "kunci_jawaban": "b",
+    "pembahasan": "Pola: baris 1 alternating [0,0,1] dan [0,1,0]. Baris 2 selalu penuh. Baris 3 alternating [0,1,0] dan [0,0,1]. Kotak ke-4 (genap): baris 1=[0,1,0], baris 2 penuh, baris 3=[0,0,1].",
+    "difficulty": "sulit",
+    "shape_type": "cross"
+  },
+  {
+    "kode": "TIU-154",
+    "fraktal": "154",
+    "topik": "Figural - Pola Pengisian Simbol",
+    "narasi_soal": "Perhatikan pola tiga kotak figural berikut. Manakah kotak ke-4 yang melanjutkan pola tersebut?",
+    "frames": [
+      {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "circle",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "circle",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "circle",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "pilihan": {
+      "a": {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "circle",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        }
+      },
+      "b": {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "circle",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        }
+      },
+      "c": {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "circle",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        }
+      },
+      "d": {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "circle",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        }
+      },
+      "e": {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "circle",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "kunci_jawaban": "c",
+    "pembahasan": "Pola: 3 baris semuanya shift kanan sirkuler, tapi dengan fase berbeda. Baris 1 mulai di kiri, baris 2 mulai di kanan, baris 3 mulai di tengah. Kotak ke-4: setiap baris shift 1 langkah dari frame 3.",
+    "difficulty": "sulit",
+    "shape_type": "circle"
+  },
+  {
+    "kode": "TIU-155",
+    "fraktal": "155",
+    "topik": "Figural - Pola Pengisian Simbol",
+    "narasi_soal": "Perhatikan pola tiga kotak figural berikut. Manakah kotak ke-4 yang melanjutkan pola tersebut?",
+    "frames": [
+      {
+        "row1": {
+          "shape": "triangle",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "triangle",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "triangle",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "pilihan": {
+      "a": {
+        "row1": {
+          "shape": "triangle",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "b": {
+        "row1": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "c": {
+        "row1": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "triangle",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        }
+      },
+      "d": {
+        "row1": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "e": {
+        "row1": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "triangle",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "kunci_jawaban": "b",
+    "pembahasan": "Pola: baris 1 menyusut dari kanan (3->2->1->0). Baris 2 tetap hanya kolom kanan terisi. Baris 3 selalu kosong. Kotak ke-4: baris 1 habis, baris 2 tetap [0,0,1], baris 3 kosong.",
+    "difficulty": "sedang",
+    "shape_type": "triangle"
+  },
+  {
+    "kode": "TIU-156",
+    "fraktal": "156",
+    "topik": "Figural - Pola Pengisian Simbol",
+    "narasi_soal": "Perhatikan pola tiga kotak figural berikut. Manakah kotak ke-4 yang melanjutkan pola tersebut?",
+    "frames": [
+      {
+        "row1": {
+          "shape": "arrow",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "arrow",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "arrow",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "arrow",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "arrow",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "arrow",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    ],
+    "pilihan": {
+      "a": {
+        "row1": {
+          "shape": "arrow",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "arrow",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "b": {
+        "row1": {
+          "shape": "arrow",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "arrow",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "c": {
+        "row1": {
+          "shape": "arrow",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "arrow",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "d": {
+        "row1": {
+          "shape": "arrow",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "arrow",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        }
+      },
+      "e": {
+        "row1": {
+          "shape": "arrow",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "arrow",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "kunci_jawaban": "b",
+    "pembahasan": "Pola: baris 1 alternating [1,0,0] dan [0,1,0]. Baris 2 alternating penuh dan kosong. Kotak ke-4 (genap): baris 1=[0,1,0], baris 2 kosong.",
+    "difficulty": "sedang",
+    "shape_type": "arrow"
+  },
+  {
+    "kode": "TIU-157",
+    "fraktal": "157",
+    "topik": "Figural - Pola Pengisian Simbol",
+    "narasi_soal": "Perhatikan pola tiga kotak figural berikut. Manakah kotak ke-4 yang melanjutkan pola tersebut?",
+    "frames": [
+      {
+        "row1": {
+          "shape": "star",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "star",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "star",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "star",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "star",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "star",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "star",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "star",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "star",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    ],
+    "pilihan": {
+      "a": {
+        "row1": {
+          "shape": "star",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "star",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "star",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "b": {
+        "row1": {
+          "shape": "star",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "star",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "star",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "c": {
+        "row1": {
+          "shape": "star",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "star",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "star",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        }
+      },
+      "d": {
+        "row1": {
+          "shape": "star",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "star",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "star",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "e": {
+        "row1": {
+          "shape": "star",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "star",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "star",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "kunci_jawaban": "d",
+    "pembahasan": "Pola: baris 1 mengisi dari kedua ujung. Baris 2 mengisi dari tengah. Baris 3 mengisi dari kiri. Semua penuh di kotak ke-3. Kotak ke-4: semua tetap penuh.",
+    "difficulty": "sedang",
+    "shape_type": "star"
+  },
+  {
+    "kode": "TIU-158",
+    "fraktal": "158",
+    "topik": "Figural - Pola Pengisian Simbol",
+    "narasi_soal": "Perhatikan pola tiga kotak figural berikut. Manakah kotak ke-4 yang melanjutkan pola tersebut?",
+    "frames": [
+      {
+        "row1": {
+          "shape": "diamond",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "diamond",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "diamond",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        }
+      }
+    ],
+    "pilihan": {
+      "a": {
+        "row1": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "diamond",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        }
+      },
+      "b": {
+        "row1": {
+          "shape": "diamond",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "c": {
+        "row1": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "diamond",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        }
+      },
+      "d": {
+        "row1": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "diamond",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        }
+      },
+      "e": {
+        "row1": {
+          "shape": "diamond",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "diamond",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        }
+      }
+    },
+    "kunci_jawaban": "a",
+    "pembahasan": "Pola: baris 1: circle hilang-muncul (kosong->kiri->kosong->kiri). Baris 2 alternating [1,0,1] dan [0,1,0]. Kotak ke-4: baris 1=[1,0,0], baris 2=[0,1,0] (genap).",
+    "difficulty": "sulit",
+    "shape_type": "diamond"
+  },
+  {
+    "kode": "TIU-159",
+    "fraktal": "159",
+    "topik": "Figural - Pola Pengisian Simbol",
+    "narasi_soal": "Perhatikan pola tiga kotak figural berikut. Manakah kotak ke-4 yang melanjutkan pola tersebut?",
+    "frames": [
+      {
+        "row1": {
+          "shape": "heart",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "heart",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "heart",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "heart",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "heart",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "heart",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "heart",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "heart",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "heart",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "pilihan": {
+      "a": {
+        "row1": {
+          "shape": "heart",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "heart",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "heart",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        }
+      },
+      "b": {
+        "row1": {
+          "shape": "heart",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "heart",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "heart",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "c": {
+        "row1": {
+          "shape": "heart",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "heart",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "heart",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        }
+      },
+      "d": {
+        "row1": {
+          "shape": "heart",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "heart",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "heart",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        }
+      },
+      "e": {
+        "row1": {
+          "shape": "heart",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "heart",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "heart",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "kunci_jawaban": "b",
+    "pembahasan": "Pola: semua baris konstan. Baris 1 selalu [1,0,1]. Baris 2 selalu penuh. Baris 3 selalu kosong. Kotak ke-4 sama persis dengan kotak sebelumnya.",
+    "difficulty": "mudah",
+    "shape_type": "heart"
+  },
+  {
+    "kode": "TIU-160",
+    "fraktal": "160",
+    "topik": "Figural - Pola Pengisian Simbol",
+    "narasi_soal": "Perhatikan pola tiga kotak figural berikut. Manakah kotak ke-4 yang melanjutkan pola tersebut?",
+    "frames": [
+      {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            0,
+            0,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "circle",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            1,
+            0,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "circle",
+          "cells": [
+            0,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "circle",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "pilihan": {
+      "a": {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "circle",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        }
+      },
+      "b": {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "circle",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        }
+      },
+      "c": {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            0,
+            0,
+            1
+          ]
+        },
+        "row3": {
+          "shape": "circle",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        }
+      },
+      "d": {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "circle",
+          "cells": [
+            0,
+            1,
+            1
+          ]
+        }
+      },
+      "e": {
+        "row1": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            1
+          ]
+        },
+        "row2": {
+          "shape": "circle",
+          "cells": [
+            1,
+            0,
+            0
+          ]
+        },
+        "row3": {
+          "shape": "circle",
+          "cells": [
+            1,
+            1,
+            0
+          ]
+        }
+      }
+    },
+    "kunci_jawaban": "a",
+    "pembahasan": "Pola: baris 1 mengisi dari ujung (0->kedua ujung->penuh). Baris 2 melompat (kiri->kanan->kiri). Baris 3 shift kiri (kanan->tengah->kiri). Kotak ke-4: baris 1 penuh, baris 2 di kanan, baris 3 di kiri (sirkuler).",
+    "difficulty": "sulit",
+    "shape_type": "circle"
+  }
+]
